@@ -1289,6 +1289,15 @@
       "cena_za_m2": "8112.58 zl/m2",
       "dom_m2": "151",
       "dzialka_m2": "1000"
+    },
+    {
+      "url": "https://chotomow.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27158717.html",
+      "first_seen": "2026-11-28",
+      "adres": "ul. Bagienna, Chotomów (Jabłonna), mazowieckie",
+      "cena": "1 399 000 zł",
+      "cena_za_m2": "5 757,20 zł/m²",
+      "dom_m2": "243 m²",
+      "dzialka_m2": "917 m²"
     }
   ],
   "olx": [
@@ -1343,7 +1352,9 @@
       "cena": "1 100 000 zł",
       "cena_za_m2": "9 401,71 zł/m²",
       "dom_m2": "116,8",
-      "dzialka_m2": "500"
+      "dzialka_m2": "500",
+      "inactive_since": "2026-11-28",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.olx.pl/d/oferta/sprzedam-dom-blizniak-stanislawow-pierwszy-CID3-ID1aequt.html",
@@ -1588,6 +1599,51 @@
       "cena_za_m2": "9358.97 zl",
       "dom_m2": "117",
       "dzialka_m2": "200"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-2008r-180-m2-dzialka-700m2-pkp-ID4DZSL",
+      "first_seen": "2026-11-28",
+      "adres": "Prymasowska, Legionowo",
+      "cena": "1 299 000 zł",
+      "cena_za_m2": "7 216,67 zł/m²",
+      "dom_m2": "180",
+      "dzialka_m2": "700"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/przestronny-wolnostojacy-duza-dzialka-wyposazenie-umeblowanie-w-cenie-ID4DRDi",
+      "first_seen": "2026-11-28",
+      "adres": "Łomianki (bez dokładnego adresu)",
+      "cena": "1 435 000 zł",
+      "cena_za_m2": "9 357,07 zł/m²",
+      "dom_m2": "153.36",
+      "dzialka_m2": "1386"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/zamieszkaj-obok-rezerwatu-140m2-z-duzym-garazem-ID4E4lJ",
+      "first_seen": "2026-11-28",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1 090 000 zł",
+      "cena_za_m2": "7785,71 zł/m²",
+      "dom_m2": "140",
+      "dzialka_m2": "350"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/oferta-do-31-12-bezczynszowy-dom-92-m-ogrodek-2-auta-lomianki-ID4CVer",
+      "first_seen": "2026-11-28",
+      "adres": "ul. Polna, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "999 000 zł",
+      "cena_za_m2": "10 858,70 zł/m²",
+      "dom_m2": "92",
+      "dzialka_m2": "44"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wykonczony-dom-z-garazem-4-sypialnie-pompa-ciepla-fotowoltaika-ID4Eb44",
+      "first_seen": "2026-11-28",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1 500 000 zł",
+      "cena_za_m2": "12 500 zł/m²",
+      "dom_m2": "120",
+      "dzialka_m2": "250"
     }
   ],
   "domiporta": [
@@ -2008,6 +2064,15 @@
       "cena_za_m2": "8827.59 zl/m2",
       "dom_m2": "145",
       "dzialka_m2": "240"
+    },
+    {
+      "url": "https://www.domiporta.pl/nieruchomosci/sprzedam-dom-lomianki-dabrowa-lesna-160m2/157017189",
+      "first_seen": "2026-11-28",
+      "adres": "Łomianki, Dąbrowa Leśna",
+      "cena": "1 120 000 zł",
+      "cena_za_m2": "7 000 zł/m2",
+      "dom_m2": "160,0",
+      "dzialka_m2": "622"
     }
   ],
   "adresowo": [
@@ -3344,6 +3409,15 @@
       "cena_za_m2": "8616 zl/m2",
       "dom_m2": "153.2",
       "dzialka_m2": "360"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-serock-dosin-110-m2-p1z6q7",
+      "first_seen": "2026-11-28",
+      "adres": "Dosin, gmina Serock, powiat legionowski",
+      "cena": "745000",
+      "cena_za_m2": "6749",
+      "dom_m2": "110.39",
+      "dzialka_m2": "516"
     }
   ],
   "gethome": [
@@ -3637,9 +3711,7 @@
       "cena": "950000 zl",
       "cena_za_m2": "7487.39 zl/m2",
       "dom_m2": "126.88",
-      "dzialka_m2": "700",
-      "inactive_since": "2026-11-27",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "700"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/domy-z-garazem-kaluszyn-ul-lipowa-bez-posrednika-ID4B75A",
@@ -3648,9 +3720,7 @@
       "cena": "950000 zl",
       "cena_za_m2": "7487.39 zl/m2",
       "dom_m2": "126.88",
-      "dzialka_m2": "700",
-      "inactive_since": "2026-11-27",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "700"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesne-4-lokale-125-m-z-ogrodkiem-nowa-inwestycja-ID4zKDO",
@@ -5427,7 +5497,9 @@
       "cena": "1499000 zl",
       "cena_za_m2": "7868,77 zl/m2",
       "dom_m2": "190.5",
-      "dzialka_m2": "650"
+      "dzialka_m2": "650",
+      "inactive_since": "2026-11-28",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/sprzedam-dom-skrzeszew-ul-familijna-ID4BMPh",
@@ -5869,6 +5941,87 @@
       "cena_za_m2": "12297.52 zl/m2",
       "dom_m2": "60.5",
       "dzialka_m2": "30"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-161-m-z-garazem-na-dzialce-369-m-katy-wegierskie-ID4EbJ1",
+      "first_seen": "2026-11-28",
+      "adres": "Polna Droga 2, Kąty Węgierskie, Nieporęt, legionowski, mazowieckie",
+      "cena": "1 250 000 zł",
+      "cena_za_m2": "7763,98 zł/m²",
+      "dom_m2": "161 m2",
+      "dzialka_m2": "369 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wygodny-funkcjonalny-uklad-400m-przystanek-ID4Bc6e",
+      "first_seen": "2026-11-28",
+      "adres": "Dziekanów Leśny, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "870 000 zł",
+      "cena_za_m2": "10 609,76 zł/m²",
+      "dom_m2": "82 m2",
+      "dzialka_m2": "239 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-odbiorem-w-q1-2027r-dzialka-865m2-poddasze-75m2-bez-pcc-ID4DRyP",
+      "first_seen": "2026-11-28",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "829 000 zł",
+      "cena_za_m2": "6376,92 zł/m²",
+      "dom_m2": "130 m2",
+      "dzialka_m2": "865 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-86m2-ogrodek-bezposrednio-ID4u9S5",
+      "first_seen": "2026-11-28",
+      "adres": "ul. Wiklinowa, Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 221 347 zł",
+      "cena_za_m2": "14 196,76 zł/m²",
+      "dom_m2": "86,03 m2",
+      "dzialka_m2": "108,62 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-garazem-dzialka-1532-m2-krubin-bezposrednio-ID4D1b3",
+      "first_seen": "2026-11-28",
+      "adres": "ul. Mieczysława Mroza, Krubin, Wieliszew, legionowski, mazowieckie",
+      "cena": "1 100 000 zł",
+      "cena_za_m2": "9173,55 zł/m²",
+      "dom_m2": "119,91 m2",
+      "dzialka_m2": "1532 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-garazem-dzialka-1532-m2-krubin-bezposrednio-ID4D1Fc",
+      "first_seen": "2026-11-28",
+      "adres": "ul. Mieczysława Mroza, Krubin, Wieliszew, legionowski, mazowieckie",
+      "cena": "1 100 000 zł",
+      "cena_za_m2": "9173,55 zł/m²",
+      "dom_m2": "119,91 m2",
+      "dzialka_m2": "1532 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wolnostojacy-dom-z-garazem-skrzeszew-bezposrednio-ID4DvsI",
+      "first_seen": "2026-11-28",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "900 000 zł",
+      "cena_za_m2": "9018,04 zł/m²",
+      "dom_m2": "99,8 m2",
+      "dzialka_m2": "580 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-z-garazem-w-spokojnej-okolicy-ID4Dvt9",
+      "first_seen": "2026-11-28",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "900 000 zł",
+      "cena_za_m2": "9018,04 zł/m²",
+      "dom_m2": "99,8 m2",
+      "dzialka_m2": "530 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-szamocin-las-5-pok-124-m2-garaz-ID4C1ob",
+      "first_seen": "2026-11-28",
+      "adres": "Białołęka Dworska, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 199 000 zł",
+      "cena_za_m2": "9669,35 zł/m²",
+      "dom_m2": "124 m2",
+      "dzialka_m2": "121 m2"
     }
   ]
 }

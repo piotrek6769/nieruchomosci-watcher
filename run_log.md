@@ -2788,3 +2788,31 @@ Nowe ogloszenia (18):
 16. nieruchomosci-online - ul. Orzechowa, Legionowo - 1 249 000 zl - dom 156m2 / dzialka 250m2
 17. nieruchomosci-online - ul. Kolejowa, Legionowo - 859 000 zl - dom 104.38m2 / dzialka 38m2
 18. nieruchomosci-online - ul. Brzegowa, Kiełpin, Łomianki - 1 225 000 zl - dom 151m2 / dzialka 1000m2
+
+## 2026-11-28 (odzyskane, uruchomienie przerwane przed commitem)
+
+Ten wpis odtworzony retrospektywnie 2026-11-29: plik offers.json/index.html/
+geocache.json zawieraly niezacommitowane zmiany z uruchomienia datowanego na
+2026-11-28 (pliki zmodyfikowane ok. 10:12-10:28), ktore zostalo przerwane
+przed krokiem logowania/commitu. Zweryfikowano integralnosc przed
+zacommitowaniem: offers.json to prawidlowy JSON, 649 unikalnych URL-i (0
+duplikatow), index.html i geocache.json juz w pelni zgodne z tym stanem
+offers.json (liczba ofert w naglowku index.html = 649, geocache ma 420
+wpisow) - wyglada na kompletny przebieg kroków 1-8c, ktoremu zabrakło tylko
+logowania i commita/push.
+
+Nowe ogloszenia dodane tego dnia (17, wg first_seen=2026-11-28):
+- otodom: 9
+- olx: 5
+- nieruchomosci-online: 1
+- domiporta: 1
+- adresowo: 1
+
+check_inactive.py (juz wykonany przed przerwaniem): 2 ogloszenia oznaczone
+jako nowo nieaktywne tego dnia, 85 nieaktywnych ogolem w pliku.
+
+Powiadomienie push: nieznany status (to uruchomienie zostalo przerwane przed
+dopisaniem tego log, ale kroki po wyslaniu powiadomienia - regeneracja
+index.html, geocode.py, check_inactive.py - zostaly juz wykonane, co
+wskazuje, ze powiadomienie push prawdopodobnie zostalo juz wyslane przed
+przerwaniem; nie wysylano powiadomienia ponownie w ramach tego odzyskania).
