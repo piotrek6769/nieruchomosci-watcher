@@ -2816,3 +2816,62 @@ dopisaniem tego log, ale kroki po wyslaniu powiadomienia - regeneracja
 index.html, geocode.py, check_inactive.py - zostaly juz wykonane, co
 wskazuje, ze powiadomienie push prawdopodobnie zostalo juz wyslane przed
 przerwaniem; nie wysylano powiadomienia ponownie w ramach tego odzyskania).
+
+## 2026-11-29 12:02 CET
+
+- otodom: ok, 17 linki z wlasnej strony + 36 mirror-y z olx (51 unikalnych po
+  normalizacji /pl/ i deduplikacji), 4 nowe (1 wykluczony jako znany
+  slug-drift ID4DKWB), wszystkie 4 nowe dodane pod limitem 1 500 000 zl
+  (799 000 - 1 255 000 zl).
+- nieruchomosci-online: ok, 40 unikalnych linkow (16 wynikow + 23
+  "polecane"), 5 nowych, 2 dodane pod limitem (1 215 000 i 1 255 000 zl -
+  ten drugi to krzyzowy duplikat tej samej nieruchomosci co nowy wpis
+  otodom ID4Ec5u i gethome 2432778, identyczna cena/metraz, 3 serwisy
+  jednoczesnie), 3 ponad limitem (1 549 000 - 1 590 000 zl) - w tym znany
+  lancuch duplikatow Kielpin Poduchowny/Brzegowa (ID 26892344, 1 215 000 zl,
+  pierwszy raz faktycznie dodany do offers.json pod podniesionym limitem,
+  mimo ze wczesniejsze wpisy w pamieci sugerowaly inaczej).
+- olx: ok, strona zwrocila 1 link native (CID3-ID1dpwKP) ale juz znany - 0
+  nowych natywnych; otodom.pl mirror-y zliczone do otodom.
+- morizon: zablokowane - "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych, 18 nowych, **wszystkie 18 ponad limit**
+  1 500 000 zl (1 540 000 - 6 500 000 zl, w tym znana "Osiedle Sloneczna
+  27-29" ID 682936 ponownie 2 350 000 zl, wciaz nigdy nie dodana) - 0
+  dodanych.
+- adresowo: ok, 39 znalezionych, 1 nowy, dodany pod limitem (Dziekanow
+  Lesny/Bajkowy, 1 225 000 zl).
+- gethome: ok, 2 znalezione, 1 nowy, dodany pod limitem (Jablonna 120m2,
+  1 255 000 zl - krzyzowy duplikat tej samej nieruchomosci co otodom
+  ID4Ec5u i nieruchomosci-online 27160187).
+- rynekpierwotny: zablokowane - HTTP 403 (jak w ostatnich dniach, blok
+  trwaly, bez retry zgodnie z ustalonym wzorcem).
+- oferty-net: zablokowane - "unable to fetch from www.oferty.net" (jak
+  zawsze), bez niepowolanych instrukcji w tresci bledu tym razem.
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per
+zrodlo: nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json (8): 4 otodom + 2
+nieruchomosci-online + 1 adresowo + 1 gethome.
+
+Powiadomienie push: WYSLANE (8 nowych ogloszen, top 2 + link do pelnej
+listy w tresci powiadomienia; dostawa na telefon nie wyslana - Remote
+Control nieaktywne, jak zwykle).
+offers.json: rozbudowany z 649 do 657 ofert (8 nowych), brak duplikatow
+URL zweryfikowany skryptem (liczba unikalnych URL-i == 657).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 423 wpisy).
+check_inactive.py: ok, checked 657: newly inactive 2 (2x otodom HTTP 410),
+reactivated 1 (1x otodom), unknown 16, inactive total 86.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (58 sekcji), sekcja
+2026-11-29 na gorze z wyroznieniem.
+
+Nowe ogloszenia (8):
+1. otodom - Osiedle Debinka, Nowy Dwor Mazowiecki - 1 169 000 zl - dom 81.67m2 / dzialka 45m2
+2. otodom - Kampino Park, Izabelin-Dziekanowek, Czosnow - 799 000 zl - dom 81.72m2 / dzialka 156.6m2
+3. otodom - ul. Wiklinowa, Henrykow, Bialoleka, Warszawa - 1 221 347 zl - dom 85.76m2 / dzialka 108.29m2
+4. otodom - Jablonna - 1 255 000 zl - dom 120.38m2 / dzialka 335.7m2
+5. nieruchomosci-online - Jablonna - 1 255 000 zl - dom 120.38m2 / dzialka 336m2
+6. nieruchomosci-online - Brzegowa, Kielpin Poduchowny, Lomianki - 1 215 000 zl - dom 155.02m2 / dzialka 1000m2
+7. adresowo - Dziekanow Lesny, Bajkowy, Lomianki - 1 225 000 zl - dom 143m2 / dzialka 310m2
+8. gethome - Jablonna - 1 255 000 zl - dom 120.38m2 / dzialka 336m2

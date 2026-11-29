@@ -1298,6 +1298,24 @@
       "cena_za_m2": "5 757,20 zł/m²",
       "dom_m2": "243 m²",
       "dzialka_m2": "917 m²"
+    },
+    {
+      "url": "https://jablonna.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27160187.html",
+      "first_seen": "2026-11-29",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "1255000 zl",
+      "cena_za_m2": "7442.49 zl/m2",
+      "dom_m2": "120.38",
+      "dzialka_m2": "336"
+    },
+    {
+      "url": "https://kielpin-poduchowny.nieruchomosci-online.pl/dom,na-sprzedaz/26892344.html",
+      "first_seen": "2026-11-29",
+      "adres": "Brzegowa, Kiełpin Poduchowny, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1215000 zl",
+      "cena_za_m2": "7837.70 zl/m2",
+      "dom_m2": "155.02",
+      "dzialka_m2": "1000"
     }
   ],
   "olx": [
@@ -3418,6 +3436,15 @@
       "cena_za_m2": "6749",
       "dom_m2": "110.39",
       "dzialka_m2": "516"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-lomianki-dziekanow-lesny-bajkowy-e0b3c4",
+      "first_seen": "2026-11-29",
+      "adres": "Dziekanów Leśny, Bajkowy, gmina Łomianki, powiat warszawski zachodni, mazowieckie",
+      "cena": "1225000 zl",
+      "cena_za_m2": "8566 zl/m2",
+      "dom_m2": "143",
+      "dzialka_m2": "310"
     }
   ],
   "gethome": [
@@ -3425,6 +3452,15 @@
       "url": "https://gethome.pl/oferta/sprzedam-dom-jablonna-120m2-6-pokoi-z-2026-roku-dzialke-336m2-prostokatna-2304080/",
       "first_seen": "2026-11-18",
       "adres": "Jabłonna",
+      "cena": "1255000 zl",
+      "cena_za_m2": "7442 zl/m2",
+      "dom_m2": "120.38",
+      "dzialka_m2": "336"
+    },
+    {
+      "url": "https://gethome.pl/oferta/sprzedam-dom-jablonna-120m2-6-pokoi-z-2026-roku-dzialke-336m2-prostokatna-2432778/",
+      "first_seen": "2026-11-29",
+      "adres": "Jabłonna, legionowski, mazowieckie",
       "cena": "1255000 zl",
       "cena_za_m2": "7442 zl/m2",
       "dom_m2": "120.38",
@@ -4213,9 +4249,7 @@
       "cena": "1139000 zl",
       "cena_za_m2": "8437.04 zl",
       "dom_m2": "135",
-      "dzialka_m2": "440",
-      "inactive_since": "2026-11-24",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "440"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowe-domy-parterowe-z-podwojnym-garazem-ID4zarI",
@@ -4915,7 +4949,9 @@
       "cena": "1200000 zl",
       "cena_za_m2": "12084.59 zl/m2",
       "dom_m2": "99.3",
-      "dzialka_m2": "350"
+      "dzialka_m2": "350",
+      "inactive_since": "2026-11-29",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/piekny-wolnostojacy-dom-z-ogrodem-w-katach-wegierskich-ID4Di5L",
@@ -5688,7 +5724,9 @@
       "cena": "890000 zl",
       "cena_za_m2": "8300.69 zl",
       "dom_m2": "107.22",
-      "dzialka_m2": "250"
+      "dzialka_m2": "250",
+      "inactive_since": "2026-11-29",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-5-pokoi-dzialka-media-puszcza-kaminoska-ID4E6jb",
@@ -6022,6 +6060,42 @@
       "cena_za_m2": "9669,35 zł/m²",
       "dom_m2": "124 m2",
       "dzialka_m2": "121 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-gotowy-do-zamieszkania-osiedle-debinka-ID4Bs79",
+      "first_seen": "2026-11-29",
+      "adres": "Osiedle Dębinka, Nowy Dwór Mazowiecki, nowodworski, mazowieckie",
+      "cena": "1169000 zl",
+      "cena_za_m2": "14313.70 zl/m2",
+      "dom_m2": "81.67",
+      "dzialka_m2": "45"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/kameralne-osiedle-kampino-park-z-prywatnym-lasem-ID4DBnR",
+      "first_seen": "2026-11-29",
+      "adres": "Kampino Park, Izabelin-Dziekanówek, Czosnów, nowodworski, mazowieckie",
+      "cena": "799000 zl",
+      "cena_za_m2": "9777.29 zl/m2",
+      "dom_m2": "81.72",
+      "dzialka_m2": "156.6"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-85m2-ogrodek-bez-posrednikow-ID4u9Qu",
+      "first_seen": "2026-11-29",
+      "adres": "ul. Wiklinowa, Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1221347 zl",
+      "cena_za_m2": "14241.45 zl/m2",
+      "dom_m2": "85.76",
+      "dzialka_m2": "108.29"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/jablonna-kameralna-inwestycja-ID4Ec5u",
+      "first_seen": "2026-11-29",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "1255000 zl",
+      "cena_za_m2": "10425.32 zl/m2",
+      "dom_m2": "120.38",
+      "dzialka_m2": "335.7"
     }
   ]
 }
