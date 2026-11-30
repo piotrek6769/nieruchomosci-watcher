@@ -1316,6 +1316,15 @@
       "cena_za_m2": "7837.70 zl/m2",
       "dom_m2": "155.02",
       "dzialka_m2": "1000"
+    },
+    {
+      "url": "https://kepa-kielpinska.nieruchomosci-online.pl/dom-wolnostojacy,surowy-otwarty/27037728.html",
+      "first_seen": "2026-11-30",
+      "adres": "Kępa Kiełpińska, Łomianki, warszawski zachodni",
+      "cena": "1250000 zl",
+      "cena_za_m2": "5681.82 zl",
+      "dom_m2": "220",
+      "dzialka_m2": "3000"
     }
   ],
   "olx": [
@@ -3445,6 +3454,15 @@
       "cena_za_m2": "8566 zl/m2",
       "dom_m2": "143",
       "dzialka_m2": "310"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-jablonna-trzciany-97-m2-g4u6g0",
+      "first_seen": "2026-11-30",
+      "adres": "Trzciany, gmina Jabłonna, powiat legionowski",
+      "cena": "899000 zl",
+      "cena_za_m2": "9188 zl/m2",
+      "dom_m2": "97.84",
+      "dzialka_m2": "45000"
     }
   ],
   "gethome": [
@@ -3803,7 +3821,9 @@
       "cena": "950000 zl",
       "cena_za_m2": "11103.32 zl/m2",
       "dom_m2": "85.56",
-      "dzialka_m2": "70"
+      "dzialka_m2": "70",
+      "inactive_since": "2026-11-30",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/kameralny-dom-blisko-warszawy-155-79-m-garaz-przestronny-uklad-ID4DFVW",
@@ -4996,7 +5016,9 @@
       "cena": "1299000 zl",
       "cena_za_m2": "9212.77 zl/m2",
       "dom_m2": "141",
-      "dzialka_m2": "342"
+      "dzialka_m2": "342",
+      "inactive_since": "2026-11-30",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/segmenty-w-swietnej-lokalizacji-ID4Be5W",
@@ -6095,7 +6117,18 @@
       "cena": "1255000 zl",
       "cena_za_m2": "10425.32 zl/m2",
       "dom_m2": "120.38",
-      "dzialka_m2": "335.7"
+      "dzialka_m2": "335.7",
+      "inactive_since": "2026-11-30",
+      "inactive_reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesne-bezczynszowe-segmenty-tarchomin-ID4vwDD",
+      "first_seen": "2026-11-30",
+      "adres": "ul. Józefa Mehoffera, Nowodwory, Białołęka, Warszawa",
+      "cena": "1212000 zl",
+      "cena_za_m2": "9994.23 zl",
+      "dom_m2": "121.27",
+      "dzialka_m2": "1323"
     }
   ]
 }

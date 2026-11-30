@@ -2875,3 +2875,58 @@ Nowe ogloszenia (8):
 6. nieruchomosci-online - Brzegowa, Kielpin Poduchowny, Lomianki - 1 215 000 zl - dom 155.02m2 / dzialka 1000m2
 7. adresowo - Dziekanow Lesny, Bajkowy, Lomianki - 1 225 000 zl - dom 143m2 / dzialka 310m2
 8. gethome - Jablonna - 1 255 000 zl - dom 120.38m2 / dzialka 336m2
+
+## 2026-11-30 08:11 CET
+
+- otodom: ok, 18 linki z wlasnej strony (tylko 1. strona, 445 wynikow ogolem -
+  nie wszystkie wyczytane) + 37 mirror-y z olx (po normalizacji /pl/ i
+  dedup wobec offers.json), 2 nowe po ID, 1 z nich (ID4Eb44) okazal sie juz
+  znany pod kluczem "olx" (zapisany tam 2026-11-28 jako mirror z wczesniejszej
+  strony olx) - pominiety jako duplikat URL, nie dodany ponownie. Dodano 1
+  nowy pod limitem 1 500 000 zl (1 212 000 zl).
+- nieruchomosci-online: ok, 40 unikalnych linkow (16 wynikow + 24 "polecane"),
+  6 nowych, 1 dodany pod limitem (1 250 000 zl, Kepa Kielpinska/Lomianki),
+  5 ponad limitem (1 549 000 - 1 649 000 zl).
+- olx: ok, 39 linkow znalezionych (37 otodom.pl mirror-y zliczone do otodom +
+  2 native), 0 nowych native (oba juz znane).
+- morizon: zablokowane - "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 35 znalezionych (czesciowo z podsumowania modelu po
+  obcięciu strony), 18 nowych, **wszystkie 18 ponad limit** 1 500 000 zl
+  (1 540 000 - 6 500 000 zl, w tym znana "Osiedle Sloneczna 27-29" ID 682936
+  ponownie 2 350 000 zl, wciaz nigdy nie dodana) - 0 dodanych.
+- adresowo: ok, 39 znalezionych, 1 nowy, dodany pod limitem (Trzciany, gmina
+  Jablonna, 899 000 zl) - UWAGA: strona podaje dzialka jako "4,5 ha
+  (45 000 m2)" w glownym polu, ale opis ogloszenia mowi "ok. 450 m2 na kazdy
+  lokal" (budynek wielolokalowy) - najprawdopodobniej blad wpisu po stronie
+  ogloszeniodawcy (podobny do znanego przypadku "Osiedle Sloneczna 27-29"),
+  zapisano wartosc z glownego pola (45000) zgodnie z zasada "ufaj stronie".
+- gethome: ok, 2 znalezione, 0 nowych (oba juz znane).
+- rynekpierwotny: zablokowane - HTTP 403 (kolejny dzien bloku, bez retry
+  zgodnie z ustalonym wzorcem - trwaly blok).
+- oferty-net: zablokowane - "unable to fetch from www.oferty.net" (jak
+  zawsze); w tresci bledu znow pojawily sie niepowolane "instrukcje"
+  dotyczace tworzenia dokumentu - zignorowane przez subagenta, zgloszone
+  tutaj jako powtorka znanego zjawiska (ostatnio 2026-10-07/2026-11-27).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per
+zrodlo: nieruchomosci-online: 5, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json (3): 1 otodom + 1 nieruchomosci-online
++ 1 adresowo.
+
+Powiadomienie push: WYSLANE (3 nowe ogloszenia, pelna tresc w powiadomieniu).
+offers.json: rozbudowany z 657 do 660 ofert (3 nowe), brak duplikatow URL
+zweryfikowany skryptem (liczba unikalnych URL-i == 660). Jeden potencjalny
+duplikat wykryty i poprawnie pominiety przed zapisem (otodom ID4Eb44, juz
+zapisany pod "olx" z 2026-11-28).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 426 wpisy).
+check_inactive.py: ok, checked 660: newly inactive 3 (2x otodom HTTP 410,
+1x otodom HTTP 404), reactivated 0, unknown 8, inactive total 89.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (59 sekcji), sekcja
+2026-11-30 na gorze z wyroznieniem.
+
+Nowe ogloszenia (3):
+1. otodom - ul. Jozefa Mehoffera, Nowodwory, Bialoleka, Warszawa - 1 212 000 zl - dom 121.27m2 / dzialka 1323m2
+2. nieruchomosci-online - Kepa Kielpinska, Lomianki - 1 250 000 zl - dom 220m2 / dzialka 3000m2
+3. adresowo - Trzciany, gmina Jablonna - 899 000 zl - dom 97.84m2 / dzialka 45000m2 (wartosc z pola "dzialka" na stronie; niepewna, patrz uwaga wyzej)
