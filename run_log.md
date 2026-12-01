@@ -2930,3 +2930,61 @@ Nowe ogloszenia (3):
 1. otodom - ul. Jozefa Mehoffera, Nowodwory, Bialoleka, Warszawa - 1 212 000 zl - dom 121.27m2 / dzialka 1323m2
 2. nieruchomosci-online - Kepa Kielpinska, Lomianki - 1 250 000 zl - dom 220m2 / dzialka 3000m2
 3. adresowo - Trzciany, gmina Jablonna - 899 000 zl - dom 97.84m2 / dzialka 45000m2 (wartosc z pola "dzialka" na stronie; niepewna, patrz uwaga wyzej)
+
+## 2026-12-01 08:07 CET
+
+- otodom: ok, 26 linkow z wlasnej strony (17 weryfikowalnych + 9 z podsumowania
+  modelu po obcieciu strony, 443 wyniki ogolem - tylko 1. strona czytana) + 37
+  mirror-y z olx (po normalizacji i dedup wobec offers.json wg ID), 8 nowych po
+  ID pod limitem 1 500 000 zl (809k-1 450k), 0 ponad limitem.
+- nieruchomosci-online: ok, 41 unikalnych linkow (15 wynikow wyszukiwania + 26
+  "polecane" - strona rownoczesnie pokazala sprzeczny banner "Na radarze pusto",
+  zignorowano jako kosmetyczny blad strony), 8 nowych, 5 dodanych pod limitem
+  (809k-1 469k), 3 ponad limitem (1 550k-1 650k) - 2 z dodanych (Grudzie/
+  Bukowiec 888k/111.55m2 i 809k/99.40m2) sa identyczne cena/metrazem z nowymi
+  ogloszeniami otodom (ID4Edok, ID4Edov) znalezionymi tego samego dnia - ta sama
+  nieruchomosc cross-posted na dwoch portalach, oba wiersze zachowane zgodnie z
+  zasada jeden-URL-jeden-wiersz.
+- olx: ok, 41 linkow (39 otodom.pl mirror-y zliczone do otodom + 2 native), 0
+  nowych native (oba juz znane).
+- morizon: zablokowane - "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych (27 weryfikowalnych + 9 z podsumowania po
+  obcieciu), 18 nowych, **wszystkie 18 ponad limit** 1 500 000 zl (1 540k-6 500k
+  zl) - 0 dodanych. Kilka duzych/drogich domow w Lomiankach i Warszawie
+  Bialolece (do 760m2/6.5M), standardowy wzorzec dla tego zrodla.
+- adresowo: ok, 39 znalezionych, 0 nowych (wszystkie juz znane).
+- gethome: ok, 1 znaleziony, 0 nowych (juz znany).
+- rynekpierwotny: zablokowane - HTTP 403 (kolejny dzien bloku, trwaly blok, bez
+  retry zgodnie z ustalonym wzorcem).
+- oferty-net: zablokowane - "unable to fetch from www.oferty.net" (jak zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per zrodlo:
+nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json (13): 8 otodom + 5 nieruchomosci-online.
+
+Powiadomienie push: WYSLANE (13 nowych ogloszen, skrocona lista + link do pelnej
+listy).
+offers.json: rozbudowany z 660 do 673 ofert (13 nowych), brak duplikatow URL
+zweryfikowany skryptem (liczba unikalnych URL-i == 673).
+geocode.py: ok, dogeokodowano 7 nowych adresow (cache 433 wpisy).
+check_inactive.py: ok, checked 673: newly inactive 7, reactivated 2, unknown 10,
+inactive total 94.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (60 sekcji), sekcja
+2026-12-01 na gorze z wyroznieniem (13 ofert).
+
+Nowe ogloszenia (13):
+1. otodom - Skierdy, Jablonna - 1 350 000 zl - dom 214.13m2 / dzialka 753m2
+2. otodom - Warszawska, Czosnow - 850 000 zl - dom 93m2 / dzialka 420.73m2
+3. otodom - ul. Grudzie, Legionowo - 809 000 zl - dom 99.4m2 / dzialka 320m2
+4. otodom - ul. Grudzie, Legionowo - 888 000 zl - dom 111.55m2 / dzialka 320m2
+5. otodom - ul. Lubeckiego, Legionowo - 1 199 000 zl - dom 119m2 / dzialka 150m2
+6. otodom - Kepa Kielpinska, Lomianki - 1 435 000 zl - dom 153m2 / dzialka 1386m2
+7. otodom - Kielpin Poduchowny, Lomianki - 1 450 000 zl - dom 136m2 / dzialka 1400m2
+8. otodom - Skrzeszew, Wieliszew - 965 000 zl - dom 129m2 / dzialka 800m2
+9. nieruchomosci-online - ul. Lawendowa, Kielpin, Lomianki - 1 349 000 zl - dom 113m2 / dzialka 320m2
+10. nieruchomosci-online - ul. Grudzie, Bukowiec, Legionowo - 888 000 zl - dom 111.55m2 / dzialka 320m2
+11. nieruchomosci-online - ul. Grudzie, Bukowiec, Legionowo - 809 000 zl - dom 99.40m2 / dzialka 320m2
+12. nieruchomosci-online - Kepa Kielpinska, Lomianki - 1 435 000 zl - dom 200m2 / dzialka 1386m2
+13. nieruchomosci-online - Chotomow, Jablonna - 1 469 000 zl - dom 122m2 / dzialka 700m2

@@ -396,7 +396,9 @@
       "cena": "799 000 zł",
       "cena_za_m2": "6 746,60 zł/m²",
       "dom_m2": "118,43",
-      "dzialka_m2": "130"
+      "dzialka_m2": "130",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://stanislawow-drugi.nieruchomosci-online.pl/dom,na-sprzedaz/26768229.html",
@@ -590,7 +592,9 @@
       "cena": "799000 zl",
       "cena_za_m2": "6746.60 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "130"
+      "dzialka_m2": "130",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/26951506.html",
@@ -1325,6 +1329,51 @@
       "cena_za_m2": "5681.82 zl",
       "dom_m2": "220",
       "dzialka_m2": "3000"
+    },
+    {
+      "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/27027427.html",
+      "adres": "ul. Lawendowa, Kiełpin, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1349000 zl",
+      "cena_za_m2": "11938.05 zl/m2",
+      "dom_m2": "113",
+      "dzialka_m2": "320",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/27163488.html",
+      "adres": "ul. Grudzie, Bukowiec, Legionowo, mazowieckie",
+      "cena": "888000 zl",
+      "cena_za_m2": "7960.56 zl/m2",
+      "dom_m2": "111.55",
+      "dzialka_m2": "320",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/27163478.html",
+      "adres": "ul. Grudzie, Bukowiec, Legionowo, legionowski, mazowieckie",
+      "cena": "809000 zl",
+      "cena_za_m2": "8138.83 zl/m2",
+      "dom_m2": "99.40",
+      "dzialka_m2": "320",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://kepa-kielpinska.nieruchomosci-online.pl/dom,na-sprzedaz/27162933.html",
+      "adres": "Kępa Kiełpińska, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1435000 zl",
+      "cena_za_m2": "7175 zl/m2",
+      "dom_m2": "200",
+      "dzialka_m2": "1386",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://chotomow.nieruchomosci-online.pl/dom,na-sprzedaz/26848209.html",
+      "adres": "Chotomów, Jabłonna, legionowski, mazowieckie",
+      "cena": "1469000 zl",
+      "cena_za_m2": "12040.98 zl/m2",
+      "dom_m2": "122",
+      "dzialka_m2": "700",
+      "first_seen": "2026-12-01"
     }
   ],
   "olx": [
@@ -1390,9 +1439,7 @@
       "cena": "1 050 000 zł",
       "cena_za_m2": "8 203,13 zł/m²",
       "dom_m2": "133",
-      "dzialka_m2": "420-450",
-      "inactive_since": "2026-11-27",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "420-450"
     },
     {
       "url": "https://www.olx.pl/d/oferta/nowe-domy-juz-gotowe-i-1-dom-wolnostojacy-lomianki-dabrowa-zobacz-bez-podatku-2-CID3-ID16fbu3.html",
@@ -1551,7 +1598,9 @@
       "cena": "1 150 000 zł",
       "cena_za_m2": "15 333,33 zł/m²",
       "dom_m2": "75",
-      "dzialka_m2": "400"
+      "dzialka_m2": "400",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.olx.pl/d/oferta/dom-blizniak-w-zabudowie-szeregowej-CID3-ID1dhvYX.html",
@@ -4404,9 +4453,7 @@
       "cena_za_m2": "9493,27 zl/m2",
       "dom_m2": "126.3",
       "dzialka_m2": "2000",
-      "first_seen": "2026-11-16",
-      "inactive_since": "2026-11-17",
-      "inactive_reason": "HTTP 404"
+      "first_seen": "2026-11-16"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/4-pokoje-i-pkp-km-ic-i-lotnisko-i-klimatyzacja-ID4E0xA",
@@ -5274,7 +5321,9 @@
       "cena_za_m2": "9466.42 zl/m2",
       "dom_m2": "131.94",
       "dzialka_m2": "600",
-      "first_seen": "2026-11-20"
+      "first_seen": "2026-11-20",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/domy-wolnostojace-z-dzialkami-od-1100-m-krubin-ID4DHI3",
@@ -5346,7 +5395,9 @@
       "cena": "1255000 zl",
       "cena_za_m2": "10425 zl/m2",
       "dom_m2": "120.38",
-      "dzialka_m2": "335.7"
+      "dzialka_m2": "335.7",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/przedsprzedaz-ogrodek-blisko-terenow-zielonych-bez-prowizji-ID4BoFS",
@@ -5355,7 +5406,9 @@
       "cena": "785000 zl",
       "cena_za_m2": "7897 zl/m2",
       "dom_m2": "99.4",
-      "dzialka_m2": "320"
+      "dzialka_m2": "320",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/przedsprzedaz-ogrodek-30-83-m2-kanalizacja-bez-prowizji-ID4Btoh",
@@ -5364,7 +5417,9 @@
       "cena": "839000 zl",
       "cena_za_m2": "7521 zl/m2",
       "dom_m2": "111.55",
-      "dzialka_m2": "320"
+      "dzialka_m2": "320",
+      "inactive_since": "2026-12-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wyjatkowy-segment-narozny-przy-stadninie-koni-ogrod-175-m-ID4Dytt",
@@ -6129,6 +6184,78 @@
       "cena_za_m2": "9994.23 zl",
       "dom_m2": "121.27",
       "dzialka_m2": "1323"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/duzy-ogrod-z-nawodnieniemgaraz-dwustanowiskowy20min-od-warszawy-ID4EduQ",
+      "adres": "Skierdy, Jabłonna, legionowski, mazowieckie",
+      "cena": "1350000 zl",
+      "cena_za_m2": "6304.58 zl/m2",
+      "dom_m2": "214.13",
+      "dzialka_m2": "753",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-ogrodem-w-czosnowie-blisko-kampinosu-ID4Edty",
+      "adres": "Warszawska, Czosnów, nowodworski, mazowieckie",
+      "cena": "850000 zl",
+      "cena_za_m2": "9139.78 zl/m2",
+      "dom_m2": "93",
+      "dzialka_m2": "420.73",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/przedsprzedaz-ogrodek-blisko-terenow-zielonych-bez-prowizji-ID4Edov",
+      "adres": "ul. Grudzie, Legionowo, legionowski, mazowieckie",
+      "cena": "809000 zl",
+      "cena_za_m2": "8138.83 zl/m2",
+      "dom_m2": "99.4",
+      "dzialka_m2": "320",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/przedsprzedaz-ogrodek-30-83-m2-kanalizacja-bez-prowizji-ID4Edok",
+      "adres": "ul. Grudzie, Legionowo, legionowski, mazowieckie",
+      "cena": "888000 zl",
+      "cena_za_m2": "7960.56 zl/m2",
+      "dom_m2": "111.55",
+      "dzialka_m2": "320",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-119-m-bezczynszowy-ogrod-sauna-500-m-od-pkp-legionowo-ID4EdhC",
+      "adres": "ul. Franciszka Ksawerego Lubeckiego, Legionowo, legionowski, mazowieckie",
+      "cena": "1199000 zl",
+      "cena_za_m2": "10075.63 zl/m2",
+      "dom_m2": "119",
+      "dzialka_m2": "150",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-twoich-marzen-przy-wisle-gotowy-do-zamieszka-ID4Eddg",
+      "adres": "Kępa Kiełpińska, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1435000 zl",
+      "cena_za_m2": "9379.08 zl/m2",
+      "dom_m2": "153",
+      "dzialka_m2": "1386",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/kielpin-111-50-m-nowoczesny-dom-z-antresola-ID4DRZQ",
+      "adres": "Kiełpin Poduchowny, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1450000 zl",
+      "cena_za_m2": "10661.76 zl/m2",
+      "dom_m2": "136",
+      "dzialka_m2": "1400",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-garazem-skrzeszew-promocja-ID4j9oa",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "965000 zl",
+      "cena_za_m2": "7480.62 zl/m2",
+      "dom_m2": "129",
+      "dzialka_m2": "800",
+      "first_seen": "2026-12-01"
     }
   ]
 }
