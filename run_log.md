@@ -2988,3 +2988,75 @@ Nowe ogloszenia (13):
 11. nieruchomosci-online - ul. Grudzie, Bukowiec, Legionowo - 809 000 zl - dom 99.40m2 / dzialka 320m2
 12. nieruchomosci-online - Kepa Kielpinska, Lomianki - 1 435 000 zl - dom 200m2 / dzialka 1386m2
 13. nieruchomosci-online - Chotomow, Jablonna - 1 469 000 zl - dom 122m2 / dzialka 700m2
+
+## 2026-12-04 08:49 CET
+
+- otodom: ok, strona zwrocila 20 weryfikowalnych linkow + 1 przyciety + 11 z
+  podsumowania modelu (443 wyniki ogolem, tylko 1. strona czytana; 1 link z
+  podsumowania ("/hpr/...ID9P5lml") odrzucony jako podejrzany - slug nie
+  zgadzal sie z tytulem), 32 unikalne kandydaty po ID + 40 mirror-y z olx (po
+  normalizacji/dedup wg ID) = 68 unikalnych ID, 12 nowych po ID pod limitem
+  1 500 000 zl - z czego 1 (ID4Eehs, znaleziony przez olx) zwrocil HTTP 404 przy
+  pobieraniu szczegolow i zostal pominiety bez dodania (nie liczony do limitu).
+  11 faktycznie dodanych. Zero ponad limitem.
+- nieruchomosci-online: ok, 41 unikalnych linkow (15 wynikow wyszukiwania + 26
+  "polecane"), 8 nowych, 5 dodanych pod limitem (899k-1 379k), 3 ponad limitem
+  (1 550k-1 600k).
+- olx: ok, 41 linkow (1 native + 40 otodom.pl mirror-y zliczone do otodom po
+  dedup), 0 nowych native (juz znany).
+- morizon: zablokowane - "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych (27 weryfikowalnych + 9 z podsumowania), 18
+  nowych, **wszystkie 18 ponad limit** 1 500 000 zl (1 540k-6 500k zl, w tym
+  kilka bardzo duzych/drogich domow w Lomiankach i Warszawie Bialolece do
+  760m2/6.5M) - 0 dodanych.
+- adresowo: ok, 39 znalezionych, 2 nowe, oba dodane pod limitem (Legionowo/
+  Lubeckiego 1 199 000 zl, Dziekanow Polski/Rolnicza 1 349 000 zl).
+- gethome: ok, 1 znaleziony, 0 nowych (juz znany).
+- rynekpierwotny: zablokowane - HTTP 403 (kolejny dzien bloku, trwaly blok,
+  bez retry zgodnie z ustalonym wzorcem).
+- oferty-net: zablokowane - "unable to fetch from www.oferty.net" (jak zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per zrodlo:
+nieruchomosci-online: 3, domiporta: 18.
+
+Techniczna uwaga: przy pierwszym liczeniu duplikatow wg ID dla otodom/olx
+wykryto blad w skrypcie pomocniczym (`.rstrip('.html')` ucinalo pojedyncze
+znaki z konca stringa, nie literalny sufiks, co blednie sklasyfikowalo
+ID4E7El jako "nowy" mimo ze byl juz zapisany od 2026-11-25) - wykryte i
+poprawione przed zapisem dzieki koncowej weryfikacji unikalnosci URL-i
+(asercja w skrypcie zglosila duplikat), offers.json nie zostal uszkodzony.
+
+Nowe ogloszenia dodane do offers.json (18): 11 otodom + 5 nieruchomosci-online
++ 2 adresowo.
+
+Powiadomienie push: WYSLANE (18 nowych ogloszen, skrocona lista + link do
+pelnej listy).
+offers.json: rozbudowany z 673 do 691 ofert (18 nowych), brak duplikatow URL
+zweryfikowany skryptem (liczba unikalnych URL-i == 691).
+geocode.py: ok, dogeokodowano 14 nowych adresow (cache 447 wpisy).
+check_inactive.py: ok, checked 691: newly inactive 9 (2x nieruchomosci-online
+ogloszenie archiwalne, 1x olx HTTP 410, 6x otodom HTTP 410), reactivated 1,
+unknown 8, inactive total 102.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (61 sekcji), sekcja
+2026-12-04 na gorze z wyroznieniem (18 ofert).
+
+Nowe ogloszenia (18):
+1. otodom - ul. Jana Brzechwy, Skrzeszew, Wieliszew - 999 000 zl - dom 138m2 / dzialka 3000m2
+2. otodom - Legionowo - 1 195 000 zl - dom 190m2 / dzialka 200m2
+3. otodom - ul. Przyszlosc, Stanislawow Pierwszy, Nieporet - 910 000 zl - dom 114.43m2 / dzialka 312m2
+4. otodom - Legionowo - 999 000 zl - dom 131m2 / dzialka 450m2
+5. otodom - Skrzeszew, Wieliszew - 879 000 zl - dom 154.71m2 / dzialka 750m2
+6. otodom - ul. Szkolna, Jozefow, Nieporet - 828 000 zl - dom 127m2 / dzialka 146m2
+7. otodom - ul. Lesna, Michalow-Reginow, Wieliszew - 1 399 000 zl - dom 139.2m2 / dzialka 940m2
+8. otodom - Lomianki Dolne, Lomianki - 949 000 zl - dom 105m2 / dzialka 270m2
+9. otodom - ul. Debowa, Choszczowka, Bialoleka, Warszawa - 1 275 000 zl - dom 125m2 / dzialka 170m2
+10. otodom - Legionowo - 899 000 zl - dom 127m2 / dzialka 25m2
+11. otodom - ul. Sierakowska, Lomianki - 1 399 000 zl - dom 230m2 / dzialka 464m2
+12. nieruchomosci-online - Legionowo - 899 000 zl - dom 127m2 / dzialka 25m2
+13. nieruchomosci-online - Legionowo - 899 000 zl - dom 127m2 / dzialka -m2
+14. nieruchomosci-online - Centrum, Legionowo - 1 195 000 zl - dom 182.08m2 / dzialka 200m2
+15. nieruchomosci-online - ul. Zlota, Chotomow, Jablonna - 1 379 000 zl - dom 115m2 / dzialka 573.5m2
+16. nieruchomosci-online - ul. Koscielna Droga, Lomianki Dolne, Lomianki - 1 350 000 zl - dom 120m2 / dzialka 300m2
+17. adresowo - ul. Franciszka Ksawerego Lubeckiego, Legionowo - 1 199 000 zl - dom 79.66m2 / dzialka 150m2
+18. adresowo - ul. Rolnicza, Dziekanow Polski, gmina Lomianki - 1 349 000 zl - dom 114.5m2 / dzialka 950m2
