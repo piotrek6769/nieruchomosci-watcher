@@ -4820,7 +4820,9 @@
       "cena": "1180000 zl",
       "cena_za_m2": "9988,15 zl/m2",
       "dom_m2": "118.14",
-      "dzialka_m2": "277"
+      "dzialka_m2": "277",
+      "inactive_since": "2026-12-05",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/skierdy-bezposrednio-ul-modlinska-ID4zLnK",
@@ -6434,6 +6436,78 @@
       "cena_za_m2": "6082.61 zl/m2",
       "dom_m2": "230",
       "dzialka_m2": "464"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokoi-garaz-klimatyzacja-duza-dzialka-ID4EhXs",
+      "first_seen": "2026-12-05",
+      "adres": "ul. Goscinna, Stanislawow Drugi, Nieporet, powiat legionowski",
+      "cena": "1055000 zl",
+      "cena_za_m2": "8377.67 zl/m2",
+      "dom_m2": "125.93",
+      "dzialka_m2": "430"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-bialoleka-120-m2-5-pokoi-piekna-dzialka-kanalizacja-ID4qvIf",
+      "first_seen": "2026-12-05",
+      "adres": "Bialoleka Dworska, Bialoleka, Warszawa",
+      "cena": "980000 zl",
+      "cena_za_m2": "8166.67 zl/m2",
+      "dom_m2": "120",
+      "dzialka_m2": "200"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-85m2-ogrodek-bez-prowizji-ID4u9QE",
+      "first_seen": "2026-12-05",
+      "adres": "ul. Wiklinowa, Henrykow, Bialoleka, Warszawa",
+      "cena": "1243107 zl",
+      "cena_za_m2": "14476.62 zl/m2",
+      "dom_m2": "85.87",
+      "dzialka_m2": "123.2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/skrajny-segment-duzy-ogrod-kameralne-osiedle-top-lokalizacja-ID4EhM3",
+      "first_seen": "2026-12-05",
+      "adres": "ul. Stanislawa Staszica, Lomianki, powiat warszawski zachodni",
+      "cena": "1299000 zl",
+      "cena_za_m2": "9212.77 zl/m2",
+      "dom_m2": "141",
+      "dzialka_m2": "342"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowy-dom-z-dzialka-bez-pcc-ID4EhCK",
+      "first_seen": "2026-12-05",
+      "adres": "Olszewnica Stara, Wieliszew, powiat legionowski",
+      "cena": "759000 zl",
+      "cena_za_m2": "6781.63 zl/m2",
+      "dom_m2": "111.92",
+      "dzialka_m2": "600"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/ostatni-kameralny-blizniak-z-garazem-ul-jasnogorska-w-legionowie-ID4DC6R",
+      "first_seen": "2026-12-05",
+      "adres": "ul. Jasnogorska, Legionowo",
+      "cena": "1390000 zl",
+      "cena_za_m2": "9190.69 zl/m2",
+      "dom_m2": "151.24",
+      "dzialka_m2": "373.7"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-o-pow-124-46m2-z-ogrodkiem-warszawa-ID4A2z3",
+      "first_seen": "2026-12-05",
+      "adres": "ul. Kazimierza Pulaskiego, Henrykow, Bialoleka, Warszawa",
+      "cena": "1240000 zl",
+      "cena_za_m2": "9963.04 zl/m2",
+      "dom_m2": "124.46",
+      "dzialka_m2": "25"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-w-zabudowie-blizniaczej-z-duza-dzialka-1-km-od-warszawy-ID4DDFp",
+      "first_seen": "2026-12-05",
+      "adres": "Nowoczesna, Rembelszczyzna, Nieporet, powiat legionowski",
+      "cena": "1380000 zl",
+      "cena_za_m2": "10072.99 zl/m2",
+      "dom_m2": "137",
+      "dzialka_m2": "638"
     }
   ]
 }

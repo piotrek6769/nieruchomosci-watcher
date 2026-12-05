@@ -71,7 +71,7 @@
 <body>
 <header>
   <h1>Nieruchomosci Watcher - domy, Jablonna / powiat legionowski</h1>
-  <div class="meta">Ostatnia aktualizacja: 2026-12-04 08:49 CET &middot; Liczba ofert ogolem: 691</div>
+  <div class="meta">Ostatnia aktualizacja: 2026-12-05 09:13 CET &middot; Liczba ofert ogolem: 699</div>
 </header>
 <!-- MAP START (copied verbatim from map_snippet.html) -->
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -82,33 +82,141 @@
   #offers-filter input { width: 7.5em; padding: 0.3rem 0.4rem; font: inherit; border: 1px solid rgba(128,128,128,0.5); border-radius: 4px; background: transparent; color: inherit; }
   #offers-filter button { padding: 0.3rem 0.7rem; font: inherit; border: 1px solid rgba(128,128,128,0.5); border-radius: 4px; background: rgba(128,128,128,0.12); color: inherit; cursor: pointer; }
   #offers-filter .of-info { opacity: 0.75; }
+  .fav-on { color: #f2a600; }
+  .fav-cell { width: 1.8em; text-align: center; padding-left: 0.3rem !important; padding-right: 0.3rem !important; }
+  button.fav-btn { border: 0; background: none; padding: 0 0.15rem; font-size: 1.2rem; line-height: 1; cursor: pointer; color: rgba(128,128,128,0.7); }
+  button.fav-btn.fav-on { color: #f2a600; }
+  button.fav-btn:hover { transform: scale(1.2); }
+  tr.fav-row td { background: rgba(242,166,0,0.10); }
 </style>
 <section id="offers-filter-section" style="margin-bottom:1rem">
   <div id="offers-filter"></div>
 </section>
-<script src="filter.js"></script>
+<script src="favs.js?v=3"></script>
+<script src="filter.js?v=3"></script>
 <section id="offers-map-section" style="margin-bottom:1.5rem">
   <div id="offers-map" style="height:480px;border-radius:8px;border:1px solid rgba(128,128,128,0.35)"></div>
   <div id="offers-map-info" style="opacity:0.75;font-size:0.85rem;margin-top:0.4rem">Ladowanie mapy...</div>
 </section>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="map.js"></script>
+<script src="map.js?v=3"></script>
 <style>
   #offers-stats-section h2 { font-size: 1.15rem; margin: 0 0 0.3rem 0; }
   #offers-stats-section .st-note { opacity: 0.75; font-size: 0.85rem; margin: 0 0 0.6rem 0; }
   #offers-stats .st-sub { opacity: 0.7; font-size: 0.82rem; }
   #offers-stats .st-empty { opacity: 0.4; text-align: center; }
   #offers-stats .st-total td { border-top: 2px solid rgba(128,128,128,0.6); }
+  #offers-stats-chart { margin-top: 1rem; }
+  #offers-stats-chart .sc-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; font-size: 0.85rem; margin-bottom: 0.4rem; }
+  #offers-stats-chart .sc-legend button { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.1rem 0.2rem; font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
+  #offers-stats-chart .sc-legend button.sc-off { opacity: 0.35; text-decoration: line-through; }
+  #offers-stats-chart .sc-tip { position: absolute; pointer-events: none; font-size: 0.82rem; line-height: 1.45; padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(128,128,128,0.35); background: Canvas; color: CanvasText; box-shadow: 0 2px 8px rgba(0,0,0,0.15); white-space: nowrap; }
+  #offers-stats-chart .sc-th { font-weight: 600; margin-bottom: 0.15rem; }
+  #offers-stats-chart .sc-sw { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 0.35rem; }
+  #offers-stats-chart .sc-n { opacity: 0.7; }
 </style>
 <section id="offers-stats-section" style="margin-bottom:1.5rem">
   <h2>Srednie ceny wg miesiaca i rejonu</h2>
   <p class="st-note">Miesiac = data znalezienia oferty. Pogrubione: srednia cena za m2 domu; pod spodem srednia cena calkowita i liczba ofert.</p>
   <div id="offers-stats">Liczenie statystyk...</div>
+  <div id="offers-stats-chart"></div>
 </section>
-<script src="stats.js"></script>
+<script src="stats.js?v=3"></script>
 <!-- MAP END -->
     <section>
-      <h2 class="date-heading fresh">Oferty z dnia 4 grudnia 2026 (18 ofert)</h2>
+      <h2 class="date-heading fresh">Oferty z dnia 5 grudnia 2026 (8 ofert)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Adres</th>
+              <th>Cena</th>
+              <th>Cena/m2</th>
+              <th>Dom (m2)</th>
+              <th>Dzialka (m2)</th>
+              <th>Zrodlo</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Olszewnica Stara, Wieliszew, powiat legionowski</td>
+              <td>759000 zl</td>
+              <td>6781.63 zl/m2</td>
+              <td>111.92</td>
+              <td>600</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/nowy-dom-z-dzialka-bez-pcc-ID4EhCK" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>Bialoleka Dworska, Bialoleka, Warszawa</td>
+              <td>980000 zl</td>
+              <td>8166.67 zl/m2</td>
+              <td>120</td>
+              <td>200</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/blizniak-bialoleka-120-m2-5-pokoi-piekna-dzialka-kanalizacja-ID4qvIf" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>ul. Goscinna, Stanislawow Drugi, Nieporet, powiat legionowski</td>
+              <td>1055000 zl</td>
+              <td>8377.67 zl/m2</td>
+              <td>125.93</td>
+              <td>430</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/5-pokoi-garaz-klimatyzacja-duza-dzialka-ID4EhXs" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>ul. Kazimierza Pulaskiego, Henrykow, Bialoleka, Warszawa</td>
+              <td>1240000 zl</td>
+              <td>9963.04 zl/m2</td>
+              <td>124.46</td>
+              <td>25</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/nowoczesny-dom-o-pow-124-46m2-z-ogrodkiem-warszawa-ID4A2z3" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>ul. Wiklinowa, Henrykow, Bialoleka, Warszawa</td>
+              <td>1243107 zl</td>
+              <td>14476.62 zl/m2</td>
+              <td>85.87</td>
+              <td>123.2</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/5-pokojowy-dom-85m2-ogrodek-bez-prowizji-ID4u9QE" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>ul. Stanislawa Staszica, Lomianki, powiat warszawski zachodni</td>
+              <td>1299000 zl</td>
+              <td>9212.77 zl/m2</td>
+              <td>141</td>
+              <td>342</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/skrajny-segment-duzy-ogrod-kameralne-osiedle-top-lokalizacja-ID4EhM3" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>Nowoczesna, Rembelszczyzna, Nieporet, powiat legionowski</td>
+              <td>1380000 zl</td>
+              <td>10072.99 zl/m2</td>
+              <td>137</td>
+              <td>638</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/dom-w-zabudowie-blizniaczej-z-duza-dzialka-1-km-od-warszawy-ID4DDFp" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+            <tr>
+              <td>ul. Jasnogorska, Legionowo</td>
+              <td>1390000 zl</td>
+              <td>9190.69 zl/m2</td>
+              <td>151.24</td>
+              <td>373.7</td>
+              <td>otodom</td>
+              <td><a href="https://www.otodom.pl/pl/oferta/ostatni-kameralny-blizniak-z-garazem-ul-jasnogorska-w-legionowie-ID4DC6R" target="_blank" rel="noopener">oferta</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2 class="date-heading">Oferty z dnia 4 grudnia 2026 (18 ofert)</h2>
       <div class="table-wrap">
         <table>
           <thead>

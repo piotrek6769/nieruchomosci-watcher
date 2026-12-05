@@ -32,6 +32,8 @@
     [Infinity, "#111111", "ponad 12 tyg."],
   ];
   var INACTIVE = "#dc2626"; // offers marked by check_inactive.py (inactive_since)
+  var FAV = "#f2a600"; // ring around offers starred "Lubię to" (favs.js)
+  var favs = window.offerFavs;
 
   function num(s) { // "1 150 000 zł" / "1150000 zl" / "125,5" -> number
     s = String(s == null ? "" : s).replace(/[\s ]/g, "").replace(",", ".");
@@ -65,7 +67,8 @@
     d.innerHTML = "<b>Wiek ogloszenia</b><br>" + AGE.concat([[0, INACTIVE, "usunieta / nieaktualna"]]).map(function (a) {
       return '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;' +
         "vertical-align:-1px;background:" + a[1] + '"></span>' + a[2];
-    }).join("<br>");
+    }).join("<br>") + '<br><span style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;' +
+      "vertical-align:-1px;border:2px solid " + FAV + '"></span>&#9733; ulubiona';
     return d;
   };
   legend.addTo(map);
@@ -108,8 +111,9 @@
         }
         var o = it.o, approx = it.g[2] > 0, fresh = o.first_seen === newest;
         var days = ageDays(o.first_seen), cls = ageClass(days), dead = !!o.inactive_since;
+        var baseR = fresh && !dead ? 8 : 6;
         var m = L.circleMarker([lat, lon], {
-          radius: fresh && !dead ? 8 : 6,
+          radius: baseR,
           color: "#ffffff",
           fillColor: dead ? INACTIVE : cls[1],
           fillOpacity: approx ? 0.5 : 0.9,
@@ -117,7 +121,8 @@
           dashArray: approx ? "3 3" : null,
         });
         // draw order: removed offers at the bottom, then oldest -> newest on top
-        markers.push({ m: m, o: o, z: dead ? -1 : -(isFinite(days) ? days : 1e6) });
+        var mk = { m: m, o: o, r: baseR, z: dead ? -1 : -(isFinite(days) ? days : 1e6) };
+        markers.push(mk);
         var html = dead ?
           '<b style="color:' + INACTIVE + '">Oferta usunieta</b> (od ' + esc(o.inactive_since) + ")<br>" +
           "<b>" + esc(o.cena) + "</b><br>" +
@@ -129,17 +134,34 @@
           '<span style="opacity:.75">' + esc(o.adres) + "<br>" + esc(o.zrodlo) + " &middot; " + esc(o.first_seen) +
           (isFinite(days) ? " (" + days + " dni temu)" : "") +
           (approx ? "<br><i>lokalizacja przyblizona</i>" : "") + "</span>";
-        if (noHover) {
-          m.bindPopup(html + '<br><a href="' + esc(o.url) + '" target="_blank" rel="noopener">otworz ogloszenie</a>');
-        } else {
-          m.bindTooltip(html, { direction: "top", offset: [0, -6] });
-          m.on("click", function () { window.open(o.url, "_blank", "noopener"); });
-        }
+        // Hover: info (tooltip). Click: popup with the "Lubię to" star and the listing link.
+        mk.html = html;
+        if (!noHover) m.bindTooltip("", { direction: "top", offset: [0, -6] });
+        m.bindPopup("");
+        paintFav(mk);
         bounds.push([lat, lon]);
       });
     });
     if (bounds.length) map.fitBounds(bounds, { padding: [20, 20] });
+    if (favs) favs.onChange(function (url) {
+      markers.forEach(function (x) { if (url == null || x.o.url === url) paintFav(x); });
+    });
     markers.sort(function (a, b) { return a.z - b.z; });
+
+    function paintFav(x) {
+      var on = !!(favs && favs.has(x.o.url));
+      x.m.setStyle({ color: on ? FAV : "#ffffff", weight: on ? 3.5 : 1.5 });
+      x.m.setRadius(on ? x.r + 2 : x.r);
+      var star = on ? '<b style="color:' + FAV + '">&#9733; Ulubiona</b><br>' : "";
+      if (!noHover) x.m.setTooltipContent(star + x.html + '<br><span style="opacity:.6">kliknij: &#9733; / otworz ogloszenie</span>');
+      x.m.setPopupContent(star + x.html +
+        '<div style="margin-top:6px;display:flex;gap:10px;align-items:center">' +
+        '<button type="button" data-fav-url="' + esc(x.o.url) + '" style="font:inherit;cursor:pointer;padding:2px 8px;' +
+        "border-radius:4px;border:1px solid " + (on ? FAV : "#bbb") + ";background:" + (on ? "#fff4d6" : "#fff") + ';color:#222">' +
+        (on ? "&#9733; Lubie to" : "&#9734; Lubie to") + "</button>" +
+        '<a href="' + esc(x.o.url) + '" target="_blank" rel="noopener">otworz ogloszenie</a></div>');
+      if (on && x.m._map) x.m.bringToFront();
+    }
 
     var filter = window.offerFilter;
     function apply() {
@@ -148,12 +170,13 @@
       markers.forEach(function (x) {
         if (!filter || filter.test(x.o)) { x.m.addTo(map); shown++; }
       });
+      markers.forEach(function (x) { if (x.m._map && favs && favs.has(x.o.url)) x.m.bringToFront(); });
       if (info) {
         info.textContent = "Na mapie: " + shown + " z " + all.length + " ofert" +
           (filter && filter.active() ? " (filtr wlaczony)" : "") +
           (missing ? " (" + missing + " bez lokalizacji)" : "") +
           ". Kolor = wiek ogloszenia (legenda na mapie), czerwone = oferta usunieta, wiekszy punkt = najnowsze (" + newest +
-          "), przerywana obwodka = lokalizacja przyblizona.";
+          "), przerywana obwodka = lokalizacja przyblizona, zlota obwodka = ulubiona. Kliknij punkt, zeby dac \u2605 albo otworzyc ogloszenie.";
       }
     }
     apply();

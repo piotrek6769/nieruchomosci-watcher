@@ -3060,3 +3060,55 @@ Nowe ogloszenia (18):
 16. nieruchomosci-online - ul. Koscielna Droga, Lomianki Dolne, Lomianki - 1 350 000 zl - dom 120m2 / dzialka 300m2
 17. adresowo - ul. Franciszka Ksawerego Lubeckiego, Legionowo - 1 199 000 zl - dom 79.66m2 / dzialka 150m2
 18. adresowo - ul. Rolnicza, Dziekanow Polski, gmina Lomianki - 1 349 000 zl - dom 114.5m2 / dzialka 950m2
+
+## 2026-12-05 09:16 CET
+
+- otodom: ok, strona zwrocila 33 weryfikowalne linki + 4 z podsumowania modelu
+  (442 wyniki ogolem, tylko 1. strona czytana), polaczone z 40 mirror-ami z
+  olx po dedup wg ID = 75 unikalnych ID, 10 nowych po ID pod limitem
+  1 500 000 zl - z czego 2 (ID9P5lmp "/hpr/..." i ID4Eehs, ten drugi juz raz
+  404owal 2026-12-04) zwrocily HTTP 404 przy pobieraniu szczegolow i zostaly
+  pominiete bez dodania (nie liczone do limitu). 8 faktycznie dodanych, 0
+  ponad limitem.
+- nieruchomosci-online: ok, 41 unikalnych linkow (15 wynikow wyszukiwania +
+  26 "polecane"), 3 nowe, **wszystkie 3 ponad limit** (1 550k-1 630k) - 0
+  dodanych.
+- olx: ok, 41 linkow (1 native, juz znany + 40 otodom.pl mirror-y zliczone do
+  otodom po dedup), 0 nowych native.
+- morizon: zablokowane - "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych (27 weryfikowalnych + 9 z podsumowania), 18
+  nowych, **wszystkie 18 ponad limit** 1 500 000 zl (1 540k-6 500k zl, w tym
+  kilka bardzo duzych/drogich domow w Lomiankach i Warszawie Bialolece do
+  760m2/6.5M) - 0 dodanych.
+- adresowo: ok, 39 znalezionych, 0 nowych (wszystkie juz znane).
+- gethome: ok, 1 znaleziony, 0 nowych (juz znany).
+- rynekpierwotny: zablokowane - HTTP 403 (kolejny dzien bloku, trwaly blok,
+  bez retry zgodnie z ustalonym wzorcem).
+- oferty-net: zablokowane - "unable to fetch from www.oferty.net" (jak
+  zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per zrodlo:
+nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json (8): 8 otodom.
+
+Powiadomienie push: WYSLANE (8 nowych ogloszen, skrocona lista + link do
+pelnej listy).
+offers.json: rozbudowany z 691 do 699 ofert (8 nowych), brak duplikatow URL
+zweryfikowany skryptem (liczba unikalnych URL-i == 699).
+geocode.py: ok, dogeokodowano 8 nowych adresow (cache 455 wpisow).
+check_inactive.py: ok, checked 699: newly inactive 1 (otodom HTTP 410),
+reactivated 0, unknown 8, inactive total 103.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (62 sekcje), sekcja
+2026-12-05 na gorze z wyroznieniem (8 ofert).
+
+Nowe ogloszenia (8):
+1. otodom - Olszewnica Stara, Wieliszew - 759 000 zl - dom 111.92m2 / dzialka 600m2
+2. otodom - Bialoleka Dworska, Bialoleka, Warszawa - 980 000 zl - dom 120m2 / dzialka 200m2
+3. otodom - ul. Goscinna, Stanislawow Drugi, Nieporet - 1 055 000 zl - dom 125.93m2 / dzialka 430m2
+4. otodom - ul. Kazimierza Pulaskiego, Henrykow, Bialoleka, Warszawa - 1 240 000 zl - dom 124.46m2 / dzialka 25m2
+5. otodom - ul. Wiklinowa, Henrykow, Bialoleka, Warszawa - 1 243 107 zl - dom 85.87m2 / dzialka 123.2m2
+6. otodom - ul. Stanislawa Staszica, Lomianki - 1 299 000 zl - dom 141m2 / dzialka 342m2
+7. otodom - Nowoczesna, Rembelszczyzna, Nieporet - 1 380 000 zl - dom 137m2 / dzialka 638m2
+8. otodom - ul. Jasnogorska, Legionowo - 1 390 000 zl - dom 151.24m2 / dzialka 373.7m2

@@ -23,7 +23,9 @@
 
   var listeners = [];
   function value(f, o) { return f[0] === "cena" ? price(o.cena) : f[2](o); }
+  var favs = window.offerFavs; // favs.js (optional)
   function test(o) {
+    if (state.fav && favs && !favs.has(o.url)) return false;
     return FIELDS.every(function (f) {
       var v = value(f, o), lo = state[f[0] + "_od"], hi = state[f[0] + "_do"];
       if (isNaN(v)) return true;
@@ -80,6 +82,8 @@
         "<span>&ndash;</span>" +
         '<input type="number" min="0" step="' + f[3] + '" inputmode="numeric" placeholder="do" data-k="' + f[0] + '_do"></div>';
     });
+    html += '<label class="of-group"><input type="checkbox" id="offers-filter-fav"> tylko <span class="fav-on">★</span> ulubione' +
+      ' <span id="offers-filter-favcount" class="of-info"></span></label>';
     html += '<button type="button" id="offers-filter-reset">Wyczyść</button>' +
       '<span id="offers-filter-info" class="of-info"></span>';
     box.innerHTML = html;
@@ -92,11 +96,28 @@
         changed();
       });
     });
+    var fav = document.getElementById("offers-filter-fav");
+    fav.checked = !!state.fav;
+    fav.addEventListener("change", function () {
+      state.fav = fav.checked ? true : null;
+      changed();
+    });
+    favCount();
+    if (favs) favs.onChange(function () {
+      favCount();
+      if (state.fav) changed();
+    });
     document.getElementById("offers-filter-reset").addEventListener("click", function () {
       state = {};
+      fav.checked = false;
       Array.prototype.forEach.call(box.querySelectorAll("input[data-k]"), function (inp) { inp.value = ""; });
       changed();
     });
+  }
+
+  function favCount() {
+    var el = document.getElementById("offers-filter-favcount");
+    if (el && favs) el.textContent = "(" + favs.count() + ")";
   }
 
   function init() {

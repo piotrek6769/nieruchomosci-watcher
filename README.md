@@ -91,6 +91,18 @@ Nad mapa jest prosty filtr: cena (zl), metraz domu (m2) i metraz dzialki (m2), k
 - Ustawienia filtra zapamietuje przegladarka (localStorage) — tylko na tym urzadzeniu.
 - Wiersze list sa dopasowywane do `offers.json` po linku do ogloszenia.
 
+## Ulubione ("Lubie to")
+
+Kazda oferte mozna oznaczyc gwiazdka:
+
+- w tabelach — pierwsza kolumna ☆/★ (oznaczony wiersz jest podswietlony);
+- na mapie — najechanie pokazuje informacje (oznaczone maja "★ Ulubiona"), klikniecie punktu otwiera dymek z przyciskiem "Lubie to" i linkiem do ogloszenia; ulubione maja zlota obwodke.
+- W filtrze jest pole "tylko ★ ulubione" (dziala na mape, tabele i statystyki).
+
+Gwiazdki sa zapisywane tylko w tej przegladarce (localStorage, po linku do ogloszenia) — nie trafiaja do repo i nie synchronizuja sie miedzy urzadzeniami ani miedzy localhost a GitHub Pages. Kod: `favs.js` (ladowany przed `filter.js`); kolumna z gwiazdka jest dodawana w przegladarce, wiec generator `index.html` nie musi jej znac.
+
+Po zmianie plikow `.js` podbij numer `?v=` w `map_snippet.html`, inaczej przegladarka moze uzyc starej wersji z cache.
+
 ## Srednie ceny wg miesiaca i rejonu
 
 Pod mapa jest tabela: wiersze = rejony (gminy / dzielnice), kolumny = miesiace. W kazdej komorce: srednia cena za m2 domu (pogrubiona), srednia cena calkowita i liczba ofert. Ostatni wiersz "Wszystkie" to srednia ze wszystkich rejonow.

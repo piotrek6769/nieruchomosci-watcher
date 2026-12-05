@@ -7,28 +7,44 @@
   #offers-filter input { width: 7.5em; padding: 0.3rem 0.4rem; font: inherit; border: 1px solid rgba(128,128,128,0.5); border-radius: 4px; background: transparent; color: inherit; }
   #offers-filter button { padding: 0.3rem 0.7rem; font: inherit; border: 1px solid rgba(128,128,128,0.5); border-radius: 4px; background: rgba(128,128,128,0.12); color: inherit; cursor: pointer; }
   #offers-filter .of-info { opacity: 0.75; }
+  .fav-on { color: #f2a600; }
+  .fav-cell { width: 1.8em; text-align: center; padding-left: 0.3rem !important; padding-right: 0.3rem !important; }
+  button.fav-btn { border: 0; background: none; padding: 0 0.15rem; font-size: 1.2rem; line-height: 1; cursor: pointer; color: rgba(128,128,128,0.7); }
+  button.fav-btn.fav-on { color: #f2a600; }
+  button.fav-btn:hover { transform: scale(1.2); }
+  tr.fav-row td { background: rgba(242,166,0,0.10); }
 </style>
 <section id="offers-filter-section" style="margin-bottom:1rem">
   <div id="offers-filter"></div>
 </section>
-<script src="filter.js"></script>
+<script src="favs.js?v=3"></script>
+<script src="filter.js?v=3"></script>
 <section id="offers-map-section" style="margin-bottom:1.5rem">
   <div id="offers-map" style="height:480px;border-radius:8px;border:1px solid rgba(128,128,128,0.35)"></div>
   <div id="offers-map-info" style="opacity:0.75;font-size:0.85rem;margin-top:0.4rem">Ladowanie mapy...</div>
 </section>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="map.js"></script>
+<script src="map.js?v=3"></script>
 <style>
   #offers-stats-section h2 { font-size: 1.15rem; margin: 0 0 0.3rem 0; }
   #offers-stats-section .st-note { opacity: 0.75; font-size: 0.85rem; margin: 0 0 0.6rem 0; }
   #offers-stats .st-sub { opacity: 0.7; font-size: 0.82rem; }
   #offers-stats .st-empty { opacity: 0.4; text-align: center; }
   #offers-stats .st-total td { border-top: 2px solid rgba(128,128,128,0.6); }
+  #offers-stats-chart { margin-top: 1rem; }
+  #offers-stats-chart .sc-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; font-size: 0.85rem; margin-bottom: 0.4rem; }
+  #offers-stats-chart .sc-legend button { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.1rem 0.2rem; font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
+  #offers-stats-chart .sc-legend button.sc-off { opacity: 0.35; text-decoration: line-through; }
+  #offers-stats-chart .sc-tip { position: absolute; pointer-events: none; font-size: 0.82rem; line-height: 1.45; padding: 0.4rem 0.6rem; border-radius: 6px; border: 1px solid rgba(128,128,128,0.35); background: Canvas; color: CanvasText; box-shadow: 0 2px 8px rgba(0,0,0,0.15); white-space: nowrap; }
+  #offers-stats-chart .sc-th { font-weight: 600; margin-bottom: 0.15rem; }
+  #offers-stats-chart .sc-sw { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 0.35rem; }
+  #offers-stats-chart .sc-n { opacity: 0.7; }
 </style>
 <section id="offers-stats-section" style="margin-bottom:1.5rem">
   <h2>Srednie ceny wg miesiaca i rejonu</h2>
   <p class="st-note">Miesiac = data znalezienia oferty. Pogrubione: srednia cena za m2 domu; pod spodem srednia cena calkowita i liczba ofert.</p>
   <div id="offers-stats">Liczenie statystyk...</div>
+  <div id="offers-stats-chart"></div>
 </section>
-<script src="stats.js"></script>
+<script src="stats.js?v=3"></script>
 <!-- MAP END -->
