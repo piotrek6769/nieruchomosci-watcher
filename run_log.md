@@ -3112,3 +3112,54 @@ Nowe ogloszenia (8):
 6. otodom - ul. Stanislawa Staszica, Lomianki - 1 299 000 zl - dom 141m2 / dzialka 342m2
 7. otodom - Nowoczesna, Rembelszczyzna, Nieporet - 1 380 000 zl - dom 137m2 / dzialka 638m2
 8. otodom - ul. Jasnogorska, Legionowo - 1 390 000 zl - dom 151.24m2 / dzialka 373.7m2
+
+## 2026-12-06 09:45 CET
+
+- otodom: ok, strona zwrocila 33 weryfikowalne linki + 3 z podsumowania modelu
+  (435 wynikow ogolem, tylko 1. strona czytana), polaczone z 39 mirror-ami z
+  olx po dedup wg ID = 72 unikalne ID, 2 nowe po ID pod limitem 1 500 000 zl -
+  z czego 1 (ID4Eehs, recydywista - juz 404owal 2026-12-04 i 2026-12-05)
+  zwrocil HTTP 404 przy pobieraniu szczegolow i zostal pominiety bez
+  dodania. 1 faktycznie dodany, 0 ponad limitem.
+- nieruchomosci-online: ok, 41 unikalnych linkow, 8 nowych, 2 pod limitem
+  (duplikat tej samej nieruchomosci pod dwoma subdomenami/ID - Kielpin
+  27177462 i Kielpin Poduchowny 27177334, identyczna cena/powierzchnia
+  1 145 000 zl / 151m2 / 1000m2) i 6 ponad limit (1 540k-1 650k).
+- olx: ok, 40 linkow (1 native juz znany + 39 otodom.pl mirror-y zliczone do
+  otodom po dedup), 0 nowych native.
+- morizon: zablokowane - "Claude Code is unable to fetch from www.morizon.pl"
+  (jak zawsze).
+- domiporta: ok, 36 znalezionych (35 weryfikowalnych), 18 nowych,
+  **wszystkie 18 ponad limit** 1 500 000 zl (1 540k-6 500k zl, w tym kilka
+  bardzo duzych/drogich domow w Lomiankach i Warszawie Bialolece do
+  760m2/6.5M) - 0 dodanych.
+- adresowo: ok, 38 znalezionych, 0 nowych (wszystkie juz znane).
+- gethome: ok, 1 znaleziony, 0 nowych (juz znany).
+- rynekpierwotny: zablokowane - HTTP 403 (kolejny dzien bloku, trwaly blok,
+  bez retry zgodnie z ustalonym wzorcem).
+- oferty-net: zablokowane - "Claude Code is unable to fetch from
+  www.oferty.net" (jak zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per zrodlo:
+nieruchomosci-online: 6, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json (3): 1 otodom + 2 nieruchomosci-online.
+
+Powiadomienie push: WYSLANE (3 nowe ogloszenia, pelna lista w tresci).
+offers.json: rozbudowany z 699 do 702 ofert (3 nowe), brak duplikatow URL
+zweryfikowany skryptem (liczba unikalnych URL-i == 702).
+geocode.py: ok, dogeokodowano 2 nowe adresy (cache 457 wpisow; adres
+otodom ID4u9QB "ul. Wiklinowa, Henrykow, Bialoleka, Warszawa" byl juz w
+cache z poprzedniego ogloszenia na tej samej ulicy).
+check_inactive.py: ok, checked 702: newly inactive 6 (1x olx HTTP 410,
+5x otodom HTTP 410, w tym recydywista ID4DRyP ktory zmienil tresc/tytul
+miedzy sprawdzeniami ale zachowal ten sam URL), reactivated 0, unknown 8,
+inactive total 109.
+index.html: zregenerowany w pelni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (63 sekcje), sekcja
+2026-12-06 na gorze z wyroznieniem (3 oferty).
+
+Nowe ogloszenia (3):
+1. otodom - ul. Wiklinowa, Henrykow, Bialoleka, Warszawa - 1 221 347 zl - dom 85.88m2 / dzialka 107.95m2
+2. nieruchomosci-online - ul. Brzegowa, Kielpin, Lomianki - 1 145 000 zl - dom 151m2 / dzialka 1000m2
+3. nieruchomosci-online - Brzegowa, Kielpin Poduchowny, Lomianki - 1 145 000 zl - dom 151m2 / dzialka 1000m2 (duplikat powyzszej, inna subdomena/ID)

@@ -1421,6 +1421,24 @@
       "cena_za_m2": "11250 zl/m2",
       "dom_m2": "120",
       "dzialka_m2": "300"
+    },
+    {
+      "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/27177462.html",
+      "first_seen": "2026-12-06",
+      "adres": "ul. Brzegowa, Kielpin, Lomianki",
+      "cena": "1145000 zl",
+      "cena_za_m2": "7582.78 zl/m2",
+      "dom_m2": "151",
+      "dzialka_m2": "1000"
+    },
+    {
+      "url": "https://kielpin-poduchowny.nieruchomosci-online.pl/dom,na-sprzedaz/27177334.html",
+      "first_seen": "2026-12-06",
+      "adres": "Brzegowa, Kielpin Poduchowny, Lomianki",
+      "cena": "1145000 zl",
+      "cena_za_m2": "7582.78 zl/m2",
+      "dom_m2": "151",
+      "dzialka_m2": "1000"
     }
   ],
   "olx": [
@@ -1685,7 +1703,9 @@
       "cena": "1265000 zl",
       "cena_za_m2": "14055.56 zl",
       "dom_m2": "90",
-      "dzialka_m2": "335"
+      "dzialka_m2": "335",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.olx.pl/d/oferta/jablonna-dom-113-m-z-garazem-i-ogrodem-321-m-CID3-ID1a74TU.html",
@@ -3692,7 +3712,9 @@
       "cena": "829000 zl",
       "cena_za_m2": "6376.92 zl/m2",
       "dom_m2": "130",
-      "dzialka_m2": "865"
+      "dzialka_m2": "865",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-blisko-jeziorka-przy-rezerwacie-dzialka-1000-m-garaz-w-bryle-ID4DOAf",
@@ -4416,7 +4438,9 @@
       "cena": "849000 zl",
       "cena_za_m2": "6242,65 zł/m²",
       "dom_m2": "136",
-      "dzialka_m2": "616"
+      "dzialka_m2": "616",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-mieszkalny-5b-105-76-m2-ogrodek-384-m2-ID4AuE6",
@@ -5270,7 +5294,9 @@
       "cena": "1489000 zl",
       "cena_za_m2": "6174.07 zl/m2",
       "dom_m2": "241.17",
-      "dzialka_m2": "500"
+      "dzialka_m2": "500",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/ostatnia-polowka-blizniaka-brak-czynszu-ID4E37R",
@@ -5900,7 +5926,9 @@
       "cena": "890000 zl",
       "cena_za_m2": "10595.24 zl",
       "dom_m2": "84",
-      "dzialka_m2": "470"
+      "dzialka_m2": "470",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/139-2m2-domu-z-800-900-dzialkami-7-min-piechota-do-skm-0-bez-pcc-ID4E7QY",
@@ -6163,7 +6191,9 @@
       "cena": "829 000 zł",
       "cena_za_m2": "6376,92 zł/m²",
       "dom_m2": "130 m2",
-      "dzialka_m2": "865 m2"
+      "dzialka_m2": "865 m2",
+      "inactive_since": "2026-12-06",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-86m2-ogrodek-bezposrednio-ID4u9S5",
@@ -6508,6 +6538,15 @@
       "cena_za_m2": "10072.99 zl/m2",
       "dom_m2": "137",
       "dzialka_m2": "638"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-85m2-ogrodek-bez-prowizji-ID4u9QB",
+      "first_seen": "2026-12-06",
+      "adres": "ul. Wiklinowa, Henrykow, Bialoleka, Warszawa",
+      "cena": "1221347 zl",
+      "cena_za_m2": "14221.55 zl/m2",
+      "dom_m2": "85.88",
+      "dzialka_m2": "107.95"
     }
   ]
 }
