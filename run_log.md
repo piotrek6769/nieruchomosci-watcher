@@ -3163,3 +3163,72 @@ Nowe ogloszenia (3):
 1. otodom - ul. Wiklinowa, Henrykow, Bialoleka, Warszawa - 1 221 347 zl - dom 85.88m2 / dzialka 107.95m2
 2. nieruchomosci-online - ul. Brzegowa, Kielpin, Lomianki - 1 145 000 zl - dom 151m2 / dzialka 1000m2
 3. nieruchomosci-online - Brzegowa, Kielpin Poduchowny, Lomianki - 1 145 000 zl - dom 151m2 / dzialka 1000m2 (duplikat powyzszej, inna subdomena/ID)
+
+## 2026-12-07 08:45 CET
+
+Wynik: OK (częściowy — 3 źródła zablokowane jak zwykle).
+
+- otodom: PIERWSZY RAZ od 2026-08-12 strona wyników i strony ofert
+  WCZYTUJĄ SIĘ (HTTP 200, realna treść) — wcześniej pełna blokada 403 na
+  obu poziomach. Znaleziono 37 linków, 3 nowe po deduplikacji po ID
+  (reszta to warianty tego samego ID z innym slug-iem — znany wzorzec
+  "slug drift" jak u adresowo/domiporta). Z 3 nowych: 1 zwrócił HTTP 410
+  Gone (ID9P5lmu, oferta usunięta — pominięta całkowicie, nie liczona do
+  limitu), 2 wczytały się poprawnie i obie pod limitem 1 500 000 zl
+  (1 249 000 zl i 995 000 zl) — DODANE. Warto sprawdzić ponownie następny
+  raz, czy odblokowanie jest trwałe.
+- nieruchomosci-online: ok, 14 wyników głównych (Jabłonna) + 29 z sekcji
+  "Domy, które mogą Cię zainteresować" (szerszy obszar — ten sam
+  długoletni wzorzec co w poprzednich miesiącach, traktowany jak zawsze
+  jako część wyniku tego źródła). 43 znalezione, 6 nowych, **wszystkie 6
+  ponad limit** 1 500 000 zl (1 540 000 - 1 649 000 zl) — 0 dodanych.
+- olx: ok, 42 linki, 1 native (CID3-ID1diqQY) już znany, 41 otodom.pl
+  mirror — zgodnie z ustaloną od pewnego czasu praktyką (patrz
+  source-reliability.md, update 12-06: "39 olx-mirror merged into
+  otodom") te mirror-y są deduplikowane po ID otodom globalnie po
+  wszystkich zrodlach, nie tylko po kluczu "otodom"; jeden juz znany ID
+  (ID4Eb44) siedzial pod kluczem "olx" z 11-28, co pierwotnie
+  spowodowalo falszywy duplikat przy zapisie - poprawione przed
+  commitem. Z 41 mirror-ow 1 byl genuinie nowy i pod limitem
+  (ID4Eehs, 1 280 000 zl) — DODANY pod kluczem otodom.
+- morizon: zablokowane — "Claude Code is unable to fetch from
+  www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych (27 zweryfikowanych w tekście strony + 9
+  z podsumowania modelu), 18 nowych, **wszystkie 18 ponad limit**
+  1 500 000 zl (1 540 000 - 6 500 000 zl, w tym duże/drogie domy w
+  Łomiankach i Warszawie Białołęce do 760m²/6,5M) — 0 dodanych.
+- adresowo: ok, 39 znalezionych, 0 nowych (wszystkie już znane).
+- gethome: ok, 1 znaleziony, 0 nowych (już znany).
+- rynekpierwotny: zablokowane — HTTP 403 (retry wykonany zgodnie z
+  ustalonym wzorcem, drugi raz też 403 — trwały blok, bez zmian).
+- oferty-net: zablokowane — "Claude Code is unable to fetch from
+  www.oferty.net" (jak zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per
+źródło: nieruchomosci-online: 6, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json (3): 3 otodom (2 z wlasnej strony
+wynikow otodom + 1 z mirrora odnalezionego przez olx).
+offers.json: rozbudowany z 702 do 705 ofert (3 nowe), brak duplikatów URL
+zweryfikowany skryptem (zarowno per-zrodlo jak i globalnie po calym
+pliku).
+geocode.py: ok, dogeokodowano 1 nowy adres (cache 458 wpisów; pozostale 2
+nowe adresy - "Krubin, Wieliszew" i "ul. Strużańska, Józefów, Nieporęt" -
+byly juz w cache z wczesniejszych ogloszen w tych miejscach).
+check_inactive.py: uruchomiony dwukrotnie (raz po dodaniu pierwszych 2
+wpisow, raz po dodaniu 3-ciego) - pierwszy przebieg na 704 ofertach:
+newly inactive 6 (1x nieruchomosci-online "ogloszenie archiwalne", 2x olx
+HTTP 410, 3x otodom HTTP 410 — pierwszy raz udalo sie sprawdzic
+otodom-owe wpisy, bo zrodlo sie odblokowalo), reactivated 1 (otodom
+ID4DO7b znowu aktywne), unknown 8; drugi przebieg na 705 ofertach (po
+dodaniu ID4Eehs): newly inactive 0, reactivated 0, unknown 16 (wiecej
+przejsciowych bledow siec przy drugim przebiegu, nie realne zmiany),
+inactive total 114 stabilnie w obu przebiegach.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (64 sekcje), sekcja
+2026-12-07 na górze z wyróżnieniem (3 oferty).
+
+Nowe ogłoszenia (3):
+1. otodom - ul. Kościelna, Kąty Węgierskie, Nieporęt, legionowski, mazowieckie - 1249000 zl - dom 122m2 / dzialka 402m2
+2. otodom - Krubin, Wieliszew, legionowski, mazowieckie - 995000 zl - dom 125,5m2 / dzialka 620m2
+3. otodom - ul. Strużańska, Józefów, Nieporęt, legionowski, mazowieckie - 1280000 zl - dom 145m2 / dzialka 240m2
