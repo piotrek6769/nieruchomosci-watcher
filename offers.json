@@ -1024,7 +1024,9 @@
       "cena": "1260000 zl",
       "cena_za_m2": "10500 zl/m2",
       "dom_m2": "120",
-      "dzialka_m2": "335"
+      "dzialka_m2": "335",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://jablonna.nieruchomosci-online.pl/dom,na-sprzedaz/27011392.html",
@@ -1441,6 +1443,15 @@
       "cena_za_m2": "7582.78 zl/m2",
       "dom_m2": "151",
       "dzialka_m2": "1000"
+    },
+    {
+      "url": "https://jablonna.nieruchomosci-online.pl/dom,na-sprzedaz/27178414.html",
+      "first_seen": "2026-12-08",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "1265000 zl",
+      "cena_za_m2": "11170.96 zl/m2",
+      "dom_m2": "113.24",
+      "dzialka_m2": "321"
     }
   ],
   "olx": [
@@ -3625,6 +3636,15 @@
       "cena_za_m2": "7442 zl/m2",
       "dom_m2": "120.38",
       "dzialka_m2": "336"
+    },
+    {
+      "url": "https://gethome.pl/oferta/sprzedam-dom-jablonna-113m2-7-pokoi-z-2026-roku-dzialke-321m2-prostokatna-2437905/",
+      "first_seen": "2026-12-08",
+      "adres": "Jabłonna",
+      "cena": "1265000 zl",
+      "cena_za_m2": "11170 zl/m2",
+      "dom_m2": "113.24",
+      "dzialka_m2": "321"
     }
   ],
   "rynekpierwotny": [
@@ -3969,9 +3989,7 @@
       "cena": "950000 zl",
       "cena_za_m2": "11103.32 zl/m2",
       "dom_m2": "85.56",
-      "dzialka_m2": "70",
-      "inactive_since": "2026-11-30",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "70"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/kameralny-dom-blisko-warszawy-155-79-m-garaz-przestronny-uklad-ID4DFVW",
@@ -4527,7 +4545,9 @@
       "cena": "850000 zl",
       "cena_za_m2": "7562,28 zł/m²",
       "dom_m2": "112.4",
-      "dzialka_m2": "1464"
+      "dzialka_m2": "1464",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/sprzedam-bezposrednio-dzialke-z-domem-legionowo-topolowa-ID4Dtpw",
@@ -4740,7 +4760,9 @@
       "cena": "1089000 zl",
       "cena_za_m2": "7778,57 zl/m2",
       "dom_m2": "140",
-      "dzialka_m2": "350"
+      "dzialka_m2": "350",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowa-inwestycja-wszystkie-media-miejskie-ID4DrKP",
@@ -5678,7 +5700,9 @@
       "cena": "1260000 zl",
       "cena_za_m2": "8129,03 zl/m2",
       "dom_m2": "155",
-      "dzialka_m2": "826"
+      "dzialka_m2": "826",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dziekanow-lesny-dom-wolnostojacy-blisko-jeziora-ID4DL4p",
@@ -6163,7 +6187,9 @@
       "cena": "1398000 zl",
       "cena_za_m2": "9197.37 zl/m2",
       "dom_m2": "152",
-      "dzialka_m2": "500"
+      "dzialka_m2": "500",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/3-pokoje-brak-czynszu-ogrodek-pkp-7-min-ID4DkJa",
@@ -6394,7 +6420,9 @@
       "cena": "1195000 zl",
       "cena_za_m2": "6289.47 zl/m2",
       "dom_m2": "190",
-      "dzialka_m2": "200"
+      "dzialka_m2": "200",
+      "inactive_since": "2026-12-08",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/stanislawow-pierwszy-gm-nieporet-gotowy-blizniak-114m2-z-garazem-ID4CIB7",
@@ -6584,6 +6612,105 @@
       "cena_za_m2": "8827,59 zl/m2",
       "dom_m2": "145",
       "dzialka_m2": "240"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/zielona-okolica-duza-dzialka-kominek-ogrod-z-nawodnieniem-ID4EeiK",
+      "first_seen": "2026-12-08",
+      "adres": "Skierdy, Jabłonna, legionowski, mazowieckie",
+      "cena": "1350000 zl",
+      "cena_za_m2": "6304.58 zl/m2",
+      "dom_m2": "214.13",
+      "dzialka_m2": "753"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-na-sprzedaz-173-m2-ID4wlqz",
+      "first_seen": "2026-12-08",
+      "adres": "ul. Kościelna Droga, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1360000 zl",
+      "cena_za_m2": "7589.29 zl/m2",
+      "dom_m2": "179.2",
+      "dzialka_m2": "246"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-podwojny-garaz-dzialki-865m2-poddasze-75m2-bez-pcc-ID4EjSJ",
+      "first_seen": "2026-12-08",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "829000 zl",
+      "cena_za_m2": "6376.92 zl/m2",
+      "dom_m2": "130",
+      "dzialka_m2": "865"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-121-mkw-tanio-okazja-ID4EjSn",
+      "first_seen": "2026-12-08",
+      "adres": "ul. Łużycka, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1290000 zl",
+      "cena_za_m2": "10661.16 zl/m2",
+      "dom_m2": "121",
+      "dzialka_m2": "558"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/sprzedamdom-modlin-stary-ID4EjMZ",
+      "first_seen": "2026-12-08",
+      "adres": "aleja róż, Nowy Dwór Mazowiecki, nowodworski, mazowieckie",
+      "cena": "760000 zl",
+      "cena_za_m2": "5588.24 zl/m2",
+      "dom_m2": "136",
+      "dzialka_m2": "502"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/ostatni-segment-dom-136m2-z-dzialka-616m2-garaz-klima-kominek-ID4EjMP",
+      "first_seen": "2026-12-08",
+      "adres": "Czosnów, Czosnów, nowodworski, mazowieckie",
+      "cena": "849000 zl",
+      "cena_za_m2": "6219.78 zl/m2",
+      "dom_m2": "136.5",
+      "dzialka_m2": "616"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-172m-2-ogrod-garaz-poddasze-wszystkie-media-ID4E8Lp",
+      "first_seen": "2026-12-08",
+      "adres": "Prochownia, Łomianki, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1199000 zl",
+      "cena_za_m2": "6970.93 zl/m2",
+      "dom_m2": "172",
+      "dzialka_m2": "180"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wolnostojacy-dom-z-dzialka-lomianki-dziekanow-ID4E8Ra",
+      "first_seen": "2026-12-08",
+      "adres": "Bajkowy, Dziekanów Leśny, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1225000 zl",
+      "cena_za_m2": "8566.43 zl/m2",
+      "dom_m2": "143",
+      "dzialka_m2": "310"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-220-0-m-kepa-kielpinska-ID4EjfH",
+      "first_seen": "2026-12-08",
+      "adres": "Kępa Kiełpińska, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1250000 zl",
+      "cena_za_m2": "5681.82 zl/m2",
+      "dom_m2": "220",
+      "dzialka_m2": "3000"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/centrum-lomianek-dostepny-od-reki-ID4DQYK",
+      "first_seen": "2026-12-08",
+      "adres": "Włościańska, Łomianki, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1335000 zl",
+      "cena_za_m2": "9535.71 zl/m2",
+      "dom_m2": "140",
+      "dzialka_m2": "335"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesny-blizniak-143-m-z-garazem-nowa-obizon-ID4Ej8P",
+      "first_seen": "2026-12-08",
+      "adres": "Łomianki, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1495000 zl",
+      "cena_za_m2": "10678.57 zl/m2",
+      "dom_m2": "140",
+      "dzialka_m2": "405"
     }
   ]
 }

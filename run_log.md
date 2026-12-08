@@ -3232,3 +3232,75 @@ Nowe ogłoszenia (3):
 1. otodom - ul. Kościelna, Kąty Węgierskie, Nieporęt, legionowski, mazowieckie - 1249000 zl - dom 122m2 / dzialka 402m2
 2. otodom - Krubin, Wieliszew, legionowski, mazowieckie - 995000 zl - dom 125,5m2 / dzialka 620m2
 3. otodom - ul. Strużańska, Józefów, Nieporęt, legionowski, mazowieckie - 1280000 zl - dom 145m2 / dzialka 240m2
+
+## 2026-12-08 08:15 CET
+
+Wynik: OK (częściowy — 3 źródła zablokowane jak zwykle).
+
+- otodom: ok, HTTP 200 na obu poziomach (drugi dzień z rzędu odblokowane,
+  po 12-06/12-07). Znaleziono 37 własnych linków (wg nagłówka strony:
+  443 wyników łącznie, to tylko strona 1) + 41 linków-mirror otodom.pl
+  odnalezionych przez wyszukiwarkę olx. Po deduplikacji po ID globalnie
+  (klucze "otodom" + "olx", 344 znane ID) wyszło 12 nowych ID. Z tych 12:
+  1 (ID9P5lmx, ścieżka /hpr/) zwrócił HTTP 410 Gone — pominięty całkowicie,
+  nie liczony do limitu (ten sam wzorzec niskiej wiarygodności ścieżek
+  /hpr/ co ID9P5lmp z 12-05). Pozostałe 11 wczytały się poprawnie i
+  **wszystkie 11 pod limitem** 1 500 000 zl (760 000 - 1 495 000 zl) —
+  DODANE wszystkie pod kluczem "otodom".
+- nieruchomosci-online: ok, 12 wyników głównych (Jabłonna) + 28 z sekcji
+  "Domy, które mogą Cię zainteresować" = 40 znalezionych, 4 nowych.
+  Z tych 4: 1 pod limitem (Jabłonna, 1 265 000 zl, 113,24m2/321m2,
+  ID 27178414) — DODANY; 3 ponad limit (1 550 000 - 1 649 000 zl) —
+  odrzucone.
+- olx: ok, 42 linki (jeden olx.pl native CID3-ID1diqQY już znany), 41
+  otodom.pl mirror (zmergowane do tally otodom powyżej, zgodnie z
+  ustaloną praktyką globalnej deduplikacji po ID).
+- morizon: zablokowane — "unable to fetch from www.morizon.pl" (jak
+  zawsze).
+- domiporta: ok, 36 znalezionych, 18 nowych, **wszystkie 18 ponad limit**
+  1 500 000 zl (1 540 000 - 6 500 000 zl, w tym duży dom mieszany
+  760m2/6,5M w Łomiankach — nowy rekord ceny) — 0 dodanych. Dalszy ciąg
+  prawie-permanentnej normy 0%-pod-limitem dla tego źródła.
+- adresowo: ok, 39 znalezionych, 0 nowych (wszystkie już znane).
+- gethome: ok, 1 znaleziony pod nowym ID (2437905, inny slug niż znane
+  2304080/2432778 ale ten sam adres/cena/metraż — Jabłonna, 1 265 000 zl,
+  113,24m2/321m2 — kolejna odsłona tej samej inwestycji pod nowym ID),
+  pod limitem — DODANY. Identyczny adres/cena/metraż jak nowy wpis
+  nieruchomosci-online powyżej — potwierdzony cross-source duplikat tej
+  samej fizycznej nieruchomości, oba wiersze zachowane zgodnie z zasadą
+  jeden-URL-jeden-wiersz.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zawsze, trwały blok).
+- oferty-net: zablokowane — "unable to fetch from www.oferty.net" (jak
+  zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per
+źródło: nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json (13): 11 otodom + 1
+nieruchomosci-online + 1 gethome.
+offers.json: rozbudowany z 705 do 718 ofert (13 nowych), brak duplikatów
+URL zweryfikowany skryptem (zarówno per-źródło jak i globalnie po całym
+pliku).
+geocode.py: ok, dogeokodowano 5 nowych adresów (cache 463 wpisy).
+check_inactive.py: uruchomiony raz na 718 ofertach: newly inactive 6
+(1x nieruchomosci-online "ogłoszenie archiwalne", 5x otodom HTTP 410),
+reactivated 1 (otodom ID4xRBz znowu aktywne), unknown 9, inactive total
+119.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (65 sekcji), sekcja
+2026-12-08 na górze z wyróżnieniem (13 ofert).
+
+Nowe ogłoszenia (13):
+1. otodom - Skierdy, Jabłonna, legionowski, mazowieckie - 1350000 zl - dom 214,13m2 / dzialka 753m2
+2. otodom - ul. Kościelna Droga, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie - 1360000 zl - dom 179,2m2 / dzialka 246m2
+3. otodom - Skrzeszew, Wieliszew, legionowski, mazowieckie - 829000 zl - dom 130m2 / dzialka 865m2
+4. otodom - ul. Łużycka, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie - 1290000 zl - dom 121m2 / dzialka 558m2
+5. otodom - aleja róż, Nowy Dwór Mazowiecki, nowodworski, mazowieckie - 760000 zl - dom 136m2 / dzialka 502m2
+6. otodom - Czosnów, nowodworski, mazowieckie - 849000 zl - dom 136,5m2 / dzialka 616m2
+7. otodom - Prochownia, Łomianki, warszawski zachodni, mazowieckie - 1199000 zl - dom 172m2 / dzialka 180m2
+8. otodom - Bajkowy, Dziekanów Leśny, Łomianki, warszawski zachodni, mazowieckie - 1225000 zl - dom 143m2 / dzialka 310m2
+9. otodom - Kępa Kiełpińska, Łomianki, warszawski zachodni, mazowieckie - 1250000 zl - dom 220m2 / dzialka 3000m2
+10. otodom - Włościańska, Łomianki, warszawski zachodni, mazowieckie - 1335000 zl - dom 140m2 / dzialka 335m2
+11. otodom - Łomianki, warszawski zachodni, mazowieckie - 1495000 zl - dom 140m2 / dzialka 405m2
+12. nieruchomosci-online - Jabłonna, legionowski, mazowieckie - 1265000 zl - dom 113,24m2 / dzialka 321m2
+13. gethome - Jabłonna - 1265000 zl - dom 113,24m2 / dzialka 321m2
