@@ -3304,3 +3304,75 @@ Nowe ogłoszenia (13):
 11. otodom - Łomianki, warszawski zachodni, mazowieckie - 1495000 zl - dom 140m2 / dzialka 405m2
 12. nieruchomosci-online - Jabłonna, legionowski, mazowieckie - 1265000 zl - dom 113,24m2 / dzialka 321m2
 13. gethome - Jabłonna - 1265000 zl - dom 113,24m2 / dzialka 321m2
+
+## 2026-12-09 10:31 CET
+
+Wynik: OK (częściowy — 3 źródła zablokowane jak zwykle).
+
+- otodom: ok, HTTP 200. Strona 1 (37 linków, nagłówek: 432 wyników łącznie
+  — tylko pierwsza strona sprawdzona). Po deduplikacji z offers.json: 30
+  już znanych, 7 nowych ID. Z tych 7: 1 (ID9P5lmB, ścieżka /hpr/) zwrócił
+  HTTP 410 Gone — pominięty całkowicie, nie liczony do limitu (ten sam
+  wzorzec niskiej wiarygodności ścieżek /hpr/ jak poprzednio). Pozostałe
+  6 wczytały się poprawnie, wszystkie pod limitem 1 500 000 zl
+  (591 600 - 1 299 000 zl) — DODANE pod kluczem "otodom".
+- nieruchomosci-online: ok, 14 wyników głównych (Jabłonna), 13 już
+  znanych, 1 nowy (ID 27181990, ul. Wojciecha, 999 000 zl) — pod limitem,
+  DODANY.
+- olx: ok, 42 linki znalezione (1 natywny olx.pl już znany, 41
+  mirror-linków otodom.pl). Uwaga: agent ekstrahujący URL-e zwrócił je bez
+  prefiksu "/pl/" (format "otodom.pl/oferta/..."), co dawało HTTP 404 na
+  wszystkich 14 pierwszych próbach — poprawione na "otodom.pl/pl/oferta/..."
+  i wszystkie wczytały się poprawnie. Po poprawce i globalnej deduplikacji
+  po URL z kluczem "otodom" (zgodnie z ustaloną praktyką scalania mirror-
+  linków olx→otodom): 35 z 41 już znanych pod kluczem "otodom", 6
+  faktycznie nowych. Z tych 6: wszystkie pod limitem (1 100 000 -
+  1 350 000 zl) — DODANE pod kluczem "otodom" (nie "olx").
+- morizon: zablokowane — "unable to fetch from www.morizon.pl" (jak
+  zawsze).
+- domiporta: ok, 36 znalezionych (26 dosłownie + 10 z podsumowania
+  modelu, niepotwierdzone), 18 nowych. Z tych 18: **wszystkie 18 ponad
+  limit** 1 500 000 zl (1 540 000 - 6 500 000 zl) — odrzucone, nie
+  dodane. Potwierdza się znana cecha domiporta: link źródłowy nie filtruje
+  faktycznie po cenie.
+- adresowo: ok, 39 znalezionych, 38 już znanych, 1 nowy (Kąty Węgierskie,
+  ul. Kościelna, 1 249 000 zl) — pod limitem, DODANY.
+- gethome: ok, 1 wynik (jedyna oferta w Jabłonnie), już znany, 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zawsze, trwały blok).
+- oferty-net: zablokowane — "unable to fetch from www.oferty.net" (jak
+  zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per
+źródło: domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json (12): 9 otodom (w tym 3 ex-olx
+mirror po scaleniu) + 1 nieruchomosci-online + 1 adresowo. Zero nowych
+pod kluczem "olx" (wszystkie faktycznie nowe olx-mirror linki scalone do
+"otodom").
+offers.json: rozbudowany z 718 do 730 ofert (12 nowych), brak duplikatów
+URL zweryfikowany skryptem (zarówno per-źródło jak i globalnie po całym
+pliku).
+geocode.py: ok, dogeokodowano 5 nowych adresów (cache 468 wpisów).
+check_inactive.py: uruchomiony raz na 730 ofertach (pierwsza próba ubita
+po 10 min limitu w tle bez zapisu, powtórzona z wydłużonym limitem):
+newly inactive 14 (1x nieruchomosci-online "ogłoszenie archiwalne", 6x
+adresowo "przekierowanie na listę", 7x otodom HTTP 410 — w tym jedna z
+dzisiejszych nowych ofert, ID4EkiK, zniknęła między dodaniem a
+sprawdzeniem), reactivated 4 (olx), unknown 12, inactive total 129.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (66 sekcji), sekcja
+2026-12-09 na górze z wyróżnieniem (12 ofert).
+
+Nowe ogłoszenia (12):
+1. otodom - Jabłonna, legionowski, mazowieckie - 999000 zl - dom 97,41m2 / dzialka 326m2
+2. otodom - Skrzeszew, Wieliszew, legionowski, mazowieckie - 869000 zl - dom 128,76m2 / dzialka 1009m2
+3. otodom - Józefów, Nieporęt, legionowski, mazowieckie - 1299000 zl - dom 115,19m2 / dzialka 375m2
+4. otodom - ul. Podleśna, Łomianki, warszawski zachodni, mazowieckie - 591600 zl - dom 120m2 / dzialka 1000m2
+5. otodom - Jabłonna, legionowski, mazowieckie - 1265000 zl - dom 113m2 / dzialka 320m2
+6. otodom - ul. Jana Kozietulskiego, Legionowo, legionowski, mazowieckie - 1200000 zl - dom 130m2 / dzialka 196m2
+7. otodom - Graniczna, Legionowo, legionowski, mazowieckie - 1199000 zl - dom 96,25m2 / dzialka 110m2
+8. otodom - ul. Strużańska, Józefów, Nieporęt, legionowski, mazowieckie - 1350000 zl - dom 175m2 / dzialka 171m2
+9. otodom - Legionowo, legionowski, mazowieckie - 1349000 zl - dom 139,2m2 / dzialka 810m2
+10. otodom - Łomianki, warszawski zachodni, mazowieckie - 1155000 zl - dom 105,76m2 / dzialka 384m2
+11. nieruchomosci-online - ul. Wojciecha, Jabłonna, legionowski, mazowieckie - 999000 zl - dom 176,91m2 / dzialka 213m2
+12. adresowo - ul. Kościelna, Kąty Węgierskie, gmina Nieporęt, powiat legionowski, mazowieckie - 1249000 zl - dom 122m2 / dzialka 402m2

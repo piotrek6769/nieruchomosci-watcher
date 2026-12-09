@@ -1343,7 +1343,9 @@
       "cena_za_m2": "11938.05 zl/m2",
       "dom_m2": "113",
       "dzialka_m2": "320",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-01",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/27163488.html",
@@ -1452,6 +1454,15 @@
       "cena_za_m2": "11170.96 zl/m2",
       "dom_m2": "113.24",
       "dzialka_m2": "321"
+    },
+    {
+      "url": "https://jablonna.nieruchomosci-online.pl/dom,na-sprzedaz/27181990.html",
+      "first_seen": "2026-12-09",
+      "adres": "ul. Wojciecha, Jabłonna, legionowski, mazowieckie",
+      "cena": "999000 zl",
+      "cena_za_m2": "5646.94 zl/m2",
+      "dom_m2": "176.91",
+      "dzialka_m2": "213"
     }
   ],
   "olx": [
@@ -1716,9 +1727,7 @@
       "cena": "1265000 zl",
       "cena_za_m2": "14055.56 zl",
       "dom_m2": "90",
-      "dzialka_m2": "335",
-      "inactive_since": "2026-12-06",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "335"
     },
     {
       "url": "https://www.olx.pl/d/oferta/jablonna-dom-113-m-z-garazem-i-ogrodem-321-m-CID3-ID1a74TU.html",
@@ -1727,9 +1736,7 @@
       "cena": "1265000 zl",
       "cena_za_m2": "14666.67 zl",
       "dom_m2": "86.25",
-      "dzialka_m2": "335",
-      "inactive_since": "2026-12-07",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "335"
     },
     {
       "url": "https://www.olx.pl/d/oferta/piekny-bawarski-dom-z-pietrem-i-przestronnym-ogrodem-CID3-ID18DdG3.html",
@@ -1738,9 +1745,7 @@
       "cena": "1265000 zl",
       "cena_za_m2": "9035.71 zl",
       "dom_m2": "140",
-      "dzialka_m2": "335",
-      "inactive_since": "2026-12-04",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "335"
     },
     {
       "url": "https://www.olx.pl/d/oferta/wyjatkowe-domy-z-pelnym-pietrem-w-jablonnie-osiedle-przy-marmurowej-CID3-ID18mf1R.html",
@@ -1749,9 +1754,7 @@
       "cena": "1265000 zl",
       "cena_za_m2": "9035.71 zl",
       "dom_m2": "140",
-      "dzialka_m2": "320",
-      "inactive_since": "2026-12-07",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "320"
     },
     {
       "url": "https://www.olx.pl/d/oferta/dom-segment-bez-podatku-2-w-zabudowie-2-lokalowej-swietny-projekt-wysoki-standard-wykonania-bezposrednio-CID3-ID1dpwKP.html",
@@ -1796,7 +1799,9 @@
       "cena": "999 000 zł",
       "cena_za_m2": "10 858,70 zł/m²",
       "dom_m2": "92",
-      "dzialka_m2": "44"
+      "dzialka_m2": "44",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wykonczony-dom-z-garazem-4-sypialnie-pompa-ciepla-fotowoltaika-ID4Eb44",
@@ -2733,7 +2738,9 @@
       "cena": "1180000 zl",
       "cena_za_m2": "9988 zl/m2",
       "dom_m2": "118.14",
-      "dzialka_m2": "277"
+      "dzialka_m2": "277",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-legionowo-ul-zbigniewa-herberta-y4k9n6",
@@ -3039,7 +3046,9 @@
       "cena": "590000 zl",
       "cena_za_m2": "4917 zl/m2",
       "dom_m2": "120",
-      "dzialka_m2": "792"
+      "dzialka_m2": "792",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-wieliszew-skrzeszew-ul-juliusza-slowackiego-d4d8e8",
@@ -3309,7 +3318,9 @@
       "cena": "1200000 zl",
       "cena_za_m2": "10979 zl/m2",
       "dom_m2": "109.3",
-      "dzialka_m2": "1000"
+      "dzialka_m2": "1000",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-stare-babice-klaudyn-ul-plut-jozefa-ciecwierza-c3y2v9",
@@ -3363,7 +3374,9 @@
       "cena": "1225000 zl",
       "cena_za_m2": "8566 zl/m2",
       "dom_m2": "143",
-      "dzialka_m2": "310"
+      "dzialka_m2": "310",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-lomianki-lomianki-dolne-ul-brzegowa-t4p3q4",
@@ -3381,7 +3394,9 @@
       "cena": "1190000 zl",
       "cena_za_m2": "12741 zl/m2",
       "dom_m2": "93.4",
-      "dzialka_m2": "428"
+      "dzialka_m2": "428",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-nieporet-wolka-radzyminska-ul-dobra-v1n2v1",
@@ -3588,7 +3603,9 @@
       "cena": "1225000 zl",
       "cena_za_m2": "8566 zl/m2",
       "dom_m2": "143",
-      "dzialka_m2": "310"
+      "dzialka_m2": "310",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-jablonna-trzciany-97-m2-g4u6g0",
@@ -3616,6 +3633,15 @@
       "cena_za_m2": "11782 zl/m2",
       "dom_m2": "114.5",
       "dzialka_m2": "950"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-nieporet-katy-wegierskie-ul-koscielna-f0i8q8",
+      "first_seen": "2026-12-09",
+      "adres": "ul. Kościelna, Kąty Węgierskie, gmina Nieporęt, powiat legionowski, mazowieckie",
+      "cena": "1249000 zl",
+      "cena_za_m2": "10238 zl/m2",
+      "dom_m2": "122",
+      "dzialka_m2": "402"
     }
   ],
   "gethome": [
@@ -4067,7 +4093,9 @@
       "cena": "1049000 zl",
       "cena_za_m2": "11402.17 zl/m2",
       "dom_m2": "92",
-      "dzialka_m2": "44"
+      "dzialka_m2": "44",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/super-cena-polowa-blizniaka-4-pokoje-2-kuchnie-ID4Dbsc",
@@ -4453,7 +4481,9 @@
       "cena": "889000 zl",
       "cena_za_m2": "9137,63 zł/m²",
       "dom_m2": "97.29",
-      "dzialka_m2": "203"
+      "dzialka_m2": "203",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/komfortowy-dom-136m2-dzialka-617m2-garaz-klima-kominek-prawy-ID4Dp5w",
@@ -4592,7 +4622,9 @@
       "cena": "1049000 zl",
       "cena_za_m2": "11402,17 zl/m2",
       "dom_m2": "92",
-      "dzialka_m2": "44"
+      "dzialka_m2": "44",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/budynek-mieszkalny-jednorodzinny-4-pokoje-w-skrzeszewie-bezposrednio-ID4Dv1j",
@@ -4939,7 +4971,9 @@
       "cena": "990000 zl",
       "cena_za_m2": "5500 zl/m2",
       "dom_m2": "180",
-      "dzialka_m2": "320"
+      "dzialka_m2": "320",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/3-deby-segmenty-miejskie-ID4E0SD",
@@ -5902,7 +5936,9 @@
       "cena": "1370000 zl",
       "cena_za_m2": "11322.31 zl",
       "dom_m2": "121",
-      "dzialka_m2": "270"
+      "dzialka_m2": "270",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-mieszkalny-16b-123-64-m2-ogrodek-580m2-ID4Aw2g",
@@ -6711,6 +6747,98 @@
       "cena_za_m2": "10678.57 zl/m2",
       "dom_m2": "140",
       "dzialka_m2": "405"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesne-stodoly-200-m-od-wawy-wiata-na-2-autabez-prowizji-ID4DPgt",
+      "first_seen": "2026-12-09",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "999000 zl",
+      "cena_za_m2": "10255.62 zl/m2",
+      "dom_m2": "97.41",
+      "dzialka_m2": "326"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-parterowy-o-pow-128m2w-wyjatkowym-otoczeniu-dzialka-1009m2-bez-pcc-ID4EkNo",
+      "first_seen": "2026-12-09",
+      "adres": "Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "869000 zl",
+      "cena_za_m2": "6748,99 zl/m2",
+      "dom_m2": "128.76",
+      "dzialka_m2": "1009"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesny-blizniak-z-ogrodem-blisko-legionowa-ID4EkFf",
+      "first_seen": "2026-12-09",
+      "adres": "Józefów, Nieporęt, legionowski, mazowieckie",
+      "cena": "1299000 zl",
+      "cena_za_m2": "11277.02 zl/m2",
+      "dom_m2": "115.19",
+      "dzialka_m2": "375"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-jednorodzinny-z-budynkiem-niemieszkalnym-w-lomiankach-ID4EkiK",
+      "first_seen": "2026-12-09",
+      "adres": "ul. Podleśna, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "591600 zl",
+      "cena_za_m2": "4930 zl/m2",
+      "dom_m2": "120",
+      "dzialka_m2": "1000",
+      "inactive_since": "2026-12-09",
+      "inactive_reason": "HTTP 410"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/bawarskie-domy-z-pelnym-pietrem-w-jablonnie-wyjatkowa-elewacja-ID4z54Q",
+      "first_seen": "2026-12-09",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "1265000 zl",
+      "cena_za_m2": "11194,69 zl/m2",
+      "dom_m2": "113",
+      "dzialka_m2": "320"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-130m2-legionowo-ul-parkowa-kozietulskiego-ogrod-las-ID4Dv2Y",
+      "first_seen": "2026-12-09",
+      "adres": "ul. Jana Kozietulskiego, Legionowo, legionowski, mazowieckie",
+      "cena": "1200000 zl",
+      "cena_za_m2": "9230,77 zl/m2",
+      "dom_m2": "130",
+      "dzialka_m2": "196"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-legionowo-tu-wszystko-jest-nowe-i-doskonale-ID4D5Hi",
+      "first_seen": "2026-12-09",
+      "adres": "Graniczna, Legionowo, legionowski, mazowieckie",
+      "cena": "1199000 zl",
+      "cena_za_m2": "12457,14 zl/m2",
+      "dom_m2": "96.25",
+      "dzialka_m2": "110"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowy-dom-175-m-2025-r-w-jozefowie-energooszczedny-niskie-rachunki-ID4E5va",
+      "first_seen": "2026-12-09",
+      "adres": "ul. Strużańska, Józefów, Nieporęt, legionowski, mazowieckie",
+      "cena": "1350000 zl",
+      "cena_za_m2": "7714.29 zl/m2",
+      "dom_m2": "175",
+      "dzialka_m2": "171"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/139-2m2-domu-z-800-900-dzialkami-tylko-30-minut-od-c-wawy-obok-skm-ID4E7QY",
+      "first_seen": "2026-12-09",
+      "adres": "Legionowo, legionowski, mazowieckie",
+      "cena": "1349000 zl",
+      "cena_za_m2": "9691.09 zl/m2",
+      "dom_m2": "139.2",
+      "dzialka_m2": "810"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-mieszkalny-6a-105-76-m2-ogrodek-384-m2-ID4AuUl",
+      "first_seen": "2026-12-09",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1155000 zl",
+      "cena_za_m2": "10920.95 zl/m2",
+      "dom_m2": "105.76",
+      "dzialka_m2": "384"
     }
   ]
 }
