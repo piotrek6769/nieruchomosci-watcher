@@ -3376,3 +3376,72 @@ Nowe ogłoszenia (12):
 10. otodom - Łomianki, warszawski zachodni, mazowieckie - 1155000 zl - dom 105,76m2 / dzialka 384m2
 11. nieruchomosci-online - ul. Wojciecha, Jabłonna, legionowski, mazowieckie - 999000 zl - dom 176,91m2 / dzialka 213m2
 12. adresowo - ul. Kościelna, Kąty Węgierskie, gmina Nieporęt, powiat legionowski, mazowieckie - 1249000 zl - dom 122m2 / dzialka 402m2
+
+## 2026-12-11 09:01 CET
+
+Wynik: OK (częściowy — 3 źródła zablokowane jak zwykle: morizon, rynekpierwotny, oferty-net).
+
+- otodom: ok, HTTP 200 — pierwszy raz od dawna brak blokady 403, zarówno na
+  stronie wyszukiwania jak i na wszystkich sprawdzonych podstronach ofert
+  (poprzednio w memory odnotowane jako trwale zablokowane; to się zmieniło).
+  Strona 1 (437 wyników łącznie, tylko pierwsza strona sprawdzona): 34 linki
+  dosłowne + 3 niepotwierdzone z podsumowania modelu — te 3 pominięte z
+  ostrożności. Po deduplikacji z offers.json: 23 już znane, 11 nowych.
+  Wszystkie 11 pod limitem 1 500 000 zł (829 999 - 1 399 999 zł) — DODANE.
+  Jedna z nowych (Osiedle Morwowa, ID4k4BW) miała ewidentnie błędną wartość
+  dzialka_m2 (190390 m2 = ~19 ha dla segmentu w zabudowie szeregowej) —
+  zapisana jako "-" zamiast ufać tej liczbie.
+- nieruchomosci-online: ok, 14 wyników w sekcji "Znaleziono 14 ogłoszeń"
+  (Jabłonna) — wszystkie 14 już znane, 0 nowych. (Strona zwróciła też 27
+  linków w sekcji "Domy, które mogą Cię zainteresować" — pominięte, to nie
+  wyniki wyszukiwania.)
+- olx: ok, 42 linki (2 natywne olx.pl, 40 mirror otodom.pl). Po globalnej
+  deduplikacji: 1 nowy mirror (ID4DTPg, pod limitem) — DODANY pod kluczem
+  "otodom", zgodnie z ustaloną praktyką scalania otodom.pl-mirror linków z
+  olx (patrz log 2026-12-09), nie pod "olx". Drugi "nowy" link na olx
+  (ID4Cwb0) był literalnie tym samym URL-em, który znalazła też bezpośrednia
+  wyszukiwarka otodom — zapisany raz, pod "otodom".
+- morizon: zablokowane — "unable to fetch from www.morizon.pl" (jak zawsze).
+- domiporta: ok, 36 znalezionych (26 dosłownie + 10 z podsumowania modelu,
+  niepotwierdzone), 18 nowych. **Wszystkie 18 ponad limit** 1 500 000 zł
+  (1 540 000 - 6 500 000 zł) — odrzucone. Potwierdza się znana cecha
+  domiporta: ignoruje własny filtr ceny.
+- adresowo: ok, 39 znalezionych, 36 już znanych, 3 nowe (Dosin/gmina Serock
+  1 255 000 zł, Topolina/gmina Wieliszew 1 100 000 zł, ul. Cisowa/Chotomów
+  gmina Jabłonna 1 107 000 zł) — wszystkie pod limitem, DODANE.
+- gethome: ok, 1 wynik (jedyna oferta w Jabłonnie), już znany, 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zawsze, trwały blok).
+- oferty-net: zablokowane — "unable to fetch from www.oferty.net" (jak
+  zawsze).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per
+źródło: domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json (15): 12 otodom (w tym 1 ex-olx
+mirror po scaleniu) + 3 adresowo. Zero nowych pod kluczem "olx".
+offers.json: rozbudowany z 730 do 745 ofert (15 nowych), brak duplikatów
+URL zweryfikowany skryptem (zarówno per-źródło jak i globalnie po całym
+pliku).
+geocode.py: ok, dogeokodowano 9 nowych adresów (cache 477 wpisów).
+check_inactive.py: checked 745: newly inactive 10, reactivated 6, unknown
+9, inactive total 133.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt),
+pogrupowany wg daty first_seen (67 sekcji), sekcja 2026-12-11 na górze z
+wyróżnieniem (15 ofert).
+
+Nowe ogłoszenia (15):
+1. otodom - ul. Kościelna 59,59A, Łajski, Wieliszew, legionowski - 1 050 000 zł - dom 138,16m2 / dzialka 500m2
+2. otodom - Armii Poznań, Łomianki, warszawski zachodni - 1 145 000 zł - dom 107m2 / dzialka 1000m2
+3. otodom - ul. Familijna, Skrzeszew, Wieliszew, legionowski - 1 330 000 zł - dom 164m2 / dzialka 723m2
+4. otodom - Morwowa, Białołęka Dworska, Warszawa - 1 399 999 zł - dom 133m2 / dzialka -
+5. otodom - ul. Kazimierza Pułaskiego, Henryków, Warszawa - 1 089 000 zł - dom 111m2 / dzialka 120m2
+6. otodom - Henryków, Warszawa - 1 290 000 zł - dom 124,36m2 / dzialka 23m2
+7. otodom - Henryków, Warszawa - 1 290 000 zł - dom 124,63m2 / dzialka 23m2
+8. otodom - Henryków, Warszawa - 1 290 000 zł - dom 125,01m2 / dzialka 23m2
+9. otodom - ul. Familijna, Skrzeszew, Wieliszew, legionowski - 870 000 zł - dom 98,28m2 / dzialka 753m2
+10. otodom - Marysieńki, Olszewnica Stara, Wieliszew, legionowski - 829 999 zł - dom 117m2 / dzialka 600m2
+11. otodom - Łomianki Dolne, Łomianki, warszawski zachodni - 1 290 000 zł - dom 120m2 / dzialka 260m2
+12. otodom - Nowodwory, Białołęka, Warszawa - 1 099 000 zł - dom 69,4m2 / dzialka 225m2
+13. adresowo - Dosin, gmina Serock, powiat legionowski - 1 255 000 zł - dom 119m2 / dzialka 843m2
+14. adresowo - Topolina, gmina Wieliszew, powiat legionowski - 1 100 000 zł - dom 93m2 / dzialka 1532m2
+15. adresowo - ul. Cisowa, Chotomów, gmina Jabłonna, powiat legionowski - 1 107 000 zł - dom 117m2 / dzialka 500m2

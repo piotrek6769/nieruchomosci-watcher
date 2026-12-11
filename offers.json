@@ -1098,7 +1098,9 @@
       "cena": "1499000 zl",
       "cena_za_m2": "10337.93 zl/m2",
       "dom_m2": "145",
-      "dzialka_m2": "411"
+      "dzialka_m2": "411",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/25899131.html",
@@ -1811,6 +1813,15 @@
       "cena_za_m2": "12 500 zł/m²",
       "dom_m2": "120",
       "dzialka_m2": "250"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-z-ogrodkiem-garazem-i-kominkiem-warszawa-zarezerwowane-ID4DTPg",
+      "first_seen": "2026-12-11",
+      "adres": "Nowodwory, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 099 000 zł",
+      "cena_za_m2": "15 835,73 zł/m²",
+      "dom_m2": "69.4",
+      "dzialka_m2": "225"
     }
   ],
   "domiporta": [
@@ -3046,9 +3057,7 @@
       "cena": "590000 zl",
       "cena_za_m2": "4917 zl/m2",
       "dom_m2": "120",
-      "dzialka_m2": "792",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "przekierowanie na liste"
+      "dzialka_m2": "792"
     },
     {
       "url": "https://adresowo.pl/o/dom-wieliszew-skrzeszew-ul-juliusza-slowackiego-d4d8e8",
@@ -3318,9 +3327,7 @@
       "cena": "1200000 zl",
       "cena_za_m2": "10979 zl/m2",
       "dom_m2": "109.3",
-      "dzialka_m2": "1000",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "przekierowanie na liste"
+      "dzialka_m2": "1000"
     },
     {
       "url": "https://adresowo.pl/o/dom-stare-babice-klaudyn-ul-plut-jozefa-ciecwierza-c3y2v9",
@@ -3374,9 +3381,7 @@
       "cena": "1225000 zl",
       "cena_za_m2": "8566 zl/m2",
       "dom_m2": "143",
-      "dzialka_m2": "310",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "przekierowanie na liste"
+      "dzialka_m2": "310"
     },
     {
       "url": "https://adresowo.pl/o/dom-lomianki-lomianki-dolne-ul-brzegowa-t4p3q4",
@@ -3394,9 +3399,7 @@
       "cena": "1190000 zl",
       "cena_za_m2": "12741 zl/m2",
       "dom_m2": "93.4",
-      "dzialka_m2": "428",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "przekierowanie na liste"
+      "dzialka_m2": "428"
     },
     {
       "url": "https://adresowo.pl/o/dom-nieporet-wolka-radzyminska-ul-dobra-v1n2v1",
@@ -3603,9 +3606,7 @@
       "cena": "1225000 zl",
       "cena_za_m2": "8566 zl/m2",
       "dom_m2": "143",
-      "dzialka_m2": "310",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "przekierowanie na liste"
+      "dzialka_m2": "310"
     },
     {
       "url": "https://adresowo.pl/o/dom-jablonna-trzciany-97-m2-g4u6g0",
@@ -3642,6 +3643,33 @@
       "cena_za_m2": "10238 zl/m2",
       "dom_m2": "122",
       "dzialka_m2": "402"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-serock-dosin-119-m2-c1o0u0",
+      "first_seen": "2026-12-11",
+      "adres": "Dosin, gmina Serock, powiat legionowski, mazowieckie",
+      "cena": "1 255 000 zł",
+      "cena_za_m2": "10 546 zł/m²",
+      "dom_m2": "119",
+      "dzialka_m2": "843"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-wieliszew-topolina-93-m2-x7d2p1",
+      "first_seen": "2026-12-11",
+      "adres": "Topolina, gmina Wieliszew, powiat legionowski, mazowieckie",
+      "cena": "1 100 000 zł",
+      "cena_za_m2": "11 828 zł/m²",
+      "dom_m2": "93",
+      "dzialka_m2": "1532"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-jablonna-chotomow-ul-cisowa-l3c7f5",
+      "first_seen": "2026-12-11",
+      "adres": "ul. Cisowa, Chotomów, gmina Jabłonna, powiat legionowski, mazowieckie",
+      "cena": "1 107 000 zł",
+      "cena_za_m2": "9 462 zł/m²",
+      "dom_m2": "117",
+      "dzialka_m2": "500"
     }
   ],
   "gethome": [
@@ -4586,7 +4614,9 @@
       "cena_za_m2": "6886,23 zl/m2",
       "dom_m2": "167",
       "dzialka_m2": "1492",
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-16",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/ostatni-segment-blizniaczy-ID4rEbc",
@@ -4651,7 +4681,9 @@
       "cena": "840000 zl",
       "cena_za_m2": "9333,33 zl/m2",
       "dom_m2": "90",
-      "dzialka_m2": "290"
+      "dzialka_m2": "290",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/chotomow-dom-jednorodzinny-122-73-m-osiedle-rajska-ID4pvZM",
@@ -4850,7 +4882,9 @@
       "cena": "759000 zl",
       "cena_za_m2": "7744,90 zl/m2",
       "dom_m2": "98",
-      "dzialka_m2": "64"
+      "dzialka_m2": "64",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/ostatni-skrajny-4-pokoje-garaz-dzialka-360m2-ID4E0Md",
@@ -4859,7 +4893,9 @@
       "cena": "1200000 zl",
       "cena_za_m2": "10000 zl/m2",
       "dom_m2": "120",
-      "dzialka_m2": "360"
+      "dzialka_m2": "360",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/ostatnie-dwa-domy-ul-kolejowa-124-ID4CwfD",
@@ -4953,7 +4989,9 @@
       "cena": "1200000 zl",
       "cena_za_m2": "10978,96 zl/m2",
       "dom_m2": "109.3",
-      "dzialka_m2": "1000"
+      "dzialka_m2": "1000",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/-ID4DUVi",
@@ -5201,7 +5239,9 @@
       "cena": "849900 zl",
       "cena_za_m2": "5311.88 zl/m2",
       "dom_m2": "160",
-      "dzialka_m2": "-"
+      "dzialka_m2": "-",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/przestronny-segment-po-remoncie-z-ogrodkiem-garazem-i-strychem-ID4DzsJ",
@@ -5936,9 +5976,7 @@
       "cena": "1370000 zl",
       "cena_za_m2": "11322.31 zl",
       "dom_m2": "121",
-      "dzialka_m2": "270",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "270"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-mieszkalny-16b-123-64-m2-ogrodek-580m2-ID4Aw2g",
@@ -5985,7 +6023,9 @@
       "cena": "1090000 zl",
       "cena_za_m2": "11670.24 zl",
       "dom_m2": "93.4",
-      "dzialka_m2": "285"
+      "dzialka_m2": "285",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-blizniak-120-m-dom-5-2-ID4DRqv",
@@ -6710,7 +6750,9 @@
       "cena": "1199000 zl",
       "cena_za_m2": "6970.93 zl/m2",
       "dom_m2": "172",
-      "dzialka_m2": "180"
+      "dzialka_m2": "180",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wolnostojacy-dom-z-dzialka-lomianki-dziekanow-ID4E8Ra",
@@ -6719,7 +6761,9 @@
       "cena": "1225000 zl",
       "cena_za_m2": "8566.43 zl/m2",
       "dom_m2": "143",
-      "dzialka_m2": "310"
+      "dzialka_m2": "310",
+      "inactive_since": "2026-12-11",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-220-0-m-kepa-kielpinska-ID4EjfH",
@@ -6839,6 +6883,105 @@
       "cena_za_m2": "10920.95 zl/m2",
       "dom_m2": "105.76",
       "dzialka_m2": "384"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/ostatni-dom-blizniak-lajski-legionowo-ID4A5zX",
+      "first_seen": "2026-12-11",
+      "adres": "ul. Kościelna 59,59A, Łajski, Wieliszew, legionowski, mazowieckie",
+      "cena": "1 050 000 zł",
+      "cena_za_m2": "7599,88 zł/m²",
+      "dom_m2": "138.16",
+      "dzialka_m2": "500"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-107-m-lomianki-ID4DOAf",
+      "first_seen": "2026-12-11",
+      "adres": "Armii Poznań, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1 145 000 zł",
+      "cena_za_m2": "10 700,93 zł/m²",
+      "dom_m2": "107",
+      "dzialka_m2": "1000"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-pieknym-ogrodem-oaza-spokoju-rzut-beretem-od-warszawy-ID4EmQ1",
+      "first_seen": "2026-12-11",
+      "adres": "ul. Familijna, Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "1 330 000 zł",
+      "cena_za_m2": "8109,76 zł/m²",
+      "dom_m2": "164",
+      "dzialka_m2": "723"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/osiedle-morwowa-ID4k4BW",
+      "first_seen": "2026-12-11",
+      "adres": "Morwowa, Białołęka Dworska, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 399 999 zł",
+      "cena_za_m2": "10 526,31 zł/m²",
+      "dom_m2": "133",
+      "dzialka_m2": "-"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/to-idealna-przestrzen-aby-stworzyc-dom-dokladnie-taki-jakiego-chcesz-ID4EmC2",
+      "first_seen": "2026-12-11",
+      "adres": "ul. Kazimierza Pułaskiego, Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 089 000 zł",
+      "cena_za_m2": "9810,81 zł/m²",
+      "dom_m2": "111",
+      "dzialka_m2": "120"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/zamieszkaj-blizej-natury-nie-rezygnuj-z-miasta-ID4EmwD",
+      "first_seen": "2026-12-11",
+      "adres": "Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 290 000 zł",
+      "cena_za_m2": "10 373,11 zł/m²",
+      "dom_m2": "124.36",
+      "dzialka_m2": "23"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/twoj-wlasny-azyl-w-warszawie-ID4EmwB",
+      "first_seen": "2026-12-11",
+      "adres": "Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 290 000 zł",
+      "cena_za_m2": "10 350,64 zł/m²",
+      "dom_m2": "124.63",
+      "dzialka_m2": "23"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/warszawa-ktorej-nie-znasz-od-tej-strony-ID4EmwA",
+      "first_seen": "2026-12-11",
+      "adres": "Henryków, Białołęka, Warszawa, mazowieckie",
+      "cena": "1 290 000 zł",
+      "cena_za_m2": "10 319,17 zł/m²",
+      "dom_m2": "125.01",
+      "dzialka_m2": "23"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-parterowy-98-m2-4-pokoje-strych-ul-familijna-skrzeszew-ID4Emtk",
+      "first_seen": "2026-12-11",
+      "adres": "ul. Familijna, Skrzeszew, Wieliszew, legionowski, mazowieckie",
+      "cena": "870 000 zł",
+      "cena_za_m2": "8852,26 zł/m²",
+      "dom_m2": "98.28",
+      "dzialka_m2": "753"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-117-m-olszewnica-stara-ID4Cgwx",
+      "first_seen": "2026-12-11",
+      "adres": "Marysieńki, Olszewnica Stara, Wieliszew, legionowski, mazowieckie",
+      "cena": "829 999 zł",
+      "cena_za_m2": "7094,01 zł/m²",
+      "dom_m2": "117",
+      "dzialka_m2": "600"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wyjatkowy-blizniak-z-poludniowym-ogrodem-lomianki-dolne-ID4Cwb0",
+      "first_seen": "2026-12-11",
+      "adres": "Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1 290 000 zł",
+      "cena_za_m2": "10 750 zł/m²",
+      "dom_m2": "120",
+      "dzialka_m2": "260"
     }
   ]
 }
