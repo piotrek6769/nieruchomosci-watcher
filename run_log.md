@@ -3445,3 +3445,70 @@ Nowe ogłoszenia (15):
 13. adresowo - Dosin, gmina Serock, powiat legionowski - 1 255 000 zł - dom 119m2 / dzialka 843m2
 14. adresowo - Topolina, gmina Wieliszew, powiat legionowski - 1 100 000 zł - dom 93m2 / dzialka 1532m2
 15. adresowo - ul. Cisowa, Chotomów, gmina Jabłonna, powiat legionowski - 1 107 000 zł - dom 117m2 / dzialka 500m2
+
+## 2026-12-12 22:38 CET
+
+Wynik: OK (częściowy — 2 źródła zablokowane: rynekpierwotny, oferty-net).
+
+- otodom: ok, HTTP 200, strona 1 (442 wyniki łącznie). 35 linków weryfikowanych
+  verbatim + 2 niepotwierdzone z podsumowania modelu (pominięte z ostrożności).
+  Po deduplikacji z offers.json i globalnie: 5 nowych (4 potencjalne duplikaty
+  z linkami znalezionymi też przez olx odrzucone jako już-znane-gdzie-indziej).
+  Wszystkie 5 pod limitem 1 500 000 zł (799 000 - 1 312 168 zł) — DODANE.
+- nieruchomosci-online: ok, "Znaleziono 15 ogłoszeń" (Jabłonna). 13 już znanych,
+  2 nowe — para pod tym samym adresem (Aleja Kardynała Stefana Wyszyńskiego 20,
+  Jabłonna, dwie oferty deweloperskie City Dreams, różne metraże/ceny). Oba pod
+  limitem (999 999 zł, 1 199 000 zł) — DODANE.
+- olx: ok, 44 linki (3 natywne olx.pl + 41 mirror otodom.pl na stronie 1 z 74).
+  Mirror linki scalone pod kluczem "otodom" (zgodnie z ustaloną praktyką) — po
+  scaleniu z wynikami bezpośredniego wyszukiwania otodom, 0 dodatkowych nowych.
+  3 natywne olx.pl linki — wszystkie już znane, 0 nowych pod "olx".
+- morizon: PIERWSZY RAZ fetch się powiódł (HTTP 200) — wcześniej trwale
+  zablokowane ("unable to fetch"), teraz dostępne, podobnie jak otodom się
+  odblokował 2026-12-11. BOOTSTRAP (brak klucza "morizon" w offers.json) — 26
+  ogłoszeń znalezionych (+ być może więcej na kolejnych stronach, niesprawdzone),
+  wszystkie 26 pod limitem 1 500 000 zł (899 000 - 1 464 000 zł) — DODANE do
+  offers.json, ale BEZ powiadomienia push (zgodnie z zasadą bootstrapu). Zawiera
+  dwie para-duplikaty (Skierdy 214m2 pod dwoma ID, Jabłonna ul. 1 Maja 119m2 pod
+  dwoma ID z różnymi cenami) — zapisane jako osobne wiersze, każdy pod własnym URL.
+- domiporta: ok, 161 ogłoszeń łącznie (Jabłonna). 27 weryfikowanych verbatim +
+  9 niepotwierdzonych z podsumowania (pominięte). Po deduplikacji: 15 nowych,
+  **wszystkie 15 ponad limit** 1 500 000 zł (1 540 000 - 6 500 000 zł) —
+  odrzucone. Potwierdza się znana cecha domiporta: ignoruje własny filtr ceny,
+  tym razem z bardzo dużymi/drogimi domami (Łomianki do 760m2/6,5mln).
+- adresowo: ok, 39 znalezionych (z 131 łącznie), 38 już znanych, 1 nowy
+  (ul. Kolejowa, Legionowo, 1 150 000 zł, dom szeregowy 80,29m2) — pod limitem,
+  DODANY.
+- gethome: ok, 1 wynik (jedyna oferta w Jabłonnie), już znany, 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle).
+- oferty-net: zablokowane — "Claude Code is unable to fetch from www.oferty.net"
+  (jak zwykle).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 15.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 34 (8 genuinie nowych +
+powiadomionych: 5 otodom + 2 nieruchomosci-online + 1 adresowo; 26 morizon
+jako bootstrap bez powiadomienia). offers.json: rozbudowany z 745 do 779 ofert,
+brak duplikatów URL zweryfikowany (779 unikalnych na 779 łącznie).
+geocode.py: ok, dogeokodowano 26 nowych adresów (cache 503 wpisy); 1 adres
+("Jabłonna, inwestycja Przy Marmurowej") nie dał się zgeokodować — zbyt
+nieprecyzyjny.
+check_inactive.py: checked 779: newly inactive 12, reactivated 4, unknown 35,
+inactive total 141.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt),
+pogrupowany wg daty first_seen (68 sekcji), sekcja 2026-12-12 na górze z
+wyróżnieniem (34 oferty, w tym 26 bootstrapowych morizon bez powiadomienia).
+
+Nowe ogłoszenia z powiadomieniem push (8):
+1. otodom - Legionowo, legionowski, mazowieckie - 799 000 zł - dom 113,9m2 / dzialka 160m2
+2. otodom - ul. Wiklinowa, Henryków, Białołęka, Warszawa - 1 312 168 zł - dom 85,81m2 / dzialka 178,02m2
+3. otodom - Szczęśliwa, Michałów-Grabina, Nieporęt, legionowski - 1 249 000 zł - dom 131,94m2 / dzialka 600m2
+4. otodom - ul. Księcia Ziemowita III, Nowy Dwór Mazowiecki, nowodworski - 1 300 000 zł - dom 181,8m2 / dzialka 216m2
+5. otodom - Kolejowa, Łajski, Wieliszew, legionowski - 1 249 000 zł - dom 116m2 / dzialka 95m2
+6. nieruchomosci-online - Aleja Kardynała Stefana Wyszyńskiego 20, Jabłonna - 999 999 zł - dom 134m2 / dzialka 170m2
+7. nieruchomosci-online - Aleja Kardynała Stefana Wyszyńskiego 20, Jabłonna - 1 199 000 zł - dom 155,79m2 / dzialka 234m2
+8. adresowo - ul. Kolejowa, Legionowo, powiat legionowski - 1 150 000 zł - dom 80,29m2 / dzialka 146m2
+
+Push notification wysłany (dostawa na telefon nieudana — Remote Control
+nieaktywne — zgodnie z oczekiwaniami).
