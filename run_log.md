@@ -3512,3 +3512,56 @@ Nowe ogłoszenia z powiadomieniem push (8):
 
 Push notification wysłany (dostawa na telefon nieudana — Remote Control
 nieaktywne — zgodnie z oczekiwaniami).
+
+## 2026-12-14 10:09 CET
+
+Status per źródło:
+- otodom: ok, 37 linków własnego wyszukiwania (HTTP 200, odblokowany już od
+  2026-12-09, stabilnie). Po deduplikacji z offers.json: 4 nowe. Jedna
+  (ID9P5lmQ, ścieżka `/hpr/`) zwróciła HTTP 410 Gone — pominięta bez liczenia
+  do limitu (zgodnie z ustalonym wzorcem niskiej pewności ścieżek `/hpr/`).
+  Pozostałe 3 pod limitem 1 500 000 zł (1 208 000 - 1 495 000 zł) — DODANE.
+  Dwie z nich (ID4AuWE/ID4AuW6, lokale 7a/7b, 105,76m2) to para bliźniacza
+  pod osobnymi ID — osobne wiersze zgodnie z zasadą jeden-URL-jeden-wiersz.
+- nieruchomosci-online: ok, 41 linków (15 głównych + 26 z widgetu "Domy, które
+  mogą Cię zainteresować"). Po deduplikacji: 2 nowe, oba pod limitem
+  (1 107 000 zł Chotomów/Cisowa, 1 150 000 zł Łomianki Dolne/Bacha) — DODANE.
+- olx: ok, 44 linki (2 natywne olx.pl + 42 mirror otodom.pl na stronie 1 z 74).
+  Mirror linki scalone pod kluczem "otodom" — po scaleniu 0 dodatkowych nowych.
+  2 natywne olx.pl linki — oba już znane, 0 nowych pod "olx".
+- morizon: ok, 26 linków, wszystkie już znane (dodane jako bootstrap
+  2026-12-12) — 0 nowych.
+- domiporta: ok, 36 znalezionych (z 161 łącznie, strona 1). Po deduplikacji:
+  18 nowych, **wszystkie 18 ponad limit** 1 500 000 zł (1 540 000 -
+  6 500 000 zł, w tym 760m2 dom+lokal usługowy w Łomiankach za 6,5mln) —
+  odrzucone. Zgodne ze znanym wzorcem: domiporta niemal zawsze ponad limitem.
+- adresowo: ok, 39 znalezionych (z 131 łącznie), wszystkie 39 już znane —
+  0 nowych.
+- gethome: ok, 1 wynik (jedyna oferta w Jabłonnie, ID 2437905), już znany —
+  0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle).
+- oferty-net: zablokowane — "Claude Code is unable to fetch from
+  www.oferty.net" (jak zwykle; wciąż brak klucza "oferty-net" w offers.json).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 5 (3 otodom + 2
+nieruchomosci-online), wszystkie genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 779 do 784 ofert, brak duplikatów URL
+zweryfikowany (784 unikalnych na 784 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 506 wpisów).
+check_inactive.py: checked 784: newly inactive 7, reactivated 3, unknown 35,
+inactive total 145.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt
+generate_index.py), pogrupowany wg daty first_seen (69 sekcji), sekcja
+2026-12-14 na górze z wyróżnieniem (5 ofert).
+
+Nowe ogłoszenia z powiadomieniem push (5):
+1. otodom - Łomianki, warszawski zachodni, mazowieckie - 1 208 000 zł - dom 105,76m2 / dzialka 565m2
+2. otodom - Łomianki, warszawski zachodni, mazowieckie - 1 230 000 zł - dom 105,76m2 / dzialka 544m2
+3. otodom - ul. Weteranów, Henryków, Białołęka, Warszawa - 1 495 000 zł - dom 119,77m2 / dzialka 200m2
+4. nieruchomosci-online - ul. Cisowa, Chotomów, Jabłonna - 1 107 000 zł - dom 117m2 / dzialka 500m2
+5. nieruchomosci-online - ul. Bacha, Łomianki Dolne, Łomianki - 1 150 000 zł - dom 81m2 / dzialka 269m2
+
+Push notification wysłany.

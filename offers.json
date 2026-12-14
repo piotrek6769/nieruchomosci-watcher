@@ -1485,6 +1485,24 @@
       "cena_za_m2": "7696,26 zl/m2",
       "dom_m2": "155.79",
       "dzialka_m2": "234"
+    },
+    {
+      "url": "https://chotomow.nieruchomosci-online.pl/dom,na-sprzedaz/27186477.html",
+      "first_seen": "2026-12-14",
+      "adres": "ul. Cisowa, Chotomow, Jablonna, legionowski, mazowieckie",
+      "cena": "1107000 zl",
+      "cena_za_m2": "9461.54 zl",
+      "dom_m2": "117",
+      "dzialka_m2": "500"
+    },
+    {
+      "url": "https://lomianki-dolne.nieruchomosci-online.pl/dom,na-sprzedaz/27185842.html",
+      "first_seen": "2026-12-14",
+      "adres": "ul. Bacha, Lomianki Dolne, Lomianki, warszawski zachodni, mazowieckie",
+      "cena": "1150000 zl",
+      "cena_za_m2": "14197.53 zl",
+      "dom_m2": "81",
+      "dzialka_m2": "269"
     }
   ],
   "olx": [
@@ -1733,7 +1751,9 @@
       "cena": "999000 zl",
       "cena_za_m2": "14691,18 zl/m2",
       "dom_m2": "68",
-      "dzialka_m2": "34"
+      "dzialka_m2": "34",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.olx.pl/d/oferta/dom-2025-rok-lomianki-dolne-sprzedam-okazja-CID3-ID1diqQY.html",
@@ -3751,9 +3771,7 @@
       "cena": "845000 zl",
       "cena_za_m2": "7135.02 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "160",
-      "inactive_since": "2026-12-12",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "160"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/twoj-nowy-segment-170-7-m-w-krubinie-620-m-ID4AS1c",
@@ -4066,9 +4084,7 @@
       "cena": "845000 zl",
       "cena_za_m2": "7135.02 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "160",
-      "inactive_since": "2026-12-12",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "160"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/chotomow-dom-blizniaczy-116-8-m-osiedle-tulipanowa-i-ul-cisowa-14-ID4sNn8",
@@ -4489,7 +4505,9 @@
       "cena": "850000 zl",
       "cena_za_m2": "8273.31 zl",
       "dom_m2": "102.74",
-      "dzialka_m2": "1313"
+      "dzialka_m2": "1313",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-krubin-bezposrednio-ID4BfFQ",
@@ -4498,7 +4516,9 @@
       "cena": "800000 zl",
       "cena_za_m2": "8044.24 zl",
       "dom_m2": "99.45",
-      "dzialka_m2": "750"
+      "dzialka_m2": "750",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-krubin-bezposrednio-ID4BfGy",
@@ -4507,7 +4527,9 @@
       "cena": "800000 zl",
       "cena_za_m2": "8044.24 zl",
       "dom_m2": "99.45",
-      "dzialka_m2": "750"
+      "dzialka_m2": "750",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/domy-w-trzcianach-ul-koralowa-bezposrednio-ID4BfHd",
@@ -4516,7 +4538,9 @@
       "cena": "850000 zl",
       "cena_za_m2": "8026.44 zl",
       "dom_m2": "105.9",
-      "dzialka_m2": "550"
+      "dzialka_m2": "550",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/domy-w-trzcianach-ul-koralowa-bezposrednio-ID4BfI5",
@@ -4525,7 +4549,9 @@
       "cena": "850000 zl",
       "cena_za_m2": "8026.44 zl",
       "dom_m2": "105.9",
-      "dzialka_m2": "550"
+      "dzialka_m2": "550",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/-ID4Bwj3",
@@ -4552,9 +4578,7 @@
       "cena": "889000 zl",
       "cena_za_m2": "9137,63 zł/m²",
       "dom_m2": "97.29",
-      "dzialka_m2": "203",
-      "inactive_since": "2026-12-09",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "203"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/komfortowy-dom-136m2-dzialka-617m2-garaz-klima-kominek-prawy-ID4Dp5w",
@@ -6115,7 +6139,9 @@
       "cena": "1439000 zl",
       "cena_za_m2": "9365.44 zl/m2",
       "dom_m2": "153.65",
-      "dzialka_m2": "333"
+      "dzialka_m2": "333",
+      "inactive_since": "2026-12-14",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-2020r-130-m2-dzialka-800m2-pkp-ID4E8bB",
@@ -7070,6 +7096,33 @@
       "cena_za_m2": "10767,24 zl/m2",
       "dom_m2": "116",
       "dzialka_m2": "95"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-7b-105-76-m2-ogrodek-565-ID4AuWE",
+      "first_seen": "2026-12-14",
+      "adres": "Lomianki, warszawski zachodni, mazowieckie",
+      "cena": "1208000 zl",
+      "cena_za_m2": "11422.09 zl",
+      "dom_m2": "105.76",
+      "dzialka_m2": "565"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-7a-105-76-m2-ogrodek-544-ID4AuW6",
+      "first_seen": "2026-12-14",
+      "adres": "Lomianki, warszawski zachodni, mazowieckie",
+      "cena": "1230000 zl",
+      "cena_za_m2": "11630.11 zl",
+      "dom_m2": "105.76",
+      "dzialka_m2": "544"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokoi-ogrodek-garaz-klucze-4q2027-i-rabat-45-000-do-konca-roku-ID4D4D7",
+      "first_seen": "2026-12-14",
+      "adres": "ul. Weteranow, Henrykow, Bialoleka, Warszawa, mazowieckie",
+      "cena": "1495000 zl",
+      "cena_za_m2": "12482.26 zl",
+      "dom_m2": "119.77",
+      "dzialka_m2": "200"
     }
   ],
   "morizon": [
