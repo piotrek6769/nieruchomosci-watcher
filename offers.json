@@ -639,7 +639,9 @@
       "cena": "1099000 zl",
       "cena_za_m2": "13571.25 zl/m2",
       "dom_m2": "80.98",
-      "dzialka_m2": "400"
+      "dzialka_m2": "400",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/26979771.html",
@@ -1100,9 +1102,7 @@
       "cena": "1499000 zl",
       "cena_za_m2": "10337.93 zl/m2",
       "dom_m2": "145",
-      "dzialka_m2": "411",
-      "inactive_since": "2026-12-11",
-      "inactive_reason": "ogloszenie archiwalne"
+      "dzialka_m2": "411"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/25899131.html",
@@ -1503,6 +1503,24 @@
       "cena_za_m2": "14197.53 zl",
       "dom_m2": "81",
       "dzialka_m2": "269"
+    },
+    {
+      "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/27194897.html",
+      "first_seen": "2026-12-15",
+      "adres": "ul. Lubeckiego, Legionowo, legionowski, mazowieckie",
+      "cena": "1299000 zl",
+      "cena_za_m2": "10915.97 zl/m2",
+      "dom_m2": "119",
+      "dzialka_m2": "150"
+    },
+    {
+      "url": "https://legionowo.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/26957286.html",
+      "first_seen": "2026-12-15",
+      "adres": "ul. Kościuszki 19A, Legionowo, legionowski, mazowieckie",
+      "cena": "1449000 zl",
+      "cena_za_m2": "6646.79 zl/m2",
+      "dom_m2": "218",
+      "dzialka_m2": "340"
     }
   ],
   "olx": [
@@ -1864,6 +1882,15 @@
       "cena_za_m2": "15 835,73 zł/m²",
       "dom_m2": "69.4",
       "dzialka_m2": "225"
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/blizniak-bialoleka-rajgrasowa-CID3-ID1dsRQq.html",
+      "first_seen": "2026-12-15",
+      "adres": "Warszawa, Białołęka, ul. Rajgrasowa",
+      "cena": "1300000 zl",
+      "cena_za_m2": "10655.74 zl/m2",
+      "dom_m2": "122",
+      "dzialka_m2": "375"
     }
   ],
   "domiporta": [
@@ -2113,7 +2140,9 @@
       "cena": "1090000 zl",
       "cena_za_m2": "11122.45 zl/m2",
       "dom_m2": "98",
-      "dzialka_m2": "175"
+      "dzialka_m2": "175",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "nieaktualne"
     },
     {
       "url": "https://www.domiporta.pl/nieruchomosci/sprzedam-dom-lajski-lesna-118m2/156960467",
@@ -2202,7 +2231,9 @@
       "cena": "1049000 zl",
       "cena_za_m2": "12953.82 zl/m2",
       "dom_m2": "80.98",
-      "dzialka_m2": "400"
+      "dzialka_m2": "400",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "nieaktualne"
     },
     {
       "url": "https://www.domiporta.pl/nieruchomosci/sprzedam-dom-jozefow-mazowieckie-legionowo-struzanska-175m2/156991456",
@@ -4395,7 +4426,9 @@
       "cena": "1049000 zl",
       "cena_za_m2": "12953.82 zl/m2",
       "dom_m2": "80.98",
-      "dzialka_m2": "400"
+      "dzialka_m2": "400",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-4-pokoje-ogrod-2-miejsca-parkingowe-ID4DEY2",
@@ -5715,7 +5748,9 @@
       "cena": "1500000 zl",
       "cena_za_m2": "6521 zl/m2",
       "dom_m2": "230",
-      "dzialka_m2": "600"
+      "dzialka_m2": "600",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesne-segmenty-przy-lesie-chotomow-ul-lesna-od-799-000-zl-ID4E5fp",
@@ -6518,7 +6553,9 @@
       "cena_za_m2": "10075.63 zl/m2",
       "dom_m2": "119",
       "dzialka_m2": "150",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-01",
+      "inactive_since": "2026-12-15",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-twoich-marzen-przy-wisle-gotowy-do-zamieszka-ID4Eddg",
@@ -7123,6 +7160,42 @@
       "cena_za_m2": "12482.26 zl",
       "dom_m2": "119.77",
       "dzialka_m2": "200"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lokal-mieszkalny-8a-105-76-m2-ogrodek-duzy-815-m2-ID4AuWX",
+      "first_seen": "2026-12-15",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1410000 zl",
+      "cena_za_m2": "13332.07 zl",
+      "dom_m2": "105.76",
+      "dzialka_m2": "815"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-z-ogrodem-i-sauna-blisko-pkp-ID4EpnZ",
+      "first_seen": "2026-12-15",
+      "adres": "ul. Franciszka Ksawerego Lubeckiego, Legionowo, legionowski, mazowieckie",
+      "cena": "1299000 zl",
+      "cena_za_m2": "10915.97 zl",
+      "dom_m2": "119",
+      "dzialka_m2": "150"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowoczesne-stodoly-200-m-od-wawy-wiata-na-2-autabez-prowizji-ID4EnRN",
+      "first_seen": "2026-12-15",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "999000 zl",
+      "cena_za_m2": "10255.62 zl",
+      "dom_m2": "97.41",
+      "dzialka_m2": "326"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wygodny-dom-w-cichej-i-zielonej-okolicy-ID4ElnS",
+      "first_seen": "2026-12-15",
+      "adres": "Mazowiecka, Rajszew, Jabłonna, legionowski, mazowieckie",
+      "cena": "1200000 zl",
+      "cena_za_m2": "10978.96 zl",
+      "dom_m2": "109.3",
+      "dzialka_m2": "1000"
     }
   ],
   "morizon": [

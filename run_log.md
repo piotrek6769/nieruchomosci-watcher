@@ -3565,3 +3565,60 @@ Nowe ogłoszenia z powiadomieniem push (5):
 5. nieruchomosci-online - ul. Bacha, Łomianki Dolne, Łomianki - 1 150 000 zł - dom 81m2 / dzialka 269m2
 
 Push notification wysłany.
+
+## 2026-12-15 08:32 CET
+
+Status per źródło:
+- otodom: ok, 37 linków własnego wyszukiwania (HTTP 200, stabilnie
+  odblokowany). Po deduplikacji: 4 nowe, wszystkie pod limitem 1 500 000 zł
+  (999 000 - 1 410 000 zł) — DODANE. Jedna (ID9P5lmS, ścieżka `/hpr/`)
+  zwróciła HTTP 410 Gone — pominięta bez liczenia do limitu (zgodnie ze
+  znanym wzorcem niskiej pewności ścieżek `/hpr/`). Jedna z dodanych
+  (ul. Lubeckiego, Legionowo, ID4EpnZ, 1 299 000 zł) to prawdopodobnie
+  ten sam fizyczny dom co nowa oferta nieruchomosci-online poniżej (ten sam
+  adres/cena) — oba wiersze zachowane zgodnie z zasadą jeden-URL-jeden-wiersz.
+- nieruchomosci-online: ok, 41 linków (głównych + widget "Domy, które mogą
+  Cię zainteresować"). Po deduplikacji: 4 nowe, 2 pod limitem — DODANE
+  (1 299 000 zł ul. Lubeckiego/Legionowo — duplikat krzyżowy z otodom
+  powyżej; 1 449 000 zł ul. Kościuszki 19A/Legionowo). Pozostałe 2 ponad
+  limitem (1 599 000 zł Kiełpin Poduchowny, 1 630 000 zł Legionowo) —
+  odrzucone.
+- olx: ok, 114 linków na stronie (8 natywnych olx.pl + mirror otodom.pl).
+  Po deduplikacji natywnych: 1 nowy, pod limitem (1 300 000 zł Warszawa
+  Białołęka/Rajgrasowa) — DODANY.
+- domiporta: ok, 36 znalezionych. Po deduplikacji: 18 nowych, **wszystkie
+  18 ponad limit** 1 500 000 zł (1 540 000 - 6 500 000 zł, w tym 760m2
+  dom+lokal usługowy w Łomiankach za 6,5mln) — odrzucone. Zgodne ze znanym
+  wzorcem niemal stałego przekraczania limitu przez tę stronę.
+- adresowo: ok, 39 znalezionych, wszystkie już znane — 0 nowych.
+- gethome: ok, 1 znaleziony, już znany — 0 nowych.
+- morizon: ok, 26 znalezionych, wszystkie już znane (bootstrap 2026-12-12)
+  — 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle, próbowano dwukrotnie).
+- oferty-net: zablokowane (jak zwykle; wciąż brak klucza "oferty-net" w
+  offers.json).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 7 (4 otodom + 2
+nieruchomosci-online + 1 olx), wszystkie genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 784 do 791 ofert, brak duplikatów URL
+zweryfikowany (791 unikalnych na 791 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 509 wpisów).
+check_inactive.py: checked 791: newly inactive 6, reactivated 1, unknown 35,
+inactive total 150.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt
+generate_index.py), pogrupowany wg daty first_seen (70 sekcji), sekcja
+2026-12-15 na górze z wyróżnieniem (7 ofert).
+
+Nowe ogłoszenia z powiadomieniem push (7):
+1. otodom - Łomianki, warszawski zachodni, mazowieckie - 1 410 000 zł - dom 105,76m2 / dzialka 815m2
+2. otodom - ul. Franciszka Ksawerego Lubeckiego, Legionowo - 1 299 000 zł - dom 119m2 / dzialka 150m2
+3. otodom - Jabłonna, legionowski, mazowieckie - 999 000 zł - dom 97,41m2 / dzialka 326m2
+4. otodom - Mazowiecka, Rajszew, Jabłonna - 1 200 000 zł - dom 109,3m2 / dzialka 1000m2
+5. nieruchomosci-online - ul. Lubeckiego, Legionowo - 1 299 000 zł - dom 119m2 / dzialka 150m2
+6. nieruchomosci-online - ul. Kościuszki 19A, Legionowo - 1 449 000 zł - dom 218m2 / dzialka 340m2
+7. olx - Warszawa, Białołęka, ul. Rajgrasowa - 1 300 000 zł - dom 122m2 / dzialka 375m2
+
+Push notification wysłany.
