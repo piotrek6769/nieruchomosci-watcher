@@ -3622,3 +3622,54 @@ Nowe ogłoszenia z powiadomieniem push (7):
 7. olx - Warszawa, Białołęka, ul. Rajgrasowa - 1 300 000 zł - dom 122m2 / dzialka 375m2
 
 Push notification wysłany.
+
+## 2026-12-16 08:04 CET
+
+Przebieg zorganizowany jako po jednym agencie badawczym na źródło (otodom+olx
+połączone w jednego agenta ze względu na silne nakładanie się ofert), każdy
+tylko pobierał i raportował strukturalnie NOWE/MARTWE/PODSUMOWANIE —
+wszystkie zapisy do offers.json wykonał koordynator sam, seryjnie, przez
+wh.py add (bez równoległych zapisów).
+
+Status per źródło:
+- otodom: ok, 74 surowe linki (35 z własnej wyszukiwarki + 39 mirror
+  otodom.pl z olx), po deduplikacji wg ID (sprawdzone też wobec klucza
+  "olx" i całego offers.json): 5 nowych, 4 DODANE pod limitem 1 500 000 zł
+  (809 000 - 1 300 000 zł), 1 martwa (ID9P5lmW, ścieżka `/hpr/`, HTTP 410 -
+  zgodnie ze znanym wzorcem niskiej pewności tych ścieżek).
+- olx: ok, 2 natywne linki olx.pl znalezione, oba już znane — 0 nowych.
+- nieruchomosci-online: ok, 41 linków (14 głównych + 27 widget "Domy, które
+  mogą Cię zainteresować"). Po deduplikacji: 3 nowe, **wszystkie 3 ponad
+  limit** (1 595 000 - 1 650 000 zł) — odrzucone.
+- domiporta: ok, 36 znalezionych. Po deduplikacji: 18 nowych, **wszystkie
+  18 ponad limit** 1 500 000 zł (1 540 000 - 6 500 000 zł, w tym 760m2
+  dom w Łomiankach za 6,5mln) — odrzucone. Zgodne ze znanym wzorcem niemal
+  stałego przekraczania limitu przez tę stronę.
+- adresowo: ok, 39 znalezionych, wszystkie już znane — 0 nowych.
+- gethome: ok, 1 znaleziony, już znany — 0 nowych.
+- morizon: ok, 25 znalezionych, wszystkie już znane — 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle, próbowano dwukrotnie).
+- oferty-net: zablokowane ("unable to fetch", jak zwykle; wciąż brak klucza
+  "oferty-net" w offers.json).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 4 (wszystkie otodom), wszystkie
+genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 791 do 795 ofert, brak duplikatów URL
+zweryfikowany (795 unikalnych na 795 łącznie).
+geocode.py: ok, dogeokodowano 1 nowy adres (cache 510 wpisów).
+check_inactive.py: checked 795: newly inactive 5, reactivated 8, unknown 35,
+inactive total 147.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt
+generate_index.py), pogrupowany wg daty first_seen (71 sekcji), sekcja
+2026-12-16 na górze z wyróżnieniem (4 oferty).
+
+Nowe ogłoszenia z powiadomieniem push (4):
+1. otodom - Łomianki, warszawski zachodni, mazowieckie - 1 290 000 zł - dom 105,76m2 / dzialka 424m2
+2. otodom - Michałów-Grabina, Nieporęt, legionowski, mazowieckie - 1 284 964 zł - dom 140,28m2 / dzialka 121,82m2
+3. otodom - ul. Armii Poznań, Łomianki, warszawski zachodni, mazowieckie - 1 300 000 zł - dom 98m2 / dzialka 325m2
+4. otodom - ul. Grudzie, Legionowo, legionowski, mazowieckie - 809 000 zł - dom 99m2 / dzialka 320m2
+
+Push notification wysłany.
