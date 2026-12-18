@@ -255,7 +255,9 @@
       "cena": "795 000 zł",
       "cena_za_m2": "6 712,83 zł/m²",
       "dom_m2": "118,43",
-      "dzialka_m2": "130"
+      "dzialka_m2": "130",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/26688760.html",
@@ -603,7 +605,9 @@
       "cena": "799000 zl",
       "cena_za_m2": "6746.60 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "130"
+      "dzialka_m2": "130",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://legionowo.nieruchomosci-online.pl/dom-wolnostojacy,z-garazem/26970273.html",
@@ -1230,7 +1234,9 @@
       "cena": "1499000 zl",
       "cena_za_m2": "8016.04 zl",
       "dom_m2": "187",
-      "dzialka_m2": "890"
+      "dzialka_m2": "890",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom-wolnostojacy,przy-lesie/26701145.html",
@@ -1403,7 +1409,9 @@
       "cena": "899000 zl",
       "cena_za_m2": "7078.74 zl/m2",
       "dom_m2": "127",
-      "dzialka_m2": "-"
+      "dzialka_m2": "-",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://legionowo.nieruchomosci-online.pl/dom,na-sprzedaz/27169571.html",
@@ -1521,6 +1529,15 @@
       "cena_za_m2": "6646.79 zl/m2",
       "dom_m2": "218",
       "dzialka_m2": "340"
+    },
+    {
+      "url": "https://jablonna.nieruchomosci-online.pl/dom-wolnostojacy,przy-lesie/27178414.html",
+      "first_seen": "2026-12-18",
+      "adres": "Jabłonna, legionowski, mazowieckie",
+      "cena": "1265000",
+      "cena_za_m2": "11170.96",
+      "dom_m2": "113.24",
+      "dzialka_m2": "321"
     }
   ],
   "olx": [
@@ -2140,9 +2157,7 @@
       "cena": "1090000 zl",
       "cena_za_m2": "11122.45 zl/m2",
       "dom_m2": "98",
-      "dzialka_m2": "175",
-      "inactive_since": "2026-12-15",
-      "inactive_reason": "nieaktualne"
+      "dzialka_m2": "175"
     },
     {
       "url": "https://www.domiporta.pl/nieruchomosci/sprzedam-dom-lajski-lesna-118m2/156960467",
@@ -4308,7 +4323,9 @@
       "cena": "1150000 zl",
       "cena_za_m2": "10601.03 zl/m2",
       "dom_m2": "108.48",
-      "dzialka_m2": "565.1"
+      "dzialka_m2": "565.1",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/osiedle-grunwaldzka-1-bezposrednio-ostatni-segment-ID4C4Xt",
@@ -4449,7 +4466,9 @@
       "cena": "899000 zl",
       "cena_za_m2": "10158.19 zl/m2",
       "dom_m2": "88.5",
-      "dzialka_m2": "400"
+      "dzialka_m2": "400",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/limitowana-oferta-ostatni-dostepny-lokal-z-ogrodkiem-ok-251m2-ID4CN9X",
@@ -5106,7 +5125,9 @@
       "cena": "1149000 zl",
       "cena_za_m2": "9472.38 zl/m2",
       "dom_m2": "121.3",
-      "dzialka_m2": "80"
+      "dzialka_m2": "80",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/5-pokoi-z-garazem-i-ogrodkiem-w-cichej-i-spokojnej-okolicy-pod-lasem-ID4DFC0",
@@ -5182,7 +5203,9 @@
       "cena": "899000 zl",
       "cena_za_m2": "7626.40 zl/m2",
       "dom_m2": "117.88",
-      "dzialka_m2": "504"
+      "dzialka_m2": "504",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dzialka-1000m-przy-zagajniku-200m-do-jeziora-kielpinskiego-ID4DKWB",
@@ -5218,7 +5241,9 @@
       "cena": "930000 zl",
       "cena_za_m2": "11923.08 zl/m2",
       "dom_m2": "78",
-      "dzialka_m2": "60"
+      "dzialka_m2": "60",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/kielpin-nowoczesny-dom-wolnostojacy-4-pokoje-ID4DRWc",
@@ -5258,7 +5283,9 @@
       "cena": "1320000 zl",
       "cena_za_m2": "8561.98 zl/m2",
       "dom_m2": "154.17",
-      "dzialka_m2": "500"
+      "dzialka_m2": "500",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-pod-warszawa-5-pokoi-garaz-ogrod-jozefow-ii-ID4DJLn",
@@ -5340,9 +5367,7 @@
       "cena": "1479000 zl",
       "cena_za_m2": "11756.76 zl/m2",
       "dom_m2": "125.8",
-      "dzialka_m2": "160",
-      "inactive_since": "2026-12-16",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "160"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/przestronny-wolnostojacy-dom-wsrod-zieleni-duza-dzialka-ID4DRDi",
@@ -5380,7 +5405,9 @@
       "cena": "899000 zl",
       "cena_za_m2": "7032.23 zl/m2",
       "dom_m2": "127.84",
-      "dzialka_m2": "450"
+      "dzialka_m2": "450",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wille-szymanowskiego-domy-premium-blisko-lasu-ID4CRCY",
@@ -5407,7 +5434,9 @@
       "cena": "1490000 zl",
       "cena_za_m2": "8679.44 zl/m2",
       "dom_m2": "171.67",
-      "dzialka_m2": "1226"
+      "dzialka_m2": "1226",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/z-2025-r-wykonczony-energooszczedny-dom-tuz-przy-warszawie-ID4DDyg",
@@ -5915,9 +5944,7 @@
       "cena": "1499000 zl",
       "cena_za_m2": "7868,77 zl/m2",
       "dom_m2": "190.5",
-      "dzialka_m2": "650",
-      "inactive_since": "2026-11-28",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "650"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/sprzedam-dom-skrzeszew-ul-familijna-ID4BMPh",
@@ -5971,7 +5998,9 @@
       "cena": "1379000 zl",
       "cena_za_m2": "7747.19 zl",
       "dom_m2": "178",
-      "dzialka_m2": "749"
+      "dzialka_m2": "749",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-w-super-lokalizacji-ID4E65Y",
@@ -6097,7 +6126,9 @@
       "cena": "1249000 zl",
       "cena_za_m2": "11151.79 zl",
       "dom_m2": "112",
-      "dzialka_m2": "332"
+      "dzialka_m2": "332",
+      "inactive_since": "2026-12-18",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-centrum-lomianek-ID4DRXb",
@@ -6657,9 +6688,7 @@
       "cena": "1275000 zl",
       "cena_za_m2": "10200 zl/m2",
       "dom_m2": "125",
-      "dzialka_m2": "170",
-      "inactive_since": "2026-12-16",
-      "inactive_reason": "HTTP 404"
+      "dzialka_m2": "170"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/bezczynszowe-5-pokoi-oddane-pkp-900-metrow-ID4EgtD",
@@ -7226,6 +7255,60 @@
       "cena_za_m2": "8171.72 zl/m2",
       "dom_m2": "99",
       "dzialka_m2": "320"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-5m-dwa-poziomy-duzy-ogrod-garaz-tylko-u-nas-ID4EnwQ",
+      "first_seen": "2026-12-18",
+      "adres": "ul. Granitowa, Trzciany, Jabłonna, legionowski, mazowieckie",
+      "cena": "970000",
+      "cena_za_m2": "5843.37 zl/m2",
+      "dom_m2": "166",
+      "dzialka_m2": "450"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lok-14a-130-64-m2-ogrod-344-m2-promocja-swiateczna-ID4Aw1b",
+      "first_seen": "2026-12-18",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1260000",
+      "cena_za_m2": "9644.83 zl/m2",
+      "dom_m2": "130.64",
+      "dzialka_m2": "344"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lok-14b-130-64-m2-ogrodek-414-m2-promocja-swiateczna-ID4Aw0W",
+      "first_seen": "2026-12-18",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1270000",
+      "cena_za_m2": "9721.37 zl/m2",
+      "dom_m2": "130.64",
+      "dzialka_m2": "414"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-lomianki-lok-15b-130-64-m2-ogrodek-352-m2-promocja-swiateczna-ID4Aw1x",
+      "first_seen": "2026-12-18",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1250000",
+      "cena_za_m2": "9568.28 zl/m2",
+      "dom_m2": "130.64",
+      "dzialka_m2": "352"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/segment-narozny-ogrodek-2-miejsca-parkingowe-super-lokalizacja-ID4BoTD",
+      "first_seen": "2026-12-18",
+      "adres": "ul. Marii Curie-Skłodowskiej, Nowy Dwór Mazowiecki, powiat nowodworski, mazowieckie",
+      "cena": "759000",
+      "cena_za_m2": "7723.62 zl/m2",
+      "dom_m2": "98.27",
+      "dzialka_m2": "88"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/wyjatkowe-domy-na-sprzedaz-warszawa-ul-mochtynska-bialoleka-ID4BdHW",
+      "first_seen": "2026-12-18",
+      "adres": "ul. Mochtyńska, Kobiałka, Białołęka, Warszawa, mazowieckie",
+      "cena": "1490000",
+      "cena_za_m2": "8679.44 zl/m2",
+      "dom_m2": "171.67",
+      "dzialka_m2": "1226"
     }
   ],
   "morizon": [

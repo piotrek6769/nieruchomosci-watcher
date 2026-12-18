@@ -1,5 +1,56 @@
 # Run log
 
+## 2026-12-18 10:49 CET
+
+Orchestracja: jeden świeży agent ogólnego przeznaczenia na źródło (otodom+olx
+połączone w jednego agenta ze względu na duże nakładanie się wyników), tryb
+tylko-badawczy — agenci zgłaszali ustrukturyzowane linie NEW/DEAD/SUMMARY,
+a koordynator sam wykonywał wszystkie `wh.py add`.
+
+- otodom + olx: ok. otodom 36 linków, olx 42 linków, 8 nowych po globalnym
+  oddedupowaniu (wliczając usunięcie fałszywych "nowych" po tym samym ID z
+  innym sluggiem), 2 martwe (HTTP 410, ścieżka `/hpr/`, jak zwykle). 6 nowych
+  dodanych pod kluczem "otodom", wszystkie pod limitem.
+- nieruchomosci-online: ok. 41 linków (główne + widget "polecane"), 5
+  nowych — 1 pod limitem (Jabłonna, 1 265 000 zł), 4 ponad limit
+  (1 549 000–1 649 000 zł).
+- domiporta: ok. 36 linków, 18 nowych, **wszystkie 18 ponad limit**
+  (1 540 000–6 500 000 zł) — zgodnie ze znanym wzorcem niemal stałego
+  przekraczania limitu przez tę stronę.
+- adresowo: ok, 39 znalezionych, wszystkie już znane (w tym 1 odfiltrowany
+  wariant sluggu tego samego ogłoszenia) — 0 nowych.
+- gethome: ok, 1 znaleziony, już znany — 0 nowych.
+- morizon: ok, 24 znalezionych, wszystkie już znane — 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle, próbowano dwukrotnie).
+- oferty-net: zablokowane ("unable to fetch", jak zwykle; wciąż brak klucza
+  "oferty-net" w offers.json).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 4, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 7 (6 otodom + 1
+nieruchomosci-online), wszystkie genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 795 do 802 ofert, brak duplikatów URL
+zweryfikowany (802 unikalnych na 802 łącznie).
+geocode.py: ok, dogeokodowano 2 nowe adresy (cache 512 wpisów).
+check_inactive.py: checked 802: newly inactive 14, reactivated 4, unknown 35,
+inactive total 157.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez skrypt
+generate_index.py), pogrupowany wg daty first_seen (72 sekcje), sekcja
+2026-12-18 na górze z wyróżnieniem (7 ofert).
+
+Nowe ogłoszenia z powiadomieniem push (7):
+1. otodom - ul. Granitowa, Trzciany, Jabłonna, legionowski, mazowieckie - 970 000 zł - dom 166m2 / dzialka 450m2
+2. otodom - Łomianki, lok. 14a - 1 260 000 zł - dom 130,64m2 / dzialka 344m2
+3. otodom - Łomianki, lok. 14b - 1 270 000 zł - dom 130,64m2 / dzialka 414m2
+4. otodom - Łomianki, lok. 15b - 1 250 000 zł - dom 130,64m2 / dzialka 352m2
+5. otodom - ul. Marii Curie-Skłodowskiej, Nowy Dwór Mazowiecki - 759 000 zł - dom 98,27m2 / dzialka 88m2
+6. otodom - ul. Mochtyńska, Kobiałka, Białołęka, Warszawa - 1 490 000 zł - dom 171,67m2 / dzialka 1226m2
+7. nieruchomosci-online - Jabłonna, legionowski, mazowieckie - 1 265 000 zł - dom 113,24m2 / dzialka 321m2
+
+Push notification wysłany (desktop, mobile pominięty — Remote Control
+nieaktywne, zgodnie z oczekiwaniami).
+
 ## 2026-08-09 06:15 UTC
 
 Wynik: BŁĄD KRYTYCZNY — brak dostępu do sieci zewnętrznej w tym środowisku.
