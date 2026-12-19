@@ -3724,3 +3724,52 @@ Nowe ogłoszenia z powiadomieniem push (4):
 4. otodom - ul. Grudzie, Legionowo, legionowski, mazowieckie - 809 000 zł - dom 99m2 / dzialka 320m2
 
 Push notification wysłany.
+
+## 2026-12-19 08:04 CET
+
+- otodom: ok, 36 znalezionych (strona 1 z 437), 6 nowych; 5 dodanych, 1 błąd
+  (HTTP 410 Gone - oferta usunięta w trakcie sprawdzania:
+  .../hpr/pl/oferta/dom-3-pokoje-87-m2-winda-ID9P5ln4).
+- nieruchomosci-online: ok, 14 znalezionych, wszystkie już znane — 0 nowych.
+- olx: ok, 42 znalezionych (głównie przekierowania do otodom), 2 nowe, oba
+  dodane.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane — 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 165), 18 nowych adresów. Z tego
+  10 odrzucono z powodu limitu budżetu (>1 500 000 zł: np. dom w Łomiankach
+  za 6 500 000 zł, Chotomów za 2 650 000 zł) i 8 nie udało się pobrać (HTTP
+  500 ze strony domiporta.pl, błąd trwały w trakcie próby) — 0 dodanych.
+  Zgodne ze znanym wzorcem przekraczania limitu przez tę stronę.
+- adresowo: ok, 39 znalezionych, 1 nowy, dodany (Izabelin-Dziekanówek, gm.
+  Czosnów, powiat nowodworski — szeroki promień wyszukiwania adresowo).
+- gethome: ok, 1 znaleziony, już znany — 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle).
+- oferty-net: zablokowane ("unable to fetch", jak zwykle; wciąż brak klucza
+  "oferty-net" w offers.json — pierwszy bootstrap wciąż się nie udał).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 10.
+Liczba ofert nie pobranych z powodu błędu serwera (HTTP 500/410), per źródło:
+otodom: 1, domiporta: 8.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 8 (5 otodom, 2 olx, 1
+adresowo), wszystkie genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 802 do 810 ofert, brak duplikatów URL
+zweryfikowany (810 unikalnych na 810 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 515 wpisów).
+check_inactive.py: checked 810: newly inactive 7, reactivated 1, unknown 56,
+inactive total 163.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (73 sekcje), sekcja 2026-12-19 na górze z wyróżnieniem (8
+ofert).
+
+Nowe ogłoszenia z powiadomieniem push (8):
+1. otodom - ul. Grudzie, Legionowo, legionowski, mazowieckie - 889000 zl - dom 112.4m2 / dzialka 350m2
+2. otodom - Białołęka Dworska, Białołęka, Warszawa, mazowieckie - 1199000 zl - dom 124m2 / dzialka 121m2
+3. otodom - Jabłonna, Jabłonna, legionowski, mazowieckie - 850000 zl - dom 87.26m2 / dzialka 100m2
+4. otodom - Legionowo, legionowski, mazowieckie - 835000 zl - dom 118.43m2 / dzialka 160m2
+5. otodom - Legionowo, legionowski, mazowieckie - 835000 zl - dom 118.43m2 / dzialka 160m2
+6. olx - Jabłonna, ul. Piaskowa - 1149000 zl - dom 144m2 / dzialka 961m2
+7. olx - Łomianki, warszawski zachodni, mazowieckie - 915000 zl - dom 88.05m2 / dzialka 313m2
+8. adresowo - ul. Kolejowa, Izabelin-Dziekanówek, gmina Czosnów, powiat nowodworski - 1190000 zl - dom 93.4m2 / dzialka 428m2
+
+Push notification wysłany.
