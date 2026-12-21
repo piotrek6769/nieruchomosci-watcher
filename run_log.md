@@ -3773,3 +3773,47 @@ Nowe ogłoszenia z powiadomieniem push (8):
 8. adresowo - ul. Kolejowa, Izabelin-Dziekanówek, gmina Czosnów, powiat nowodworski - 1190000 zl - dom 93.4m2 / dzialka 428m2
 
 Push notification wysłany.
+## 2026-12-21 11:38 CET
+
+- otodom: ok, 37 znalezionych (strona 1 z 434), połączone z 38 przekierowaniami
+  z olx (globalna deduplikacja po ID), 3 nowe po deduplikacji; 2 dodane pod
+  limitem (Kolejowa 124, Legionowo - 865000 zl; Łomianki - 1040250 zl), 1 błąd
+  (HTTP 410 Gone - znana martwa rodzina linków /hpr/pl/oferta/...ID9P5ln*:
+  .../hpr/pl/oferta/dom-3-pokoje-97-m2-garaz-ID9P5lna).
+- nieruchomosci-online: ok, 41 znalezionych (14 główne + 27 "polecane"), 2
+  nowe, oba odrzucone z powodu limitu budżetu (1 550 000 zl i 1 595 000 zl) -
+  0 dodanych.
+- olx: ok, 39 znalezionych (38 przekierowań do otodom, już ujętych w puli
+  otodom; 1 natywny link olx.pl - już znany), 0 nowych.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 165), 18 nowych adresów,
+  wszystkie 18 odrzucone z powodu limitu budżetu (1 540 000 - 6 500 000 zl,
+  m.in. dom + lokal usługowy w Łomiankach za 6 500 000 zl) - 0 dodanych.
+  Zgodne ze znanym wzorcem niemal permanentnego przekraczania limitu przez tę
+  stronę.
+- adresowo: ok, 39 znalezionych, wszystkie już znane - 0 nowych.
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (jak zwykle, trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net"; wciąż brak klucza "oferty-net" w offers.json - pierwszy
+  bootstrap wciąż się nie udał).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 2, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 2 (oba otodom), genuinie nowe i
+powiadomione push.
+offers.json: rozbudowany z 810 do 812 ofert, brak duplikatów URL
+zweryfikowany (812 unikalnych na 812 łącznie).
+geocode.py: ok, dogeokodowano 1 nowy adres (cache 516 wpisów).
+check_inactive.py: checked 812: newly inactive 13, reactivated 3, unknown 36,
+inactive total 173.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (74 sekcje), sekcja 2026-12-21 na górze z wyróżnieniem (2
+oferty).
+
+Nowe ogłoszenia z powiadomieniem push (2):
+1. otodom - Kolejowa 124, Legionowo, legionowski, mazowieckie - 865000 zl - dom 105m2 / dzialka 25m2
+2. otodom - Łomianki, warszawski zachodni, mazowieckie - 1040250 zl - dom 117m2 / dzialka 220m2
+
+Push notification wysłany.

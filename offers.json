@@ -4106,7 +4106,9 @@
       "cena": "920000 zl",
       "cena_za_m2": "7768.30 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "470"
+      "dzialka_m2": "470",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/domy-z-garazem-kaluszyn-ul-lipowa-bez-posrednika-ID4B755",
@@ -4144,7 +4146,9 @@
       "cena": "920000 zl",
       "cena_za_m2": "7768.30 zl/m2",
       "dom_m2": "118.43",
-      "dzialka_m2": "350"
+      "dzialka_m2": "350",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/sloneczna-strefa-bis-ostatnie-lokale-z-terminem-oddania-na-06-2027-ID4D3BV",
@@ -4486,9 +4490,7 @@
       "cena": "1150000 zl",
       "cena_za_m2": "8214.29 zl/m2",
       "dom_m2": "140",
-      "dzialka_m2": "380",
-      "inactive_since": "2026-12-19",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "380"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/brzegowa-park-etap-2-lomianki-dolne-ul-armii-poznan-129-ID4CF3E",
@@ -4508,7 +4510,9 @@
       "cena": "920000 zl",
       "cena_za_m2": "7768.30 zl",
       "dom_m2": "118.43",
-      "dzialka_m2": "470"
+      "dzialka_m2": "470",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/solidnie-wykonany-dom-170-m-dzialka-620-m-ID4DO7b",
@@ -4535,7 +4539,9 @@
       "cena": "1100000 zl",
       "cena_za_m2": "9337.86 zl",
       "dom_m2": "117.8",
-      "dzialka_m2": "1200"
+      "dzialka_m2": "1200",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wolnostojacy-dom-w-bialolece-dom-156m3-bezposrednio-ID4CKu5",
@@ -4998,7 +5004,9 @@
       "cena": "1070000 zl",
       "cena_za_m2": "6976,59 zl/m2",
       "dom_m2": "153.37",
-      "dzialka_m2": "682"
+      "dzialka_m2": "682",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-wolnostojacy-dwulokalowy-133-86m2-ID4y3Hs",
@@ -5040,7 +5048,9 @@
       "cena": "865000 zl",
       "cena_za_m2": "8238,10 zl/m2",
       "dom_m2": "105",
-      "dzialka_m2": "25"
+      "dzialka_m2": "25",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/podmiejska-willa-pompa-ciepla-ID4B25i",
@@ -5314,9 +5324,7 @@
       "cena": "1320000 zl",
       "cena_za_m2": "8561.98 zl/m2",
       "dom_m2": "154.17",
-      "dzialka_m2": "500",
-      "inactive_since": "2026-12-18",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "500"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-pod-warszawa-5-pokoi-garaz-ogrod-jozefow-ii-ID4DJLn",
@@ -5325,7 +5333,9 @@
       "cena": "1479000 zl",
       "cena_za_m2": "10453.77 zl/m2",
       "dom_m2": "141.48",
-      "dzialka_m2": "546"
+      "dzialka_m2": "546",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowy-dom-gotowy-do-wprowadzeniaswietna-lokalizacj-ID4Dlzq",
@@ -5505,7 +5515,9 @@
       "cena": "860000 zl",
       "cena_za_m2": "6880 zl/m2",
       "dom_m2": "125",
-      "dzialka_m2": "600"
+      "dzialka_m2": "600",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesne-segmenty-140m-piec-w-cenie-ID4E3fK",
@@ -5514,7 +5526,9 @@
       "cena": "890000 zl",
       "cena_za_m2": "6328.66 zl/m2",
       "dom_m2": "140.63",
-      "dzialka_m2": "100"
+      "dzialka_m2": "100",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-parterowy-129-m-dzialka-800-m-piec-w-cenie-ID4E3dL",
@@ -5523,7 +5537,9 @@
       "cena": "965000 zl",
       "cena_za_m2": "7480.62 zl/m2",
       "dom_m2": "129",
-      "dzialka_m2": "800"
+      "dzialka_m2": "800",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/4-pokojowy-dom-81m2-ogrodek-bezposrednio-ID4DjbT",
@@ -5722,7 +5738,9 @@
       "cena_za_m2": "7040.82 zl/m2",
       "dom_m2": "98",
       "dzialka_m2": "550",
-      "first_seen": "2026-11-20"
+      "first_seen": "2026-11-20",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowy-dwor-mazowiecki-dom-201-m-budynek-35-m-ID4E421",
@@ -5802,9 +5820,7 @@
       "cena": "1500000 zl",
       "cena_za_m2": "6521 zl/m2",
       "dom_m2": "230",
-      "dzialka_m2": "600",
-      "inactive_since": "2026-12-15",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "600"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesne-segmenty-przy-lesie-chotomow-ul-lesna-od-799-000-zl-ID4E5fp",
@@ -5876,7 +5892,9 @@
       "cena": "1100000 zl",
       "cena_za_m2": "12085.26 zl/m2",
       "dom_m2": "91.02",
-      "dzialka_m2": "50"
+      "dzialka_m2": "50",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/trzciany-przyjazne-osiedle-ID4Dbg7",
@@ -6898,7 +6916,9 @@
       "cena": "760000 zl",
       "cena_za_m2": "5588.24 zl/m2",
       "dom_m2": "136",
-      "dzialka_m2": "502"
+      "dzialka_m2": "502",
+      "inactive_since": "2026-12-21",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/ostatni-segment-dom-136m2-z-dzialka-616m2-garaz-klima-kominek-ID4EjMP",
@@ -7393,6 +7413,24 @@
       "cena_za_m2": "7050.58 zl",
       "dom_m2": "118.43",
       "dzialka_m2": "160"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-105-m-legionowo-ID4EtbA",
+      "first_seen": "2026-12-21",
+      "adres": "Kolejowa 124, Legionowo, legionowski, mazowieckie",
+      "cena": "865000 zl",
+      "cena_za_m2": "8238.10 zl/m2",
+      "dom_m2": "105 m2",
+      "dzialka_m2": "25 m2"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/promocja-tylko-do-konca-grudnia-2026r-bezposrednio-zapraszam-ID4bpZ8",
+      "first_seen": "2026-12-21",
+      "adres": "Łomianki, warszawski zachodni, mazowieckie",
+      "cena": "1040250 zl",
+      "cena_za_m2": "8891.03 zl/m2",
+      "dom_m2": "117 m2",
+      "dzialka_m2": "220 m2"
     }
   ],
   "morizon": [
