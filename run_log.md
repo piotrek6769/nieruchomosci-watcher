@@ -3817,3 +3817,50 @@ Nowe ogłoszenia z powiadomieniem push (2):
 2. otodom - Łomianki, warszawski zachodni, mazowieckie - 1040250 zl - dom 117m2 / dzialka 220m2
 
 Push notification wysłany.
+## 2026-12-22 08:36 CET
+
+- otodom: ok, 36 znalezionych (strona 1 z 431), 3 nowe, wszystkie 3 dodane
+  pod limitem (Wieliszew/Topolina - 1 100 000 zl; Józefów/Strużańska -
+  1 350 000 zl; Łomianki Dolne/Łużycka - 1 290 000 zl).
+- nieruchomosci-online: ok, 41 znalezionych (14 główne + 27 "polecane"), 2
+  nowe; 1 dodany pod limitem (Łomianki Dolne/Łużycka - 1 290 000 zl, ten sam
+  dom co na otodom/adresowo pod innym URL), 1 odrzucony z powodu limitu
+  budżetu (Legionowo/Grudzie - 1 550 000 zl).
+- olx: ok, 40 znalezionych (39 przekierowań do otodom, już ujętych w puli
+  otodom; 1 natywny link olx.pl - już znany), 0 nowych.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 167), 18 nowych adresów,
+  wszystkie 18 odrzucone z powodu limitu budżetu (1 540 000 - 6 500 000 zl) -
+  0 dodanych. Zgodne ze znanym wzorcem niemal permanentnego przekraczania
+  limitu przez tę stronę.
+- adresowo: ok, 39 znalezionych, 1 nowy, dodany pod limitem (Łomianki
+  Dolne/Łużycka - 1 290 000 zl, ten sam dom co na otodom/n-online pod innym
+  URL).
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (jak zwykle, trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net"; wciąż brak klucza "oferty-net" w offers.json - pierwszy
+  bootstrap wciąż się nie udał).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 1, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 5 (3 otodom, 1
+nieruchomosci-online, 1 adresowo), genuinie nowe i powiadomione push.
+offers.json: rozbudowany z 812 do 817 ofert, brak duplikatów URL
+zweryfikowany (817 unikalnych na 817 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 519 wpisów).
+check_inactive.py: checked 817: newly inactive 4, reactivated 0, unknown 36,
+inactive total 177.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (75 sekcji), sekcja 2026-12-22 na górze z wyróżnieniem (5
+ofert).
+
+Nowe ogłoszenia z powiadomieniem push (5):
+1. otodom - Topolina, Wieliszew, legionowski, mazowieckie - 1100000 zl - dom 100m2 / dzialka 1532m2
+2. otodom - ul. Strużańska, Józefów, Nieporęt, legionowski, mazowieckie - 1350000 zl - dom 175m2 / dzialka 171m2
+3. otodom - Łużycka, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie - 1290000 zl - dom 120.96m2 / dzialka 558m2
+4. nieruchomosci-online - ul. Łużycka, Łomianki Dolne, Łomianki, warszawski zachodni, mazowieckie - 1290000 zl - dom 120.96m2 / dzialka 558m2
+5. adresowo - ul. Łużycka, Łomianki Dolne, gmina Łomianki, powiat warszawski zachodni - 1290000 zl - dom 90m2 / dzialka 558m2
+
+Push notification wysłany.
