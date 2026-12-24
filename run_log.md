@@ -1,5 +1,47 @@
 # Run log
 
+## 2026-12-24 11:20 CET
+
+Orchestracja: koordynator sam pobierał strony wyszukiwania przez agenty
+web-fetch (po jednym na źródło), następnie pobierał strony szczegółów
+nowych ogłoszeń w paczkach po 5-6 URL na agenta, a wszystkie zapisy do
+offers.json wykonywał sam przez `wh.py add`.
+
+- otodom + olx: ok. otodom 36 linków własnych (33 zweryfikowane + 3 z
+  podsumowania modelu), olx 41 linków (40 lustrzanych otodom.pl + 1
+  olx.pl natywny, już znany), po globalnym oddedupowaniu wg ID 10 nowych
+  kandydatów, 1 martwy (`/hpr/` ścieżka, HTTP 410, jak zwykle), 9 nowych
+  dodanych pod kluczem "otodom", wszystkie pod limitem (833k-1,49M zł).
+- nieruchomosci-online: ok. 41 linków (14 główne + 27 "polecane"), 3
+  nowe — 2 pod limitem (Legionowo, 1 249 000 zł i 1 059 000 zł), 1 ponad
+  limit (Legionowo ul. Mireckiego, 1 550 000 zł).
+- domiporta: ok. 36 linków, 18 nowych, **wszystkie 18 ponad limit**
+  (1 540 000-6 500 000 zł, w tym 760m² dom+lokal usługowy w Łomiankach za
+  6,5M) — zgodnie ze znanym wzorcem niemal stałego przekraczania limitu
+  przez tę stronę.
+- adresowo: ok, 39 znalezionych, 5 nowych, wszystkie pod limitem
+  (Chotomów 1,199M, Legionowo 950k/899k/899,9k, Nieporęt 1,35M).
+- gethome: ok, 1 znaleziony, już znany — 0 nowych.
+- morizon: ok, 24 znalezionych, wszystkie już znane — 0 nowych.
+- rynekpierwotny: zablokowane — HTTP 403 (jak zwykle).
+- oferty-net: zablokowane ("unable to fetch", jak zwykle; wciąż brak
+  klucza "oferty-net" w offers.json).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per
+źródło: nieruchomosci-online: 1, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 16 (9 otodom + 2
+nieruchomosci-online + 5 adresowo), wszystkie genuinie nowe i
+powiadomione push.
+offers.json: rozbudowany z 817 do 833 ofert, brak duplikatów URL
+zweryfikowany (833 unikalnych na 833 łącznie).
+geocode.py: ok, dogeokodowano 11 nowych adresów (cache 530 wpisów).
+check_inactive.py: checked 833: newly inactive 13, reactivated 0,
+unknown 36, inactive total 190.
+index.html: zregenerowany w pełni z aktualnego offers.json (przez
+generate_index.py), pogrupowany wg daty first_seen (76 sekcji), sekcja
+2026-12-24 na górze z wyróżnieniem (17 ofert).
+
 ## 2026-12-18 10:49 CET
 
 Orchestracja: jeden świeży agent ogólnego przeznaczenia na źródło (otodom+olx
