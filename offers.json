@@ -5545,9 +5545,7 @@
       "cena": "899000 zl",
       "cena_za_m2": "7032.23 zl/m2",
       "dom_m2": "127.84",
-      "dzialka_m2": "450",
-      "inactive_since": "2026-12-18",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "450"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wille-szymanowskiego-domy-premium-blisko-lasu-ID4CRCY",
@@ -6350,7 +6348,9 @@
       "cena": "999999 zl",
       "cena_za_m2": "7448.23 zl/m2",
       "dom_m2": "134.26",
-      "dzialka_m2": "170"
+      "dzialka_m2": "170",
+      "inactive_since": "2026-12-25",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-153-m-4-sypialnie-ogrod-garaz-zielona-ID4DFYs",
@@ -7654,6 +7654,15 @@
       "cena_za_m2": "8679.44 zl/m2",
       "dom_m2": "171.67",
       "dzialka_m2": "1226"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-blisko-stacji-pkp-janowek-drugi-ID4EnGj",
+      "first_seen": "2026-12-25",
+      "adres": "Góra, Wieliszew, legionowski, mazowieckie",
+      "cena": "1180000 zl",
+      "cena_za_m2": "7712,42 zl",
+      "dom_m2": "153",
+      "dzialka_m2": "657"
     }
   ],
   "morizon": [

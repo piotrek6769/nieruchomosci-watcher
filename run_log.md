@@ -3906,3 +3906,47 @@ Nowe ogłoszenia z powiadomieniem push (5):
 5. adresowo - ul. Łużycka, Łomianki Dolne, gmina Łomianki, powiat warszawski zachodni - 1290000 zl - dom 90m2 / dzialka 558m2
 
 Push notification wysłany.
+
+## 2026-12-25 11:52 CET
+
+- otodom: ok, 36 znalezionych (strona 1 z 427), 5 kandydatów nie w liście
+  otodom, ale 4 z nich to w rzeczywistości te same ogłoszenia co już znane
+  (otodom zmienił slug w URL, ID na końcu bez zmian: ID4DRnp, ID4EwpH,
+  ID4DRDi, ID4EgDQ) - pominięte jako duplikaty. 1 faktycznie nowy (Wieliszew,
+  Góra - 1 180 000 zl), dodany pod limitem.
+- nieruchomosci-online: ok, 14 znalezionych (+ 27 "polecane", pominięte),
+  wszystkie już znane - 0 nowych.
+- olx: ok, 41 znalezionych (40 przekierowań do otodom, 1 natywny link
+  olx.pl - już znany). Z 40 przekierowań do otodom 1 nowy URL otodom
+  (ID4EgDQ), ale okazał się duplikatem istniejącego ogłoszenia pod innym
+  slugiem (patrz wyżej) - 0 faktycznie nowych.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 170), 18 nowych adresów,
+  wszystkie 18 odrzucone z powodu limitu budżetu (1 540 000 - 6 500 000 zl) -
+  0 dodanych.
+- adresowo: ok, 39 znalezionych (strona 1 z 133), wszystkie już znane - 0
+  nowych.
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (jak zwykle, trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net"; wciąż brak klucza "oferty-net" w offers.json - pierwszy
+  bootstrap wciąż się nie udał).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 1 (otodom), genuinie nowe i
+powiadomione push.
+offers.json: rozbudowany z 833 do 834 ofert, brak duplikatów URL
+zweryfikowany (834 unikalnych na 834 łącznie).
+geocode.py: ok, dogeokodowano 1 nowy adres (cache 531 wpisów).
+check_inactive.py: checked 834: newly inactive 1, reactivated 1, unknown 36,
+inactive total 190.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (77 sekcji), sekcja 2026-12-25 na górze z wyróżnieniem (1
+oferta).
+
+Nowe ogłoszenia z powiadomieniem push (1):
+1. otodom - Góra, Wieliszew, legionowski, mazowieckie - 1180000 zl - dom 153m2 / dzialka 657m2
+
+Push notification wysłany.
