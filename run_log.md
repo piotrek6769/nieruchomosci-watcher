@@ -3950,3 +3950,46 @@ Nowe ogłoszenia z powiadomieniem push (1):
 1. otodom - Góra, Wieliszew, legionowski, mazowieckie - 1180000 zl - dom 153m2 / dzialka 657m2
 
 Push notification wysłany.
+
+## 2026-12-27 19:04 CET
+
+- otodom: ok, 37 znalezionych (strona 1), 4 nowych adresów, 3 dodane (1
+  odrzucony - HTTP 410 Gone, oferta usunięta zanim zdążono pobrać szczegóły,
+  pominięty bez dodawania).
+- nieruchomosci-online: ok, 14 znalezionych (strona 1 z 3), wszystkie już
+  znane - 0 nowych.
+- olx: ok, 41 znalezionych (głównie oferty syndykowane z otodom.pl), 2
+  nowych adresów, z czego 1 pokrywał się z nowym adresem znalezionym też
+  przez otodom (przypisany do otodom) - 1 dodany pod olx.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 170), 18 nowych adresów,
+  wszystkie 18 odrzucone z powodu limitu budżetu (1 540 000 - 6 500 000 zl) -
+  0 dodanych.
+- adresowo: ok, 39 znalezionych, wszystkie już znane - 0 nowych.
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (jak zwykle, trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net"; wciąż brak klucza "oferty-net" w offers.json - pierwszy
+  bootstrap wciąż się nie udał).
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 4 (3 otodom, 1 olx), genuinie
+nowe i powiadomione push.
+offers.json: rozbudowany z 834 do 838 ofert, brak duplikatów URL
+zweryfikowany (838 unikalnych na 838 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 534 wpisy).
+check_inactive.py: checked 838: newly inactive 0, reactivated 0, inactive
+total 190.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (78 sekcji), sekcja 2026-12-27 na górze z wyróżnieniem (4
+oferty).
+
+Nowe ogłoszenia z powiadomieniem push (4):
+1. otodom - Kielpin Poduchowny, Lomianki, mazowieckie - 1499000 zl - dom 145m2 / dzialka 411m2
+2. otodom - Lomianki, mazowieckie - 799000 zl - dom 84m2 / dzialka 480m2
+3. otodom - Lomianki, mazowieckie - 900000 zl - dom 100m2 / dzialka 300m2
+4. olx - ul. Debowa 4, Choszczowka, Bialoleka, Warszawa, mazowieckie - 1275000 zl - dom 85.27m2 / dzialka 170m2
+
+Push notification wysłany.
