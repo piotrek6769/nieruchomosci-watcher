@@ -3993,3 +3993,50 @@ Nowe ogłoszenia z powiadomieniem push (4):
 4. olx - ul. Debowa 4, Choszczowka, Bialoleka, Warszawa, mazowieckie - 1275000 zl - dom 85.27m2 / dzialka 170m2
 
 Push notification wysłany.
+
+## 2026-12-28 09:47 CET
+
+- otodom: ok, 34 znalezionych (strona 1 z 415), 7 nowych adresów, 1
+  odrzucony - HTTP 410 Gone (oferta usunięta zanim zdążono pobrać
+  szczegóły, pominięty bez dodawania) - 6 dodanych.
+- nieruchomosci-online: ok, 14 znalezionych (strona 1), wszystkie już
+  znane - 0 nowych.
+- olx: ok, 41 znalezionych (głównie oferty syndykowane z otodom.pl/olx.pl),
+  wszystkie już znane - 0 nowych.
+- morizon: ok, 24 znalezionych (strona 1), wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (strona 1 z 170), 18 nowych adresów,
+  wszystkie 18 odrzucone z powodu limitu budżetu (1 540 000 - 6 500 000 zl)
+  - 0 dodanych.
+- adresowo: ok, 39 znalezionych (strona 1 z 133), wszystkie już znane - 0
+  nowych.
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (jak zwykle, trwała blokada).
+- oferty-net (nowe źródło w sources.json): zablokowane ("Claude Code is
+  unable to fetch from www.oferty.net"); brak klucza "oferty-net" w
+  offers.json - pierwszy bootstrap wciąż się nie udał, do ponowienia
+  następnym razem.
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 6 (wszystkie otodom), wszystkie
+poniżej limitu cenowego, ale wszystkie to oferty w Legionowie/Łomiankach/
+Białołęce - nie w samej Jabłonnie - zgodnie z promieniem wyszukiwania.
+offers.json: rozbudowany z 838 do 844 ofert, brak duplikatów URL
+zweryfikowany (844 unikalnych na 844 łącznie).
+geocode.py: ok, dogeokodowano 2 nowe adresy (cache 536 wpisów).
+check_inactive.py: checked 844: newly inactive 5, reactivated 1, unknown
+37, inactive total 200.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (79 sekcji), sekcja 2026-12-28 na górze z wyróżnieniem (6
+ofert).
+
+Nowe ogłoszenia z powiadomieniem push (6):
+1. otodom - Legionowo, legionowski, mazowieckie - 1265000 zl - dom 113m2 / dzialka 331m2
+2. otodom - ul. Grudzie, Legionowo, legionowski, mazowieckie - 809000 zl - dom 98m2 / dzialka 320m2
+3. otodom - ul. Grudzie, Legionowo, legionowski, mazowieckie - 889000 zl - dom 111.5m2 / dzialka 350m2
+4. otodom - ul. ks. Jana Ignacego Skorupki, Legionowo, legionowski, mazowieckie - 1299000 zl - dom 92m2 / dzialka 100m2
+5. otodom - Królowej Bony, Dziekanów Nowy, Łomianki, warszawski zachodni, mazowieckie - 1090000 zl - dom 140m2 / dzialka 350m2
+6. otodom - ul. Weteranów, Henryków, Białołęka, Warszawa, mazowieckie - 1495000 zl - dom 119.76m2 / dzialka 200m2
+
+Push notification wysłany.
