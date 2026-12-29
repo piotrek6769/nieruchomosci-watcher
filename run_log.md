@@ -4040,3 +4040,61 @@ Nowe ogłoszenia z powiadomieniem push (6):
 6. otodom - ul. Weteranów, Henryków, Białołęka, Warszawa, mazowieckie - 1495000 zl - dom 119.76m2 / dzialka 200m2
 
 Push notification wysłany.
+
+## 2026-12-29 09:32 CET
+
+Orchestracja: koordynator pobrał strony wyszukiwania 9 źródeł przez równoległe
+agenty web-fetch, porównał znalezione URL-e lokalnie z offers.json (dedup po
+URL i po końcowym tokenie ID dla otodom/olx, globalnie przez wszystkie
+źródła), pobrał strony szczegółowe tylko dla kandydatów rzeczywiście nowych,
+po czym sam wykonał wszystkie `wh.py add`.
+
+Status per źródło:
+- otodom: ok, znaleziono 69 (po scaleniu własnej wyszukiwarki + mirrory olx),
+  7 nowych po dedupie, 1 martwy (`/hpr/pl/oferta/.../ID9P5lnz`, HTTP 410 -
+  kolejny przypadek znanej rodziny martwych linków `/hpr/`), 6 dodanych
+  poniżej limitu (890k-1.399M).
+- nieruchomosci-online: ok, znaleziono 41 (14 main + 27 "polecane"), 2 nowe,
+  obie powyżej limitu (1.599M każda) - 0 dodanych.
+- olx: ok, 42 linki (40 mirror otodom.pl scalone z pulą otodom + 2 natywne
+  olx.pl, oba już znane) - 0 nowych.
+- morizon: ok, 24 znalezione, wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych (z 167 łącznie), 18 nowych, **wszystkie 18
+  powyżej limitu** (1.54M-6.5M, w tym ponownie dom+lokal usługowy w
+  Łomiankach ID156989225 za 6.5M) - 0 dodanych, zgodnie z utrwaloną normą
+  tego źródła od podniesienia limitu do 1.5M.
+- adresowo: ok, 39 znalezionych, wszystkie już znane - 0 nowych.
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (trwała blokada od połowy
+  listopada, próba zgodnie z ustaloną zasadą "nie próbuj wielokrotnie").
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net"); nadal brak klucza w offers.json.
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 2, domiporta: 18.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 6 (wszystkie otodom), wszystkie
+poniżej limitu cenowego.
+offers.json: rozbudowany z 844 do 850 ofert, brak duplikatów URL
+zweryfikowany (850 unikalnych na 850 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 539 wpisów).
+check_inactive.py: checked 850: newly inactive 3, reactivated 1, unknown 37,
+inactive total 202.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (80 sekcji), sekcja 2026-12-29 na górze z wyróżnieniem (6
+ofert).
+
+Porządki: skonsolidowano plik pamięci source-reliability.md (był >1690
+linii dziennych wpisów od 2026-08-12) do krótkiego podsumowania trwałych
+faktów per źródło - wielokrotnie odkładane przypomnienie z poprzednich
+uruchomień.
+
+Nowe ogłoszenia z powiadomieniem push (6):
+1. otodom - Stanisławów Drugi, Nieporęt, legionowski, mazowieckie - 1097000 zl - dom 124.88m2 / dzialka 337.5m2
+2. otodom - Łomianki, warszawski zachodni, mazowieckie - 890000 zl - dom 84m2 / dzialka 470m2
+3. otodom - Piknikowa, Szamocin, Białołęka, Warszawa - 1199000 zl - dom 120m2 / dzialka 40m2
+4. otodom - Wyszyńskiego 20, Jabłonna, legionowski - 1199999 zl - dom 155.79m2 / dzialka 234m2
+5. otodom - Jabłonna, legionowski, mazowieckie - 999999 zl - dom 134.26m2 / dzialka 170m2
+6. otodom - ul. Rybacka, Trzciany, Jabłonna, legionowski - 1399000 zl - dom 127m2 / dzialka 1000m2
+
+Push notification wysłany.
