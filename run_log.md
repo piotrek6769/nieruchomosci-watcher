@@ -4098,3 +4098,48 @@ Nowe ogłoszenia z powiadomieniem push (6):
 6. otodom - ul. Rybacka, Trzciany, Jabłonna, legionowski - 1399000 zl - dom 127m2 / dzialka 1000m2
 
 Push notification wysłany.
+
+## 2026-12-30 08:21 CET
+
+- otodom: ok, 69 znalezionych (z 415 łącznie), 9 nowych - 8 dodanych (1 cena
+  dokładnie 1 500 000 zł, w granicy limitu), 1 pominięty (HTTP 410 Gone,
+  adres /hpr/pl/oferta/... zniknął zanim zdążono pobrać szczegóły).
+- nieruchomosci-online: ok, 13 znalezionych, wszystkie już znane - 0 nowych.
+- olx: ok, 40 znalezionych (głównie przekierowania do otodom.pl + 2
+  olx.pl), wszystkie już znane - 0 nowych.
+- morizon: ok, 23 znalezione, wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych, 19 nowych, **wszystkie 19 powyżej limitu**
+  (1.54M-6.5M) - 0 dodanych, potwierdza że link źródłowy domiporty nadal
+  nie filtruje po cenie.
+- adresowo: ok, 39 znalezionych, 1 nowy - dodany (1 390 000 zł, w limicie).
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net").
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+otodom: 0, domiporta: 19.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 9 (8 otodom, 1 adresowo).
+offers.json: rozbudowany z 850 do 859 ofert, brak duplikatów URL
+zweryfikowany (859 unikalnych na 859 łącznie).
+geocode.py: ok, dogeokodowano 4 nowe adresy (cache 543 wpisy), 1 adres
+(Mościska, ul. Przy Strumyku) nie udało się zgeokodować.
+check_inactive.py: checked 859: newly inactive 2, reactivated 3, unknown 37,
+inactive total 201.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (81 sekcji), sekcja 2026-12-30 na górze z wyróżnieniem (9
+ofert).
+
+Nowe ogłoszenia z powiadomieniem push (9):
+1. otodom - ul. Kościelna, Łajski, Wieliszew, legionowski - 1500000 zl - dom 102m2 / dzialka 330m2
+2. otodom - Kiełpin, Łomianki, warszawski zachodni - 1145000 zl - dom 155m2 / dzialka 1000m2
+3. otodom - ul. Lipowa, Kałuszyn, Wieliszew, legionowski - 950000 zl - dom 126,88m2 / dzialka 700m2
+4. otodom - ul. Cyprysowa, Skrzeszew, Wieliszew, legionowski - 1349000 zl - dom 160m2 / dzialka 662m2
+5. otodom - ul. Lipowa, Dąbrowa Chotomowska, Jabłonna, legionowski - 1130000 zl - dom 130m2 / dzialka 450m2
+6. otodom - Rembelszczyzna, Nieporęt, legionowski - 599000 zl - dom 80,75m2 / dzialka 45m2
+7. otodom - Kiełpin Poduchowny, Łomianki, warszawski zachodni - 890000 zl - dom 84m2 / dzialka 470m2
+8. otodom - ul. Armii "Poznań", Łomianki Dolne, Łomianki - 1280000 zl - dom 141,78m2 / dzialka 580m2
+9. adresowo - ul. Przy Strumyku 2, Mościska, gm. Izabelin - 1390000 zl - dom 130m2 / dzialka 500m2
+
+Push notification wysłany.
