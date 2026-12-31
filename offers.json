@@ -636,7 +636,9 @@
       "cena": "999000 zl",
       "cena_za_m2": "7625.95 zl/m2",
       "dom_m2": "131",
-      "dzialka_m2": "450"
+      "dzialka_m2": "450",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/26975406.html",
@@ -1081,7 +1083,9 @@
       "cena": "1270000 zl",
       "cena_za_m2": "10160 zl/m2",
       "dom_m2": "125",
-      "dzialka_m2": "7510"
+      "dzialka_m2": "7510",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://kielpin.nieruchomosci-online.pl/dom,na-sprzedaz/26856373.html",
@@ -3074,7 +3078,9 @@
       "cena": "1150000 zl",
       "cena_za_m2": "8792 zl/m2",
       "dom_m2": "130.8",
-      "dzialka_m2": "414"
+      "dzialka_m2": "414",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-jablonna-chotomow-116-m2-g2m6i2",
@@ -3848,7 +3854,9 @@
       "cena": "1290000 zl",
       "cena_za_m2": "14333 zl",
       "dom_m2": "90",
-      "dzialka_m2": "558"
+      "dzialka_m2": "558",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "przekierowanie na liste"
     },
     {
       "url": "https://adresowo.pl/o/dom-jablonna-chotomow-ul-kolejowa-a9m5h9",
@@ -3903,6 +3911,33 @@
       "cena_za_m2": "10 692 zł/m²",
       "dom_m2": "130",
       "dzialka_m2": "500"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-lomianki-229-m2-h1d1x3",
+      "first_seen": "2026-12-31",
+      "adres": "Łomianki",
+      "cena": "1280000 zl",
+      "cena_za_m2": "5590 zl/m2",
+      "dom_m2": "229",
+      "dzialka_m2": "845"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-legionowo-ul-hetmanska-p3x2b4",
+      "first_seen": "2026-12-31",
+      "adres": "ul. Hetmańska, Legionowo",
+      "cena": "1379000 zl",
+      "cena_za_m2": "7747 zl/m2",
+      "dom_m2": "178",
+      "dzialka_m2": "749"
+    },
+    {
+      "url": "https://adresowo.pl/o/dom-legionowo-64-m2-t9s3x0",
+      "first_seen": "2026-12-31",
+      "adres": "Legionowo",
+      "cena": "775000 zl",
+      "cena_za_m2": "12074 zl/m2",
+      "dom_m2": "64",
+      "dzialka_m2": "-"
     }
   ],
   "gethome": [
@@ -5574,7 +5609,9 @@
       "cena": "1399000 zl",
       "cena_za_m2": "7742.54 zl/m2",
       "dom_m2": "180.69",
-      "dzialka_m2": "638.5"
+      "dzialka_m2": "638.5",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/wybudowany-dom-w-stanie-deweloperskim-ID4Bw0P",
@@ -6087,9 +6124,7 @@
       "cena": "990000 zl",
       "cena_za_m2": "7842,21 zl/m2",
       "dom_m2": "126.24",
-      "dzialka_m2": "700",
-      "inactive_since": "2026-12-27",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "700"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-175-m-2025-r-w-jozefowie-rachunki-ok-600-zl-mies-ID4E5va",
@@ -6174,9 +6209,7 @@
       "cena": "1379000 zl",
       "cena_za_m2": "7747.19 zl",
       "dom_m2": "178",
-      "dzialka_m2": "749",
-      "inactive_since": "2026-12-18",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "749"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-w-super-lokalizacji-ID4E65Y",
@@ -6439,7 +6472,9 @@
       "cena": "899000 zl",
       "cena_za_m2": "7078.74 zl/m2",
       "dom_m2": "127",
-      "dzialka_m2": "25"
+      "dzialka_m2": "25",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-dusza-w-zacisznym-miejscu-ID4E8p8",
@@ -6457,7 +6492,9 @@
       "cena": "1399000 zl",
       "cena_za_m2": "8133.72 zl/m2",
       "dom_m2": "172",
-      "dzialka_m2": "172"
+      "dzialka_m2": "172",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/white-check-mark-przy-jeziorze-wolnostojacy-2003r-cisza-ID4E7El",
@@ -6845,7 +6882,9 @@
       "cena": "999000 zl",
       "cena_za_m2": "7625.95 zl/m2",
       "dom_m2": "131",
-      "dzialka_m2": "450"
+      "dzialka_m2": "450",
+      "inactive_since": "2026-12-31",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/pod-warszawa-duza-dzialka-i-155-m2-domu-ID4DjDl",
@@ -7910,6 +7949,60 @@
       "cena_za_m2": "9 028,07 zł/m²",
       "dom_m2": "141,78",
       "dzialka_m2": "580"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/dom-przy-lesie-5-pokoi-ogrod-i-garaz-ID4CW9H",
+      "first_seen": "2026-12-31",
+      "adres": "Białołęka Dworska, Białołęka, Warszawa, mazowieckie",
+      "cena": "1150000 zl",
+      "cena_za_m2": "8214.29 zl/m2",
+      "dom_m2": "140",
+      "dzialka_m2": "121"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/ostatni-dostepny-dom-136m2-parking-ogrodek-strych-blisko-szkola-ID4Ey45",
+      "first_seen": "2026-12-31",
+      "adres": "Żytnia, Józefów, Nieporęt, legionowski, mazowieckie",
+      "cena": "879000 zl",
+      "cena_za_m2": "6463.24 zl/m2",
+      "dom_m2": "136",
+      "dzialka_m2": "440"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/ostatni-dom-brak-czynszu-cicha-lokalizacja-ID4ExZ9",
+      "first_seen": "2026-12-31",
+      "adres": "Legionowo, legionowski, mazowieckie",
+      "cena": "950000 zl",
+      "cena_za_m2": "11103.32 zl/m2",
+      "dom_m2": "85.56",
+      "dzialka_m2": "30"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/pkp-50-metrow-ostatnie-segmenty-odebrane-ID4ExZ5",
+      "first_seen": "2026-12-31",
+      "adres": "Legionowo, legionowski, mazowieckie",
+      "cena": "899900 zl",
+      "cena_za_m2": "8516.94 zl/m2",
+      "dom_m2": "105.66",
+      "dzialka_m2": "30"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowe-segmenty-swietna-lokalizacja-wysoki-standar-ID4ExVk",
+      "first_seen": "2026-12-31",
+      "adres": "Legionowo, legionowski, mazowieckie",
+      "cena": "1150000 zl",
+      "cena_za_m2": "10210.42 zl/m2",
+      "dom_m2": "112.63",
+      "dzialka_m2": "54"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/blizniak-blisko-puszczy-kampinoskiej-ID4C1WP",
+      "first_seen": "2026-12-31",
+      "adres": "Prosta 167, Łosia Wólka, Czosnów, nowodworski, mazowieckie",
+      "cena": "1300000.89 zl",
+      "cena_za_m2": "8938.40 zl/m2",
+      "dom_m2": "145.44",
+      "dzialka_m2": "348.4"
     }
   ],
   "morizon": [

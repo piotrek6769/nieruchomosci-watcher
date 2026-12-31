@@ -4143,3 +4143,51 @@ Nowe ogłoszenia z powiadomieniem push (9):
 9. adresowo - ul. Przy Strumyku 2, Mościska, gm. Izabelin - 1390000 zl - dom 130m2 / dzialka 500m2
 
 Push notification wysłany.
+
+## 2026-12-31 (local run)
+
+- otodom: ok, 36 znalezionych (z 413 łącznie, 1 ekstra karta pod `/hpr/`), 7
+  nowych - 6 dodanych (wszystkie pod limitem, 879k-1,3M zł), 1 pominięty
+  (HTTP 410 Gone, ścieżka `/hpr/pl/oferta/...ID9P5lnF` - znana rodzina
+  martwych linków).
+- nieruchomosci-online: ok, 41 znalezionych (12 głównych + 29 "polecane"),
+  4 nowe, **wszystkie 4 powyżej limitu** (1,54M-1,649M zł) - 0 dodanych.
+- olx: ok, 40 znalezionych (38 przekierowań do otodom.pl + 2 olx.pl-native),
+  po oddedupowaniu wg trailing ID wszystkie już znane (oba olx.pl-native
+  linki okazały się już zapisane pod inną formą URL bez query string) -
+  0 nowych.
+- morizon: ok, 23 znalezione, wszystkie już znane - 0 nowych.
+- domiporta: ok, 36 znalezionych, 19 nowych, **wszystkie 19 powyżej limitu**
+  (1,54M-6,5M zł) - 0 dodanych, potwierdza że link źródłowy domiporty nadal
+  nie filtruje po cenie.
+- adresowo: ok, 39 znalezionych, 3 nowe - wszystkie dodane (775k-1,379M zł).
+- gethome: ok, 1 znaleziony, już znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (trwała blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net").
+
+Liczba ofert odrzuconych z powodu limitu budżetu (>1 500 000 zł) per źródło:
+nieruchomosci-online: 4, domiporta: 19.
+
+Nowe ogłoszenia dodane do offers.json ogółem: 9 (6 otodom, 3 adresowo).
+offers.json: rozbudowany z 859 do 868 ofert, brak duplikatów URL
+zweryfikowany (868 unikalnych na 868 łącznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 546 wpisów).
+check_inactive.py: checked 868: newly inactive 8, reactivated 2, unknown 37,
+inactive total 207.
+index.html: zregenerowany w pełni z aktualnego offers.json, pogrupowany wg
+daty first_seen (82 sekcje), sekcja 2026-12-31 na górze z wyróżnieniem (9
+ofert).
+
+Nowe ogłoszenia z powiadomieniem push (9):
+1. otodom - Białołęka Dworska, Białołęka, Warszawa, mazowieckie - 1150000 zl - dom 140m2 / dzialka 121m2
+2. otodom - Żytnia, Józefów, Nieporęt, legionowski, mazowieckie - 879000 zl - dom 136m2 / dzialka 440m2
+3. otodom - Legionowo, legionowski, mazowieckie - 950000 zl - dom 85,56m2 / dzialka 30m2
+4. otodom - Legionowo, legionowski, mazowieckie - 899900 zl - dom 105,66m2 / dzialka 30m2
+5. otodom - Legionowo, legionowski, mazowieckie - 1150000 zl - dom 112,63m2 / dzialka 54m2
+6. otodom - Prosta 167, Łosia Wólka, Czosnów, nowodworski, mazowieckie - 1300000,89 zl - dom 145,44m2 / dzialka 348,4m2
+7. adresowo - Łomianki - 1280000 zl - dom 229m2 / dzialka 845m2
+8. adresowo - ul. Hetmańska, Legionowo - 1379000 zl - dom 178m2 / dzialka 749m2
+9. adresowo - Legionowo - 775000 zl - dom 64m2 / dzialka -
+
+Push notification wysłany.

@@ -17,6 +17,11 @@
     ["dom", "Dom (m²)", function (o) { return area(o.dom_m2); }, "10"],
     ["dzialka", "Działka (m²)", function (o) { return area(o.dzialka_m2); }, "50"],
   ];
+  // Status checkboxes: [state key set when unchecked, label]. Removed = inactive_since (check_inactive.py).
+  var STATUS = [
+    ["hide_current", "pokaż aktualne"],
+    ["hide_inactive", "pokaż usunięte"],
+  ];
   var KEY = "offers-filter-v1";
   var state = {};
   try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
@@ -26,6 +31,7 @@
   var favs = window.offerFavs; // favs.js (optional)
   function test(o) {
     if (state.fav && favs && !favs.has(o.url)) return false;
+    if (o.inactive_since ? state.hide_inactive : state.hide_current) return false;
     return FIELDS.every(function (f) {
       var v = value(f, o), lo = state[f[0] + "_od"], hi = state[f[0] + "_do"];
       if (isNaN(v)) return true;
@@ -82,6 +88,9 @@
         "<span>&ndash;</span>" +
         '<input type="number" min="0" step="' + f[3] + '" inputmode="numeric" placeholder="do" data-k="' + f[0] + '_do"></div>';
     });
+    STATUS.forEach(function (s) {
+      html += '<label class="of-group"><input type="checkbox" data-hide="' + s[0] + '"> ' + s[1] + "</label>";
+    });
     html += '<label class="of-group"><input type="checkbox" id="offers-filter-fav"> tylko <span class="fav-on">★</span> ulubione' +
       ' <span id="offers-filter-favcount" class="of-info"></span></label>';
     html += '<button type="button" id="offers-filter-reset">Wyczyść</button>' +
@@ -93,6 +102,15 @@
       inp.addEventListener("input", function () {
         var v = inp.value.trim() === "" ? null : Number(inp.value);
         state[k] = v == null || isNaN(v) ? null : v;
+        changed();
+      });
+    });
+    var statusBoxes = box.querySelectorAll("input[data-hide]");
+    Array.prototype.forEach.call(statusBoxes, function (inp) {
+      var k = inp.getAttribute("data-hide");
+      inp.checked = !state[k];
+      inp.addEventListener("change", function () {
+        state[k] = inp.checked ? null : true;
         changed();
       });
     });
@@ -110,6 +128,7 @@
     document.getElementById("offers-filter-reset").addEventListener("click", function () {
       state = {};
       fav.checked = false;
+      Array.prototype.forEach.call(statusBoxes, function (inp) { inp.checked = true; });
       Array.prototype.forEach.call(box.querySelectorAll("input[data-k]"), function (inp) { inp.value = ""; });
       changed();
     });

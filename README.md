@@ -87,6 +87,7 @@ Skrypt pyta OSM Nominatim tylko o adresy, ktorych jeszcze nie ma w cache (max 1 
 Nad mapa jest prosty filtr: cena (zl), metraz domu (m2) i metraz dzialki (m2), kazdy z polami "od" i "do". Dziala od razu na mape, listy ofert pod mapa i tabele srednich cen. "Wyczysc" zeruje filtr.
 
 - Kod: `filter.js` (ladowany przed `map.js` i `stats.js`, wklejany razem z `map_snippet.html`).
+- Pola "pokaz aktualne" i "pokaz usuniete" (domyslnie oba zaznaczone) wlaczaja / ukrywaja oferty aktywne i te z `inactive_since`.
 - Oferty bez danej wartosci (np. dzialka "-") nie sa ukrywane przez filtr tego pola.
 - Ustawienia filtra zapamietuje przegladarka (localStorage) — tylko na tym urzadzeniu.
 - Wiersze list sa dopasowywane do `offers.json` po linku do ogloszenia.
