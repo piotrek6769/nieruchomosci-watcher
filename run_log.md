@@ -4191,3 +4191,46 @@ Nowe ogłoszenia z powiadomieniem push (9):
 9. adresowo - Legionowo - 775000 zl - dom 64m2 / dzialka -
 
 Push notification wysłany.
+
+## 2027-01-01 09:44 CET
+
+- otodom: ok, 36 znalezionych, po oddedupowaniu wg trailing ID 4 nowe - 3
+  dodane pod limitem (919k-1 243 107 zl), 1 martwy (`/hpr/` sciezka,
+  HTTP 410, jak zwykle) - 0 odrzuconych z powodu limitu.
+- nieruchomosci-online: ok, 41 linkow (11 glowne + 30 "polecane"), 3 nowe,
+  **wszystkie 3 powyzej limitu** (1,54M-1,649M zl) - 0 dodanych.
+- olx: ok, 40 znalezionych (38 przekierowan do otodom.pl + 2 olx.pl-native),
+  po oddedupowaniu wg trailing ID wszystkie juz znane (w tym jeden
+  otodom.pl link ID4Eywl zlapany rowniez przez otodom bezposrednio i
+  policzony tylko raz pod kluczem "otodom") - 0 nowych.
+- morizon: ok, 22 znalezione, wszystkie juz znane - 0 nowych.
+- domiporta: ok, 36 znalezionych, 19 nowych, 18 powyzej limitu
+  (1,54M-6,5M zl), 1 pod limitem dodany (Lomianki, ul. Brzezinskiego 17,
+  949 000 zl) - potwierdza ze link zrodlowy domiporty nadal nie filtruje
+  po cenie.
+- adresowo: ok, 39 znalezionych, wszystkie juz znane - 0 nowych.
+- gethome: ok, 1 znaleziony, juz znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (trwala blokada).
+- oferty-net: zablokowane ("Claude Code is unable to fetch from
+  www.oferty.net").
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per zrodlo:
+nieruchomosci-online: 3, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json ogolem: 4 (3 otodom, 1 domiporta).
+offers.json: rozbudowany z 868 do 872 ofert, brak duplikatow URL
+zweryfikowany (872 unikalnych na 872 lacznie).
+geocode.py: ok, dogeokodowano 3 nowe adresy (cache 549 wpisow).
+check_inactive.py: checked 872: newly inactive 5, reactivated 1, unknown 37,
+inactive total 211.
+index.html: zregenerowany w pelni z aktualnego offers.json, pogrupowany wg
+daty first_seen (83 sekcje), sekcja 2027-01-01 na gorze z wyroznieniem (4
+oferty).
+
+Nowe ogloszenia z powiadomieniem push (4):
+1. otodom - ul. Wiklinowa, Henrykow, Bialoleka, Warszawa - 1243107 zl - dom 86,01m2 / dzialka 123,16m2
+2. otodom - Rumiankowa 1, Pienkow, Czosnow, nowodworski - 919000 zl - dom 140,53m2 / dzialka 410m2
+3. otodom - Kepa Kielpinska, Lomianki, warszawski zachodni - 949000 zl - dom 134,94m2 / dzialka 318m2
+4. domiporta - Lomianki, ul. Brzezinskiego 17, Kepa Kielpinska - 949000 zl - dom 134,94m2 / dzialka 318m2
+
+Push notification wyslany.

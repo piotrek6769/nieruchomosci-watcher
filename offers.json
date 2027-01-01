@@ -1480,7 +1480,9 @@
       "cena": "999000 zl",
       "cena_za_m2": "5646.94 zl/m2",
       "dom_m2": "176.91",
-      "dzialka_m2": "213"
+      "dzialka_m2": "213",
+      "inactive_since": "2027-01-01",
+      "inactive_reason": "ogloszenie archiwalne"
     },
     {
       "url": "https://jablonna.nieruchomosci-online.pl/dom,na-sprzedaz/27191469.html",
@@ -2407,6 +2409,15 @@
       "cena_za_m2": "7 000 zł/m2",
       "dom_m2": "160,0",
       "dzialka_m2": "622"
+    },
+    {
+      "url": "https://www.domiporta.pl/nieruchomosci/sprzedam-dom-lomianki-brzezinskiego-135m2/157058588",
+      "first_seen": "2027-01-01",
+      "adres": "Lomianki, ul. Brzezinskiego 17, Kepa Kielpinska",
+      "cena": "949000 zl",
+      "cena_za_m2": "7032,76 zl/m2",
+      "dom_m2": "134,94",
+      "dzialka_m2": "318"
     }
   ],
   "adresowo": [
@@ -4705,7 +4716,9 @@
       "cena": "880000 zl",
       "cena_za_m2": "8717.19 zl",
       "dom_m2": "100.95",
-      "dzialka_m2": "658"
+      "dzialka_m2": "658",
+      "inactive_since": "2027-01-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/komfortowy-dom-przy-lesie-choszczowka-ID4AB3p",
@@ -4725,7 +4738,9 @@
       "cena": "999000 zl",
       "cena_za_m2": "6095.55 zl",
       "dom_m2": "163.89",
-      "dzialka_m2": "213"
+      "dzialka_m2": "213",
+      "inactive_since": "2027-01-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/dom-pietrowy-w-trzcianach-ul-koralowa-bezposrednio-ID4Bk6q",
@@ -6113,9 +6128,7 @@
       "cena": "1250000 zl",
       "cena_za_m2": "5656,11 zl/m2",
       "dom_m2": "221",
-      "dzialka_m2": "1000",
-      "inactive_since": "2026-12-29",
-      "inactive_reason": "HTTP 410"
+      "dzialka_m2": "1000"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/nowe-domy-bez-pcc-ID4AUCB",
@@ -7061,7 +7074,9 @@
       "cena": "1280000 zl",
       "cena_za_m2": "8827,59 zl/m2",
       "dom_m2": "145",
-      "dzialka_m2": "240"
+      "dzialka_m2": "240",
+      "inactive_since": "2027-01-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/zielona-okolica-duza-dzialka-kominek-ogrod-z-nawodnieniem-ID4EeiK",
@@ -7831,7 +7846,9 @@
       "cena": "1097000 zl",
       "cena_za_m2": "8784.43 zl",
       "dom_m2": "124.88",
-      "dzialka_m2": "337.5"
+      "dzialka_m2": "337.5",
+      "inactive_since": "2027-01-01",
+      "inactive_reason": "HTTP 410"
     },
     {
       "url": "https://www.otodom.pl/pl/oferta/osiedle-mietowa-nuta-deweloper-lider-haus-invest-ID4EnDV",
@@ -8003,6 +8020,33 @@
       "cena_za_m2": "8938.40 zl/m2",
       "dom_m2": "145.44",
       "dzialka_m2": "348.4"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/5-pokojowy-dom-86m2-ogrodek-bezposrednio-ID4u9QD",
+      "first_seen": "2027-01-01",
+      "adres": "ul. Wiklinowa, Henrykow, Bialoleka, Warszawa",
+      "cena": "1243107 zl",
+      "cena_za_m2": "14453,05 zl/m2",
+      "dom_m2": "86,01",
+      "dzialka_m2": "123,16"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/nowa-inwestycja-wszystkie-media-komunikacja-ID4Eywk",
+      "first_seen": "2027-01-01",
+      "adres": "Rumiankowa 1, Pienkow, Czosnow, nowodworski",
+      "cena": "919000 zl",
+      "cena_za_m2": "6539,53 zl/m2",
+      "dom_m2": "140,53",
+      "dzialka_m2": "410"
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/gotowa-inwestycja-osiedle-gajowa-ID4Eywl",
+      "first_seen": "2027-01-01",
+      "adres": "Kepa Kielpinska, Lomianki, warszawski zachodni",
+      "cena": "949000 zl",
+      "cena_za_m2": "7032,76 zl/m2",
+      "dom_m2": "134,94",
+      "dzialka_m2": "318"
     }
   ],
   "morizon": [
