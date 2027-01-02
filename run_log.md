@@ -4234,3 +4234,46 @@ Nowe ogloszenia z powiadomieniem push (4):
 4. domiporta - Lomianki, ul. Brzezinskiego 17, Kepa Kielpinska - 949000 zl - dom 134,94m2 / dzialka 318m2
 
 Push notification wyslany.
+
+## 2027-01-02 09:49
+
+- otodom: ok, 35 znalezionych, 2 nowe (obie pod limitem, dodane).
+- nieruchomosci-online: ok, 41 znalezionych (glowne wyniki + widget
+  polecanych), 3 nowe - 2 pod limitem dodane, 1 powyzej limitu (1 599 000
+  zl, Kielpin Poduchowny).
+- olx: ok, 40 znalezionych, 1 kandydat "nowy" okazal sie mirrorem
+  otodom.pl (ID4DrgM) juz policzonym pod otodom - 0 faktycznie nowych dla
+  olx.
+- morizon: ok, 22 znalezionych, wszystkie juz znane - 0 nowych.
+- domiporta: ok, 36 znalezionych, 18 nowych, wszystkie powyzej limitu
+  (1,54M-6,5M zl) - potwierdza ze link zrodlowy domiporty nadal nie
+  filtruje po cenie ani lokalizacji.
+- adresowo: ok, 39 znalezionych, wszystkie juz znane - 0 nowych.
+- gethome: ok, 1 znaleziony, juz znany - 0 nowych.
+- rynekpierwotny: zablokowane - HTTP 403 (trwala blokada).
+- oferty-net: zablokowane (nie udalo sie pobrac www.oferty.net).
+
+Liczba ofert odrzuconych z powodu limitu budzetu (>1 500 000 zl) per
+zrodlo: nieruchomosci-online: 1, domiporta: 18.
+
+Nowe ogloszenia dodane do offers.json ogolem: 4 (2 otodom, 2
+nieruchomosci-online). Uwaga: otodom ID4EyFv i nieruchomosci-online
+27219402 to ten sam fizyczny dom (899 000 zl, 127m2, Aleja Legionow,
+Legionowo) zgloszony rownolegle na obu portalach - zachowane jako dwa
+osobne wiersze zgodnie z zasada.
+offers.json: rozbudowany z 872 do 876 ofert, brak duplikatow URL
+zweryfikowany (876 unikalnych na 876 lacznie).
+geocode.py: ok, dogeokodowano 2 nowe adresy (cache 551 wpisow).
+check_inactive.py: checked 876: newly inactive 2, reactivated 0, unknown
+37, inactive total 213.
+index.html: zregenerowany w pelni z aktualnego offers.json, pogrupowany
+wg daty first_seen (84 sekcje), sekcja 2027-01-02 na gorze z
+wyroznieniem (4 oferty).
+
+Nowe ogloszenia z powiadomieniem push (4):
+1. otodom - Legionowo, legionowski, mazowieckie - 899000 zl - dom 127m2 / dzialka 25m2
+2. otodom - ul. Tadeusza Kosciuszki, Legionowo, legionowski, mazowieckie - 1290000 zl - dom 110m2 / dzialka 385m2
+3. nieruchomosci-online - Aleja Legionow, Legionowo, legionowski, mazowieckie - 899000 zl - dom 127m2 / dzialka 25m2
+4. nieruchomosci-online - Legionowo, legionowski, mazowieckie - 1199000 zl - dom 142m2 / dzialka 341m2
+
+Push notification wyslany.
